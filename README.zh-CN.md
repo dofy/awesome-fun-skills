@@ -290,6 +290,7 @@
   npx skills add https://github.com/alchaincyf/huashu-art-motion --skill huashu-art-motion
   ```
 
+- [remotion-video](https://github.com/TechNomadCode/AI-Product-Development-Toolkit/tree/main/agent-skills/remotion-video) - 用产品文案和品牌素材设计分镜，确认后用代码生成动画与音效，导出 MP4 短片。
 - [vibe-creating-skill](https://github.com/Alisa0808/vibe-creating-skill) - 把粗糙点子改写成可直接用的文生视频提示词。
 - [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) - 基于 Remotion 镜头配方的电影感可编辑产品宣传片。
 
