@@ -360,6 +360,13 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/sunghwan0112/spritecast --skill spritecast
   ```
 
+- [tabletop-dm](https://github.com/bradbushSFAI/tabletop-dm) - Runs a persistent text-only fantasy campaign with an AI dungeon master and a Python script that rolls dice and tracks hit points, spell slots and inventory.
+
+  ```bash
+  claude plugin marketplace add bradbushSFAI/tabletop-dm
+  claude plugin install tabletop-dm@tabletop-dm
+  ```
+
 - [tarot-skill](https://github.com/daman-ovo-0404/tarot-skill) - Tarot readings with 78 card meanings, 6 spreads and true-random draws (Chinese).
 - [webgpu-claude-skill](https://github.com/dgreenheck/webgpu-claude-skill) - WebGPU applications with Three.js.
 

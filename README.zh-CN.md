@@ -360,6 +360,13 @@
   npx skills add https://github.com/sunghwan0112/spritecast --skill spritecast
   ```
 
+- [tabletop-dm](https://github.com/bradbushSFAI/tabletop-dm) - 主持可存档续玩的文字跑团，由 Python 脚本掷骰并记录生命值、法术位和物品。
+
+  ```bash
+  claude plugin marketplace add bradbushSFAI/tabletop-dm
+  claude plugin install tabletop-dm@tabletop-dm
+  ```
+
 - [tarot-skill](https://github.com/daman-ovo-0404/tarot-skill) - 塔罗占卜：78 张牌义、6 种牌阵、真随机抽牌。
 - [webgpu-claude-skill](https://github.com/dgreenheck/webgpu-claude-skill) - 用 Three.js 做 WebGPU 应用。
 
