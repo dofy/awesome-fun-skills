@@ -330,6 +330,12 @@
 - [interactive-fiction-studio](https://github.com/acatovic/wyrd-ai) - 制作可在浏览器游玩的第一人称文字冒险，支持自然语言指令。
 - [live2d-halfbody-skill](https://github.com/bellisji233/live2d-halfbody-skill) - 一张插画生成 VTube Studio 可用的半身 Live2D 形象。
 - [origami-3dfolder-ai](https://github.com/lejrimostfa/Origami-3Dfolder-ai) - 用 AI 为纸模展开图上色，再在 Blender 中折成带折叠动画的低多边形 GLB 素材。
+- [pixel-mascot](https://github.com/cheeseburgerhere/pixel-mascot) - 把角色描述变成一个像素动画 SVG，可在本地编辑器中逐像素调整待机、行走或睡眠动作。
+
+  ```bash
+  claude plugin install pixel-mascot --marketplace cheeseburgerhere/pixel-mascot
+  ```
+
 - [pixel-path](https://github.com/jonwheatley/pixel-path) - 把真实路线变成可交互的像素风穿行页面，可用免费占位素材或付费 RetroDiffusion 美术素材。
 
   ```bash

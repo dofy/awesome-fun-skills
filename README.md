@@ -330,6 +330,12 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 - [interactive-fiction-studio](https://github.com/acatovic/wyrd-ai) - Builds browser-playable first-person text adventures with natural-language commands.
 - [live2d-halfbody-skill](https://github.com/bellisji233/live2d-halfbody-skill) - Turns one illustration into a half-body Live2D avatar for VTube Studio.
 - [origami-3dfolder-ai](https://github.com/lejrimostfa/Origami-3Dfolder-ai) - Paints papercraft dielines with AI, then folds them in Blender into textured low-poly GLB assets with fold animations.
+- [pixel-mascot](https://github.com/cheeseburgerhere/pixel-mascot) - Turns a character description into one animated pixel-art SVG with editable idle, walk, or sleep states.
+
+  ```bash
+  claude plugin install pixel-mascot --marketplace cheeseburgerhere/pixel-mascot
+  ```
+
 - [pixel-path](https://github.com/jonwheatley/pixel-path) - Turns real routes into interactive pixel-art fly-throughs, with free placeholder art or paid RetroDiffusion scenery.
 
   ```bash
