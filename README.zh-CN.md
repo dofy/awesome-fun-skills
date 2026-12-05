@@ -327,6 +327,12 @@
   ```
 
 - [cxp-character-forge](https://github.com/CXP-2024/cxp-character-forge) - 一张插画生成可用于 MMD 的 3D 角色。
+- [game-soundtrack](https://github.com/Vocaler-AI/music-skills/tree/main/skills/game-soundtrack) - 按游戏区域设计配乐，规划可循环的主题、探索与战斗时叠加的声部，并为每段配乐写生成提示词。
+
+  ```bash
+  npx skills add Vocaler-AI/music-skills --skill game-soundtrack
+  ```
+
 - [interactive-fiction-studio](https://github.com/acatovic/wyrd-ai) - 制作可在浏览器游玩的第一人称文字冒险，支持自然语言指令。
 - [live2d-halfbody-skill](https://github.com/bellisji233/live2d-halfbody-skill) - 一张插画生成 VTube Studio 可用的半身 Live2D 形象。
 - [origami-3dfolder-ai](https://github.com/lejrimostfa/Origami-3Dfolder-ai) - 用 AI 为纸模展开图上色，再在 Blender 中折成带折叠动画的低多边形 GLB 素材。

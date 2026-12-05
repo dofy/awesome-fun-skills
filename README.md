@@ -327,6 +327,12 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   ```
 
 - [cxp-character-forge](https://github.com/CXP-2024/cxp-character-forge) - Builds an MMD-ready 3D character from one illustration.
+- [game-soundtrack](https://github.com/Vocaler-AI/music-skills/tree/main/skills/game-soundtrack) - Plans a game score by area, with looping themes, layers for exploration and combat, and a music prompt for each cue.
+
+  ```bash
+  npx skills add Vocaler-AI/music-skills --skill game-soundtrack
+  ```
+
 - [interactive-fiction-studio](https://github.com/acatovic/wyrd-ai) - Builds browser-playable first-person text adventures with natural-language commands.
 - [live2d-halfbody-skill](https://github.com/bellisji233/live2d-halfbody-skill) - Turns one illustration into a half-body Live2D avatar for VTube Studio.
 - [origami-3dfolder-ai](https://github.com/lejrimostfa/Origami-3Dfolder-ai) - Paints papercraft dielines with AI, then folds them in Blender into textured low-poly GLB assets with fold animations.
