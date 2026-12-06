@@ -320,6 +320,7 @@
   npx skills add https://github.com/abagames/agentic-gamedev-skills --skill building-era-authentic-game-audio
   ```
 
+- [chess-postmortem-skills](https://github.com/brumar/chess-postmortem-skills) - 将棋手的口述思路与棋谱逐步对齐，用 Stockfish 验证变化，再把整盘棋做成带旁白的复盘视频。
 - [create-photo-flipbook-ui](https://github.com/HaichaoLihc/create-photo-flipbook-ui) - 用你的照片生成响应式 3D 翻页相册网站。
 
   ```bash

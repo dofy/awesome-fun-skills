@@ -320,6 +320,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/abagames/agentic-gamedev-skills --skill building-era-authentic-game-audio
   ```
 
+- [chess-postmortem-skills](https://github.com/brumar/chess-postmortem-skills) - Pairs a chess player's recorded thoughts with the moves, checks variations with Stockfish, and turns the game into a narrated video.
 - [create-photo-flipbook-ui](https://github.com/HaichaoLihc/create-photo-flipbook-ui) - Responsive 3D photo flipbook websites from your images.
 
   ```bash
