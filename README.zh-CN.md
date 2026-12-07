@@ -4,7 +4,7 @@
 
 > 有性格、有梗、产出好玩的 Agent Skills，适用于 Claude Code、Codex、Cursor 等 agent。
 
-不收：又一个代码规范 skill。收：改变 agent 说话方式、借用别人的脑子、画画、做动画、做游戏、自我进化的 skill。
+不收：又一个代码规范 skill。收：改变 agent 说话方式、借用别人的脑子、画画、做动画、发出声音、做游戏、给你算命、待在你桌面上、自我进化的 skill。
 
 ## 目录
 
@@ -12,10 +12,15 @@
 - [拷问我](#拷问我)
 - [蒸馏一个人](#蒸馏一个人)
 - [画点什么](#画点什么)
+- [解释与图解](#解释与图解)
 - [动画与视频](#动画与视频)
-- [角色与游戏](#角色与游戏)
+- [声音与音乐](#声音与音乐)
+- [游戏素材](#游戏素材)
+- [能玩的东西](#能玩的东西)
+- [桌面与终端小玩意](#桌面与终端小玩意)
 - [设计品味](#设计品味)
 - [故事与写作](#故事与写作)
+- [占卜与仪式](#占卜与仪式)
 - [Skill 玩 Skill](#skill-玩-skill)
 
 ## 人格与说话方式
@@ -147,18 +152,6 @@
   npx skills add https://github.com/anthropics/skills --skill algorithmic-art
   ```
 
-- [anatomy](https://github.com/wheresryan22/anatomy) - 真实机器和复杂系统的交互式等距剖面图。
-
-  ```bash
-  npx skills add https://github.com/wheresryan22/anatomy --skill anatomy
-  ```
-
-- [archify](https://github.com/tt-a1i/archify) - 把任何想法、计划或代码库变成交互图。
-
-  ```bash
-  npx skills add https://github.com/tt-a1i/archify --skill archify
-  ```
-
 - [baoyu-comic](https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-comic) - 将科普或传记素材编成分镜，绘制可逐页修改的漫画，再合并为 PDF。
 
   ```bash
@@ -169,12 +162,6 @@
 
   ```bash
   npx skills add https://github.com/anthropics/skills --skill canvas-design
-  ```
-
-- [diagram-design](https://github.com/cathrynlavery/diagram-design) - 杂志风编辑式图表，45 种类型。
-
-  ```bash
-  npx skills add https://github.com/cathrynlavery/diagram-design --skill diagram-design
   ```
 
 - [diorama](https://github.com/educlopez/diorama) - 用 SVG、Three.js 和像素艺术技能制作动画微缩世界，输出可交互的独立 HTML。
@@ -197,20 +184,7 @@
   npx skills add https://github.com/helloianneo/ian-xiaohei-scenes --skill ian-xiaohei-scenes
   ```
 
-- [lanshu-animated-architecture-diagram](https://github.com/cclank/lanshu-animated-architecture-diagram) - 手绘风动态架构图。
-
-  ```bash
-  npx skills add https://github.com/cclank/lanshu-animated-architecture-diagram --skill lanshu-animated-architecture-diagram
-  ```
-
-- [live-panel-skill](https://github.com/ythx-101/live-panel-skill) - 一个 JSON 生成一直在跑的终端风动态图。
 - [logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) - 从原则、流程到 SVG 手艺的 logo 设计。
-- [papercraft](https://github.com/xikhar/papercraft) - 制作像立体纸艺书一样展开的游戏和交互场景。
-
-  ```bash
-  npx skills add https://github.com/xikhar/papercraft --skill papercraft
-  ```
-
 - [photo-revival](https://github.com/dacnay816y62-hub/photo-revival) - 把日常照片变成诗意的白纸手绘。
 
   ```bash
@@ -231,12 +205,6 @@
   npx skills add https://github.com/anthropics/skills --skill slack-gif-creator
   ```
 
-- [system-atlas](https://github.com/inkboard/system-atlas) - 把架构讨论变成可探索的等距地图集。
-
-  ```bash
-  npx skills add https://github.com/inkboard/system-atlas --skill system-atlas
-  ```
-
 - [travel-memory-sticker-card](https://github.com/carolinaaafy/travel-memory-sticker-card) - 把旅行照片做成可收藏的贴纸卡。
 
   ```bash
@@ -253,6 +221,52 @@
 
   ```bash
   npx skills add https://github.com/liyue-aigc/xianxia-visual-director --skill xianxia-visual-director
+  ```
+
+
+## 解释与图解
+
+- [anatomy](https://github.com/wheresryan22/anatomy) - 真实机器和复杂系统的交互式等距剖面图。
+
+  ```bash
+  npx skills add https://github.com/wheresryan22/anatomy --skill anatomy
+  ```
+
+- [archify](https://github.com/tt-a1i/archify) - 把任何想法、计划或代码库变成交互图。
+
+  ```bash
+  npx skills add https://github.com/tt-a1i/archify --skill archify
+  ```
+
+- [codebase-to-course](https://github.com/zarazhangrui/codebase-to-course) - 把任意代码库变成交互式单页 HTML 课程。
+
+  ```bash
+  npx skills add https://github.com/zarazhangrui/codebase-to-course --skill codebase-to-course
+  ```
+
+- [diagram-design](https://github.com/cathrynlavery/diagram-design) - 杂志风编辑式图表，45 种类型。
+
+  ```bash
+  npx skills add https://github.com/cathrynlavery/diagram-design --skill diagram-design
+  ```
+
+- [graphify](https://github.com/Graphify-Labs/graphify) - 把代码库连同文档、SQL schema、配置和 PDF 一起变成可查询的知识图谱，本地 AST 解析，每条边都能解释来源。
+- [lanshu-animated-architecture-diagram](https://github.com/cclank/lanshu-animated-architecture-diagram) - 手绘风动态架构图。
+
+  ```bash
+  npx skills add https://github.com/cclank/lanshu-animated-architecture-diagram --skill lanshu-animated-architecture-diagram
+  ```
+
+- [system-atlas](https://github.com/inkboard/system-atlas) - 把架构讨论变成可探索的等距地图集。
+
+  ```bash
+  npx skills add https://github.com/inkboard/system-atlas --skill system-atlas
+  ```
+
+- [visual-explainer](https://github.com/nicobailon/visual-explainer) - 把 diff、计划、数据表做成好看的 HTML 页面或幻灯片。
+
+  ```bash
+  npx skills add https://github.com/nicobailon/visual-explainer --skill visual-explainer
   ```
 
 
@@ -306,13 +320,12 @@
   ```
 
 
-## 角色与游戏
+## 声音与音乐
 
-- [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) - 77 个游戏开发 skill，覆盖 Godot、Unity、Unreal、Phaser、Bevy 等。
-- [blender-LPM-skill](https://github.com/ozanzeng/blender-LPM-skill) - 在 Blender 里做平涂低多边形模型。
+- [audiogen](https://github.com/zeveck/audiogen) - 一个 skill 搞定游戏音频：配乐、音效和角色配音，经由 ElevenLabs 生成。
 
   ```bash
-  npx skills add https://github.com/ozanzeng/blender-lpm-skill --skill blender-lpm-skill
+  claude plugin install audiogen --marketplace zeveck/audiogen
   ```
 
 - [building-era-authentic-game-audio](https://github.com/abagames/agentic-gamedev-skills/tree/HEAD/.agents/skills/building-era-authentic-game-audio) - 按游戏事件编排复古街机配乐与音效，在有限声部中协调循环音乐、提示音和短乐句。
@@ -321,33 +334,37 @@
   npx skills add https://github.com/abagames/agentic-gamedev-skills --skill building-era-authentic-game-audio
   ```
 
-- [chess-postmortem-skills](https://github.com/brumar/chess-postmortem-skills) - 将棋手的口述思路与棋谱逐步对齐，用 Stockfish 验证变化，再把整盘棋做成带旁白的复盘视频。
-- [create-photo-flipbook-ui](https://github.com/HaichaoLihc/create-photo-flipbook-ui) - 用你的照片生成响应式 3D 翻页相册网站。
-
-  ```bash
-  npx skills add https://github.com/haichaolihc/create-photo-flipbook-ui --skill create-photo-flipbook-ui
-  ```
-
-- [cxp-character-forge](https://github.com/CXP-2024/cxp-character-forge) - 一张插画生成可用于 MMD 的 3D 角色。
 - [game-soundtrack](https://github.com/Vocaler-AI/music-skills/tree/main/skills/game-soundtrack) - 按游戏区域设计配乐，规划可循环的主题、探索与战斗时叠加的声部，并为每段配乐写生成提示词。
 
   ```bash
   npx skills add Vocaler-AI/music-skills --skill game-soundtrack
   ```
 
-- [interactive-fiction-studio](https://github.com/acatovic/wyrd-ai) - 制作可在浏览器游玩的第一人称文字冒险，支持自然语言指令。
+- [la-sfx-skill](https://github.com/latentastronaut/la-sfx-skill) - 用代码写音效：打击、riser、whoosh、UI 音、雨声和雷声，精确对帧，只依赖 numpy 和 scipy。
+
+  ```bash
+  claude plugin install sfx --marketplace latentastronaut/la-sfx-skill
+  ```
+
+- [music-gen-skill](https://github.com/sirruf/music-gen-skill) - 算法生成 MIDI 再用 SoundFont 渲染成音频，全程本地，不调模型。
+- [music-theory-skill](https://github.com/jamcgrath/music-theory-skill) - 带真实乐理依据的爵士风电子乐作曲。
+- [voice-book](https://github.com/tr1ckyf0x/voice-book) - 把电子书做成 M4B 有声书，按角色分配音色，在自己的 GPU 机器上跑（俄语）。
+
+## 游戏素材
+
+- [blender-LPM-skill](https://github.com/ozanzeng/blender-LPM-skill) - 在 Blender 里做平涂低多边形模型。
+
+  ```bash
+  npx skills add https://github.com/ozanzeng/blender-lpm-skill --skill blender-lpm-skill
+  ```
+
+- [cxp-character-forge](https://github.com/CXP-2024/cxp-character-forge) - 一张插画生成可用于 MMD 的 3D 角色。
 - [live2d-halfbody-skill](https://github.com/bellisji233/live2d-halfbody-skill) - 一张插画生成 VTube Studio 可用的半身 Live2D 形象。
 - [origami-3dfolder-ai](https://github.com/lejrimostfa/Origami-3Dfolder-ai) - 用 AI 为纸模展开图上色，再在 Blender 中折成带折叠动画的低多边形 GLB 素材。
 - [pixel-mascot](https://github.com/cheeseburgerhere/pixel-mascot) - 把角色描述变成一个像素动画 SVG，可在本地编辑器中逐像素调整待机、行走或睡眠动作。
 
   ```bash
   claude plugin install pixel-mascot --marketplace cheeseburgerhere/pixel-mascot
-  ```
-
-- [pixel-path](https://github.com/jonwheatley/pixel-path) - 把真实路线变成可交互的像素风穿行页面，可用免费占位素材或付费 RetroDiffusion 美术素材。
-
-  ```bash
-  npx skills add https://github.com/jonwheatley/pixel-path --skill pixel-path
   ```
 
 - [pixelfx](https://github.com/patch-gg/pixelfx) - 用代码创作和改编像素特效，再导出游戏引擎可用的精灵图集。
@@ -374,6 +391,30 @@
   npx skills add https://github.com/sunghwan0112/spritecast --skill spritecast
   ```
 
+
+## 能玩的东西
+
+- [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) - 77 个游戏开发 skill，覆盖 Godot、Unity、Unreal、Phaser、Bevy 等。
+- [chess-postmortem-skills](https://github.com/brumar/chess-postmortem-skills) - 将棋手的口述思路与棋谱逐步对齐，用 Stockfish 验证变化，再把整盘棋做成带旁白的复盘视频。
+- [create-photo-flipbook-ui](https://github.com/HaichaoLihc/create-photo-flipbook-ui) - 用你的照片生成响应式 3D 翻页相册网站。
+
+  ```bash
+  npx skills add https://github.com/haichaolihc/create-photo-flipbook-ui --skill create-photo-flipbook-ui
+  ```
+
+- [interactive-fiction-studio](https://github.com/acatovic/wyrd-ai) - 制作可在浏览器游玩的第一人称文字冒险，支持自然语言指令。
+- [papercraft](https://github.com/xikhar/papercraft) - 制作像立体纸艺书一样展开的游戏和交互场景。
+
+  ```bash
+  npx skills add https://github.com/xikhar/papercraft --skill papercraft
+  ```
+
+- [pixel-path](https://github.com/jonwheatley/pixel-path) - 把真实路线变成可交互的像素风穿行页面，可用免费占位素材或付费 RetroDiffusion 美术素材。
+
+  ```bash
+  npx skills add https://github.com/jonwheatley/pixel-path --skill pixel-path
+  ```
+
 - [tabletop-dm](https://github.com/bradbushSFAI/tabletop-dm) - 主持可存档续玩的文字跑团，由 Python 脚本掷骰并记录生命值、法术位和物品。
 
   ```bash
@@ -381,16 +422,20 @@
   claude plugin install tabletop-dm@tabletop-dm
   ```
 
-- [tarot-skill](https://github.com/daman-ovo-0404/tarot-skill) - 塔罗占卜：78 张牌义、6 种牌阵、真随机抽牌。
 - [webgpu-claude-skill](https://github.com/dgreenheck/webgpu-claude-skill) - 用 Three.js 做 WebGPU 应用。
 
-## 设计品味
+## 桌面与终端小玩意
 
-- [codebase-to-course](https://github.com/zarazhangrui/codebase-to-course) - 把任意代码库变成交互式单页 HTML 课程。
+- [coros-widget](https://github.com/ducbvh/coros-widget) - 把 COROS 运动记录做成 macOS 桌面上的 Strava 风周连续打卡日历。
 
   ```bash
-  npx skills add https://github.com/zarazhangrui/codebase-to-course --skill codebase-to-course
+  claude plugin install coros-widget --marketplace ducbvh/coros-widget
   ```
+
+- [live-panel-skill](https://github.com/ythx-101/live-panel-skill) - 一个 JSON 生成一直在跑的终端风动态图。
+- [macos-desktop-widget](https://github.com/luka-sophrony-beaton/macos-desktop-widget) - 不用 Apple 开发者账号，也能做原生 macOS WidgetKit 桌面组件。
+
+## 设计品味
 
 - [frontend-design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) - 有辨识度、可上线的前端界面，Anthropic 官方。
 
@@ -438,17 +483,22 @@
   npx skills add https://github.com/heydamir/unslop --skill unslop
   ```
 
-- [visual-explainer](https://github.com/nicobailon/visual-explainer) - 把 diff、计划、数据表做成好看的 HTML 页面或幻灯片。
-
-  ```bash
-  npx skills add https://github.com/nicobailon/visual-explainer --skill visual-explainer
-  ```
-
 
 ## 故事与写作
 
 - [khazix-skills](https://github.com/KKKKhazix/khazix-skills) - 数字生命卡兹克的 skill 合集，含 leader、洁癖、卡兹克文风等。
 - [oh-story-claudecode](https://github.com/zenstory-ai/oh-story-claudecode) - AI 写网文全流程：扫榜选材、拆解爆款、大纲细纲、伏笔追踪、封面。
+
+## 占卜与仪式
+
+- [astro-tarot-bazi-divination-skills](https://github.com/CharlotteShen/astro-tarot-bazi-divination-skills) - 六个占卜 skill，用脚本做确定性排盘：本命星盘、塔罗、八字、紫微斗数、宿曜、中西合参。
+- [horosa-skill](https://github.com/Horace-Maxwell/horosa-skill) - 一个 skill 背后 133 个玄学术数工具，带离线 runtime。
+
+  ```bash
+  claude plugin install horosa --marketplace Horace-Maxwell/horosa-skill
+  ```
+
+- [tarot-skill](https://github.com/daman-ovo-0404/tarot-skill) - 塔罗占卜：78 张牌义、6 种牌阵、真随机抽牌。
 
 ## Skill 玩 Skill
 

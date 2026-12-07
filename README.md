@@ -4,7 +4,7 @@ English | [简体中文](README.zh-CN.md)
 
 > Agent skills with a personality, a gimmick, or a delightful output, for Claude Code, Codex, Cursor and other agents.
 
-Not here: yet another coding-style skill. Here: skills that change how your agent talks, borrow someone's brain, draw, animate, play games, or improve themselves.
+Not here: yet another coding-style skill. Here: skills that change how your agent talks, borrow someone's brain, draw, animate, make noise, play games, read your fortune, sit on your desktop, or improve themselves.
 
 ## Contents
 
@@ -12,10 +12,15 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 - [Grill Me](#grill-me)
 - [Distill a Person](#distill-a-person)
 - [Draw Something](#draw-something)
+- [Explain and Diagram](#explain-and-diagram)
 - [Motion and Video](#motion-and-video)
-- [Characters and Games](#characters-and-games)
+- [Sound and Music](#sound-and-music)
+- [Game Assets](#game-assets)
+- [Playable Things](#playable-things)
+- [Desktop and Terminal Toys](#desktop-and-terminal-toys)
 - [Design Taste](#design-taste)
 - [Stories and Writing](#stories-and-writing)
+- [Divination and Ritual](#divination-and-ritual)
 - [Skills That Play With Skills](#skills-that-play-with-skills)
 
 ## Personality and Voice
@@ -147,18 +152,6 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/anthropics/skills --skill algorithmic-art
   ```
 
-- [anatomy](https://github.com/wheresryan22/anatomy) - Interactive isometric cutaways of real machines and complex systems.
-
-  ```bash
-  npx skills add https://github.com/wheresryan22/anatomy --skill anatomy
-  ```
-
-- [archify](https://github.com/tt-a1i/archify) - Turns any idea, plan or codebase into an interactive diagram.
-
-  ```bash
-  npx skills add https://github.com/tt-a1i/archify --skill archify
-  ```
-
 - [baoyu-comic](https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-comic) - Turns educational or biographical material into storyboarded comics with individually editable pages and PDF export.
 
   ```bash
@@ -169,12 +162,6 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 
   ```bash
   npx skills add https://github.com/anthropics/skills --skill canvas-design
-  ```
-
-- [diagram-design](https://github.com/cathrynlavery/diagram-design) - Editorial, magazine-style diagrams in 45 types.
-
-  ```bash
-  npx skills add https://github.com/cathrynlavery/diagram-design --skill diagram-design
   ```
 
 - [diorama](https://github.com/educlopez/diorama) - Builds animated, interactive miniature worlds as self-contained HTML, with SVG, Three.js and pixel-art skills.
@@ -197,20 +184,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/helloianneo/ian-xiaohei-scenes --skill ian-xiaohei-scenes
   ```
 
-- [lanshu-animated-architecture-diagram](https://github.com/cclank/lanshu-animated-architecture-diagram) - Hand-drawn, animated architecture diagrams.
-
-  ```bash
-  npx skills add https://github.com/cclank/lanshu-animated-architecture-diagram --skill lanshu-animated-architecture-diagram
-  ```
-
-- [live-panel-skill](https://github.com/ythx-101/live-panel-skill) - Turns one JSON file into an always-running, terminal-style animated diagram.
 - [logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) - Logo design from principles and process to SVG craft.
-- [papercraft](https://github.com/xikhar/papercraft) - Builds games and interactive scenes that unfold like a paper pop-up book.
-
-  ```bash
-  npx skills add https://github.com/xikhar/papercraft --skill papercraft
-  ```
-
 - [photo-revival](https://github.com/dacnay816y62-hub/photo-revival) - Turns everyday photos into poetic white-paper hand drawings.
 
   ```bash
@@ -231,12 +205,6 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/anthropics/skills --skill slack-gif-creator
   ```
 
-- [system-atlas](https://github.com/inkboard/system-atlas) - Turns an architecture discussion into an explorable isometric atlas.
-
-  ```bash
-  npx skills add https://github.com/inkboard/system-atlas --skill system-atlas
-  ```
-
 - [travel-memory-sticker-card](https://github.com/carolinaaafy/travel-memory-sticker-card) - Turns travel photos into collectible sticker cards.
 
   ```bash
@@ -253,6 +221,52 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 
   ```bash
   npx skills add https://github.com/liyue-aigc/xianxia-visual-director --skill xianxia-visual-director
+  ```
+
+
+## Explain and Diagram
+
+- [anatomy](https://github.com/wheresryan22/anatomy) - Interactive isometric cutaways of real machines and complex systems.
+
+  ```bash
+  npx skills add https://github.com/wheresryan22/anatomy --skill anatomy
+  ```
+
+- [archify](https://github.com/tt-a1i/archify) - Turns any idea, plan or codebase into an interactive diagram.
+
+  ```bash
+  npx skills add https://github.com/tt-a1i/archify --skill archify
+  ```
+
+- [codebase-to-course](https://github.com/zarazhangrui/codebase-to-course) - Turns any codebase into an interactive single-page HTML course.
+
+  ```bash
+  npx skills add https://github.com/zarazhangrui/codebase-to-course --skill codebase-to-course
+  ```
+
+- [diagram-design](https://github.com/cathrynlavery/diagram-design) - Editorial, magazine-style diagrams in 45 types.
+
+  ```bash
+  npx skills add https://github.com/cathrynlavery/diagram-design --skill diagram-design
+  ```
+
+- [graphify](https://github.com/Graphify-Labs/graphify) - Turns a codebase, with its docs, SQL schemas, configs and PDFs, into a queryable knowledge graph, with local AST parsing and every edge explained.
+- [lanshu-animated-architecture-diagram](https://github.com/cclank/lanshu-animated-architecture-diagram) - Hand-drawn, animated architecture diagrams.
+
+  ```bash
+  npx skills add https://github.com/cclank/lanshu-animated-architecture-diagram --skill lanshu-animated-architecture-diagram
+  ```
+
+- [system-atlas](https://github.com/inkboard/system-atlas) - Turns an architecture discussion into an explorable isometric atlas.
+
+  ```bash
+  npx skills add https://github.com/inkboard/system-atlas --skill system-atlas
+  ```
+
+- [visual-explainer](https://github.com/nicobailon/visual-explainer) - Diffs, plans and data tables as rich HTML pages or slides.
+
+  ```bash
+  npx skills add https://github.com/nicobailon/visual-explainer --skill visual-explainer
   ```
 
 
@@ -306,13 +320,12 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   ```
 
 
-## Characters and Games
+## Sound and Music
 
-- [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) - 77 game development skills for Godot, Unity, Unreal, Phaser, Bevy and more.
-- [blender-LPM-skill](https://github.com/ozanzeng/blender-LPM-skill) - Flat-shaded low-poly models in Blender.
+- [audiogen](https://github.com/zeveck/audiogen) - Game audio from one skill: music, sound effects and character voices via ElevenLabs.
 
   ```bash
-  npx skills add https://github.com/ozanzeng/blender-lpm-skill --skill blender-lpm-skill
+  claude plugin install audiogen --marketplace zeveck/audiogen
   ```
 
 - [building-era-authentic-game-audio](https://github.com/abagames/agentic-gamedev-skills/tree/HEAD/.agents/skills/building-era-authentic-game-audio) - Scores retro arcade games with looping music, sound effects and jingles that respond to gameplay and share a limited set of voices.
@@ -321,33 +334,37 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/abagames/agentic-gamedev-skills --skill building-era-authentic-game-audio
   ```
 
-- [chess-postmortem-skills](https://github.com/brumar/chess-postmortem-skills) - Pairs a chess player's recorded thoughts with the moves, checks variations with Stockfish, and turns the game into a narrated video.
-- [create-photo-flipbook-ui](https://github.com/HaichaoLihc/create-photo-flipbook-ui) - Responsive 3D photo flipbook websites from your images.
-
-  ```bash
-  npx skills add https://github.com/haichaolihc/create-photo-flipbook-ui --skill create-photo-flipbook-ui
-  ```
-
-- [cxp-character-forge](https://github.com/CXP-2024/cxp-character-forge) - Builds an MMD-ready 3D character from one illustration.
 - [game-soundtrack](https://github.com/Vocaler-AI/music-skills/tree/main/skills/game-soundtrack) - Plans a game score by area, with looping themes, layers for exploration and combat, and a music prompt for each cue.
 
   ```bash
   npx skills add Vocaler-AI/music-skills --skill game-soundtrack
   ```
 
-- [interactive-fiction-studio](https://github.com/acatovic/wyrd-ai) - Builds browser-playable first-person text adventures with natural-language commands.
+- [la-sfx-skill](https://github.com/latentastronaut/la-sfx-skill) - Sound effects written as code: hits, risers, whooshes, UI blips, rain and thunder, timed to the frame with numpy and scipy only.
+
+  ```bash
+  claude plugin install sfx --marketplace latentastronaut/la-sfx-skill
+  ```
+
+- [music-gen-skill](https://github.com/sirruf/music-gen-skill) - Composes MIDI algorithmically and renders it with a SoundFont, fully local, no model calls.
+- [music-theory-skill](https://github.com/jamcgrath/music-theory-skill) - Jazz-influenced electronic composition with real music theory behind each choice.
+- [voice-book](https://github.com/tr1ckyf0x/voice-book) - Turns an e-book into an M4B audiobook with per-character voices on your own GPU host (Russian).
+
+## Game Assets
+
+- [blender-LPM-skill](https://github.com/ozanzeng/blender-LPM-skill) - Flat-shaded low-poly models in Blender.
+
+  ```bash
+  npx skills add https://github.com/ozanzeng/blender-lpm-skill --skill blender-lpm-skill
+  ```
+
+- [cxp-character-forge](https://github.com/CXP-2024/cxp-character-forge) - Builds an MMD-ready 3D character from one illustration.
 - [live2d-halfbody-skill](https://github.com/bellisji233/live2d-halfbody-skill) - Turns one illustration into a half-body Live2D avatar for VTube Studio.
 - [origami-3dfolder-ai](https://github.com/lejrimostfa/Origami-3Dfolder-ai) - Paints papercraft dielines with AI, then folds them in Blender into textured low-poly GLB assets with fold animations.
 - [pixel-mascot](https://github.com/cheeseburgerhere/pixel-mascot) - Turns a character description into one animated pixel-art SVG with editable idle, walk, or sleep states.
 
   ```bash
   claude plugin install pixel-mascot --marketplace cheeseburgerhere/pixel-mascot
-  ```
-
-- [pixel-path](https://github.com/jonwheatley/pixel-path) - Turns real routes into interactive pixel-art fly-throughs, with free placeholder art or paid RetroDiffusion scenery.
-
-  ```bash
-  npx skills add https://github.com/jonwheatley/pixel-path --skill pixel-path
   ```
 
 - [pixelfx](https://github.com/patch-gg/pixelfx) - Creates and remixes pixel-art effects in code, then exports sprite sheets for game engines.
@@ -374,6 +391,30 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/sunghwan0112/spritecast --skill spritecast
   ```
 
+
+## Playable Things
+
+- [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) - 77 game development skills for Godot, Unity, Unreal, Phaser, Bevy and more.
+- [chess-postmortem-skills](https://github.com/brumar/chess-postmortem-skills) - Pairs a chess player's recorded thoughts with the moves, checks variations with Stockfish, and turns the game into a narrated video.
+- [create-photo-flipbook-ui](https://github.com/HaichaoLihc/create-photo-flipbook-ui) - Responsive 3D photo flipbook websites from your images.
+
+  ```bash
+  npx skills add https://github.com/haichaolihc/create-photo-flipbook-ui --skill create-photo-flipbook-ui
+  ```
+
+- [interactive-fiction-studio](https://github.com/acatovic/wyrd-ai) - Builds browser-playable first-person text adventures with natural-language commands.
+- [papercraft](https://github.com/xikhar/papercraft) - Builds games and interactive scenes that unfold like a paper pop-up book.
+
+  ```bash
+  npx skills add https://github.com/xikhar/papercraft --skill papercraft
+  ```
+
+- [pixel-path](https://github.com/jonwheatley/pixel-path) - Turns real routes into interactive pixel-art fly-throughs, with free placeholder art or paid RetroDiffusion scenery.
+
+  ```bash
+  npx skills add https://github.com/jonwheatley/pixel-path --skill pixel-path
+  ```
+
 - [tabletop-dm](https://github.com/bradbushSFAI/tabletop-dm) - Runs a persistent text-only fantasy campaign with an AI dungeon master and a Python script that rolls dice and tracks hit points, spell slots and inventory.
 
   ```bash
@@ -381,16 +422,20 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   claude plugin install tabletop-dm@tabletop-dm
   ```
 
-- [tarot-skill](https://github.com/daman-ovo-0404/tarot-skill) - Tarot readings with 78 card meanings, 6 spreads and true-random draws (Chinese).
 - [webgpu-claude-skill](https://github.com/dgreenheck/webgpu-claude-skill) - WebGPU applications with Three.js.
 
-## Design Taste
+## Desktop and Terminal Toys
 
-- [codebase-to-course](https://github.com/zarazhangrui/codebase-to-course) - Turns any codebase into an interactive single-page HTML course.
+- [coros-widget](https://github.com/ducbvh/coros-widget) - Puts your COROS workouts on the macOS desktop as a Strava-style weekly streak calendar.
 
   ```bash
-  npx skills add https://github.com/zarazhangrui/codebase-to-course --skill codebase-to-course
+  claude plugin install coros-widget --marketplace ducbvh/coros-widget
   ```
+
+- [live-panel-skill](https://github.com/ythx-101/live-panel-skill) - Turns one JSON file into an always-running, terminal-style animated diagram.
+- [macos-desktop-widget](https://github.com/luka-sophrony-beaton/macos-desktop-widget) - Builds native macOS WidgetKit widgets with no Apple Developer account required.
+
+## Design Taste
 
 - [frontend-design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) - Distinctive, production-grade frontend interfaces, from Anthropic.
 
@@ -438,17 +483,22 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/heydamir/unslop --skill unslop
   ```
 
-- [visual-explainer](https://github.com/nicobailon/visual-explainer) - Diffs, plans and data tables as rich HTML pages or slides.
-
-  ```bash
-  npx skills add https://github.com/nicobailon/visual-explainer --skill visual-explainer
-  ```
-
 
 ## Stories and Writing
 
 - [khazix-skills](https://github.com/KKKKhazix/khazix-skills) - Skills with character, including leader, neat-freak and a house writing style (Chinese).
 - [oh-story-claudecode](https://github.com/zenstory-ai/oh-story-claudecode) - Web-novel pipeline: trend scanning, hit teardowns, outlines, foreshadowing tracking and covers (Chinese).
+
+## Divination and Ritual
+
+- [astro-tarot-bazi-divination-skills](https://github.com/CharlotteShen/astro-tarot-bazi-divination-skills) - Six divination skills with deterministic, scripted charts: natal astrology, tarot, bazi, zi wei dou shu, sukuyo and an east-west cross reading.
+- [horosa-skill](https://github.com/Horace-Maxwell/horosa-skill) - 133 Chinese metaphysics and fortune-telling tools behind one skill, with an offline runtime (Chinese).
+
+  ```bash
+  claude plugin install horosa --marketplace Horace-Maxwell/horosa-skill
+  ```
+
+- [tarot-skill](https://github.com/daman-ovo-0404/tarot-skill) - Tarot readings with 78 card meanings, 6 spreads and true-random draws (Chinese).
 
 ## Skills That Play With Skills
 
