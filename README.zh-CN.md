@@ -258,6 +258,7 @@
 
 ## 动画与视频
 
+- [animate](https://github.com/cth9191/animate) - 把分镜做成剪纸、孔版印刷或像素画等风格的动画，用代码绘制画面、合成配乐并导出 MP4。
 - [anything2explainer](https://github.com/Vincentwei1021/anything2explainer) - 输入话题，输出带旁白的讲解视频。
 
   ```bash

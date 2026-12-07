@@ -258,6 +258,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 
 ## Motion and Video
 
+- [animate](https://github.com/cth9191/animate) - Turns a storyboard into a scored animation in cut-paper, risograph, pixel art, or other styles and renders it to MP4.
 - [anything2explainer](https://github.com/Vincentwei1021/anything2explainer) - Topic in, narrated explainer video out.
 
   ```bash
