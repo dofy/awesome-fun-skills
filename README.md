@@ -322,6 +322,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 
 ## Sound and Music
 
+- [audio-to-band-score](https://github.com/kiri603/To-Sheet-Music-Skill) - Arranges a song recording for two guitars, bass, keys, and drums, then exports rehearsal scores as PDF, MIDI, and editable MuseScore files.
 - [audiogen](https://github.com/zeveck/audiogen) - Game audio from one skill: music, sound effects and character voices via ElevenLabs.
 
   ```bash

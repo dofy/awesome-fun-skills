@@ -322,6 +322,7 @@
 
 ## 声音与音乐
 
+- [audio-to-band-score](https://github.com/kiri603/To-Sheet-Music-Skill) - 把歌曲录音改编成双吉他、贝斯、键盘和鼓的排练总谱，导出 PDF、MIDI 和可编辑的 MuseScore 文件。
 - [audiogen](https://github.com/zeveck/audiogen) - 一个 skill 搞定游戏音频：配乐、音效和角色配音，经由 ElevenLabs 生成。
 
   ```bash
