@@ -4,11 +4,12 @@
 
 > 有性格、有梗、产出好玩的 Agent Skills，适用于 Claude Code、Codex、Cursor 等 agent。
 
-不收：又一个代码规范 skill。收：改变 agent 说话方式、借用别人的脑子、画画、做动画、发出声音、做游戏、给你算命、待在你桌面上、自我进化的 skill。
+不收：又一个代码规范 skill。收：改变 agent 说话方式、不再一味顺着你、借用别人的脑子、画画、做动画、发出声音、做游戏、给你算命、待在你桌面上、自我进化的 skill。
 
 ## 目录
 
 - [人格与说话方式](#人格与说话方式)
+- [直话直说](#直话直说)
 - [拷问我](#拷问我)
 - [蒸馏一个人](#蒸馏一个人)
 - [画点什么](#画点什么)
@@ -55,17 +56,33 @@
   npx skills add https://github.com/op7418/humanizer-zh --skill humanizer-zh
   ```
 
-- [i-have-adhd](https://github.com/ayghri/i-have-adhd) - 别把答案埋在第五段。
-
-  ```bash
-  npx skills add https://github.com/ayghri/i-have-adhd --skill i-have-adhd
-  ```
-
 - [no_ai_slop_writing_rules](https://github.com/realrossmanngroup/no_ai_slop_writing_rules) - 用 Louis Rossmann 的口吻写作，拒绝 AI 腔。
 - [ponytail](https://github.com/DietrichGebert/ponytail) - 让 agent 像全组最懒的资深开发一样思考：最好的代码是没写的代码。
 
   ```bash
   npx skills add https://github.com/dietrichgebert/ponytail --skill ponytail
+  ```
+
+
+## 直话直说
+
+- [anti-sycophancy](https://github.com/Telos-evals/anti-sycophancy) - 在输出前拦下四种讨好模式，再用 /sycophancy-check 给漏掉的次数打分。
+- [awesome-o](https://github.com/PrecisionUtilityGuild/Awesome-0) - 套着纸箱的机器人：提示词底气再足，生成的代码也只听合约和测试的。
+
+  ```bash
+  npx skills add PrecisionUtilityGuild/Awesome-0 --skill awesome-o
+  ```
+
+- [frank](https://github.com/huxleyli15/frank) - 不再「你说得对」：先给结论，先把你的想法说强再拆，只认证据不认语气。
+
+  ```bash
+  npx skills add huxleyli15/frank
+  ```
+
+- [i-have-adhd](https://github.com/ayghri/i-have-adhd) - 别把答案埋在第五段。
+
+  ```bash
+  npx skills add https://github.com/ayghri/i-have-adhd --skill i-have-adhd
   ```
 
 

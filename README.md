@@ -4,11 +4,12 @@ English | [简体中文](README.zh-CN.md)
 
 > Agent skills with a personality, a gimmick, or a delightful output, for Claude Code, Codex, Cursor and other agents.
 
-Not here: yet another coding-style skill. Here: skills that change how your agent talks, borrow someone's brain, draw, animate, make noise, play games, read your fortune, sit on your desktop, or improve themselves.
+Not here: yet another coding-style skill. Here: skills that change how your agent talks, refuse to flatter you, borrow someone's brain, draw, animate, make noise, play games, read your fortune, sit on your desktop, or improve themselves.
 
 ## Contents
 
 - [Personality and Voice](#personality-and-voice)
+- [Straight Talk](#straight-talk)
 - [Grill Me](#grill-me)
 - [Distill a Person](#distill-a-person)
 - [Draw Something](#draw-something)
@@ -55,17 +56,33 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/op7418/humanizer-zh --skill humanizer-zh
   ```
 
-- [i-have-adhd](https://github.com/ayghri/i-have-adhd) - Stops the agent from burying the answer in paragraph five.
-
-  ```bash
-  npx skills add https://github.com/ayghri/i-have-adhd --skill i-have-adhd
-  ```
-
 - [no_ai_slop_writing_rules](https://github.com/realrossmanngroup/no_ai_slop_writing_rules) - Writes in Louis Rossmann's voice instead of AI slop.
 - [ponytail](https://github.com/DietrichGebert/ponytail) - Makes the agent think like the laziest senior dev in the room: the best code is code never written.
 
   ```bash
   npx skills add https://github.com/dietrichgebert/ponytail --skill ponytail
+  ```
+
+
+## Straight Talk
+
+- [anti-sycophancy](https://github.com/Telos-evals/anti-sycophancy) - Catches four sycophancy patterns before they reach you, with a /sycophancy-check audit that grades how often they slipped through.
+- [awesome-o](https://github.com/PrecisionUtilityGuild/Awesome-0) - A model in a cardboard suit that keeps generated code answering to the contract when a confident prompt tries to talk it out of a guard.
+
+  ```bash
+  npx skills add PrecisionUtilityGuild/Awesome-0 --skill awesome-o
+  ```
+
+- [frank](https://github.com/huxleyli15/frank) - No "you're absolutely right": leads with the verdict, steelmans your idea then attacks it, and holds its ground on evidence instead of your tone.
+
+  ```bash
+  npx skills add huxleyli15/frank
+  ```
+
+- [i-have-adhd](https://github.com/ayghri/i-have-adhd) - Stops the agent from burying the answer in paragraph five.
+
+  ```bash
+  npx skills add https://github.com/ayghri/i-have-adhd --skill i-have-adhd
   ```
 
 
