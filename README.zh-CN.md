@@ -67,6 +67,12 @@
 ## 直话直说
 
 - [anti-sycophancy](https://github.com/Telos-evals/anti-sycophancy) - 在输出前拦下四种讨好模式，再用 /sycophancy-check 给漏掉的次数打分。
+- [antiagree](https://github.com/antiagree/antiagree) - 像没有利益关系的外部评审一样审你的方案，每条论断标明是事实还是推测，最后给 GO / ITERATE / RETHINK / KILL。
+
+  ```bash
+  claude plugin install antiagree@anthropic-plugin-directory
+  ```
+
 - [awesome-o](https://github.com/PrecisionUtilityGuild/Awesome-0) - 套着纸箱的机器人：提示词底气再足，生成的代码也只听合约和测试的。
 
   ```bash
@@ -79,10 +85,22 @@
   npx skills add huxleyli15/frank
   ```
 
+- [hegel-laozi-skill](https://github.com/bengaochuan/hegel-laozi-skill) - 黑格尔的剑治「风向标」，老子的刹车治「银弹」：回答之前先否定自己一遍。
+
+  ```bash
+  npx skills add bengaochuan/hegel-laozi-skill
+  ```
+
 - [i-have-adhd](https://github.com/ayghri/i-have-adhd) - 别把答案埋在第五段。
 
   ```bash
   npx skills add https://github.com/ayghri/i-have-adhd --skill i-have-adhd
+  ```
+
+- [nein](https://github.com/Luio111/nein) - 德式直接，附公开基准：agent 不再说「你说得太对了」，改说「Nein」。
+
+  ```bash
+  npx skills add Luio111/nein
   ```
 
 
@@ -109,12 +127,19 @@
   npx skills add https://github.com/aiwithremy/claude-skills-llm-council --skill llm-council
   ```
 
+- [neon-carbon-debate](https://github.com/tianwdong/neon-carbon-debate) - 两个旗舰模型就你的问题正面交锋，用稳态论证、事前验尸和双重关键分歧推进，编排方对双方逐条核查。
+
+  ```bash
+  npx skills add tianwdong/neon-carbon-debate
+  ```
+
 - [roast-room](https://github.com/nateherkai/roast-room) - 七位名人创业者顾问辩论并吐槽你的商业点子。
 
   ```bash
   npx skills add https://github.com/nateherkai/roast-room --skill roast-room
   ```
 
+- [socratic-tutor](https://github.com/janestreet/agent_skills/tree/master/socratic-tutor) - Jane Street 的严格家教：先摸底，再画 0–5 级技能图，一次只问一个问题，间隔复习，最后考核。
 - [vibe-check](https://github.com/TexasBedouin/vibe-check) - 把模糊想法变成可执行计划，再狠狠拷问一遍。
 
   ```bash
@@ -201,6 +226,7 @@
   npx skills add https://github.com/helloianneo/ian-xiaohei-scenes --skill ian-xiaohei-scenes
   ```
 
+- [kubai-icons](https://github.com/kubai087/kubai-icons) - 用同一只手画动效图标：每画一个都和已有图标逐项自检，直到整张清单通过。
 - [logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) - 从原则、流程到 SVG 手艺的 logo 设计。
 - [photo-revival](https://github.com/dacnay816y62-hub/photo-revival) - 把日常照片变成诗意的白纸手绘。
 
@@ -261,6 +287,7 @@
   npx skills add https://github.com/zarazhangrui/codebase-to-course --skill codebase-to-course
   ```
 
+- [codechart](https://github.com/MiscomLab/codechart) - 把 agent 的计划或改动摘要画成地图和流程图，并回到代码里核对，终端、对话和 HTML 页面都能看。
 - [diagram-design](https://github.com/cathrynlavery/diagram-design) - 杂志风编辑式图表，45 种类型。
 
   ```bash
@@ -365,7 +392,14 @@
   ```
 
 - [music-gen-skill](https://github.com/sirruf/music-gen-skill) - 算法生成 MIDI 再用 SoundFont 渲染成音频，全程本地，不调模型。
+- [music-skill](https://github.com/owoevan-dev/music-skill) - 不调音频模型，每个音符都自己写，再用采样音源和合成器演奏、混音、母带，连 MIDI、分轨和工程文件一起给你。
+
+  ```bash
+  npx skills add owoevan-dev/music-skill
+  ```
+
 - [music-theory-skill](https://github.com/jamcgrath/music-theory-skill) - 带真实乐理依据的爵士风电子乐作曲。
+- [video-score-composer](https://github.com/SJLH2004/video-score-composer) - 先读出画面在哪动，围着这些帧搭节拍网格，再用振荡器合成原创配乐，让每个剪辑点都落在一个音乐动作上。
 - [voice-book](https://github.com/tr1ckyf0x/voice-book) - 把电子书做成 M4B 有声书，按角色分配音色，在自己的 GPU 机器上跑（俄语）。
 
 ## 游戏素材
@@ -391,6 +425,8 @@
   npx skills add https://github.com/patch-gg/pixelfx --skill pixelfx
   ```
 
+- [pixelsmith](https://github.com/lightvu25/pixelsmith) - 把像素画锁在固定色板上，只改动起来的那几个像素，动画帧不会每次重画就走形。
+- [polywright](https://github.com/m4bwav/polywright) - 七个 3D skill 替你挑最省的建模路线：公开地图数据、摄影测量、图生 3D 到无界面 Blender，最后逐项核对数据。
 - [sprite-gen](https://github.com/aldegad/sprite-gen) - 干净的 2D 游戏精灵图和动画图集。
 
   ```bash
@@ -448,6 +484,13 @@
 
   ```bash
   claude plugin install coros-widget --marketplace ducbvh/coros-widget
+  ```
+
+- [givememod](https://github.com/timoncool/givememod) - 读完你的对话，现做一个合适的 Claude Code mod：计划进度条、文件面板、上下文仪表、危险命令拦截。
+
+  ```bash
+  claude plugin marketplace add timoncool/givememod
+  claude plugin install givememod@givememod
   ```
 
 - [live-panel-skill](https://github.com/ythx-101/live-panel-skill) - 一个 JSON 生成一直在跑的终端风动态图。
@@ -510,12 +553,19 @@
 ## 占卜与仪式
 
 - [astro-tarot-bazi-divination-skills](https://github.com/CharlotteShen/astro-tarot-bazi-divination-skills) - 六个占卜 skill，用脚本做确定性排盘：本命星盘、塔罗、八字、紫微斗数、宿曜、中西合参。
+- [esoteric-tarot-3d](https://github.com/gloriaowowo/esoteric-tarot-3d) - 78 张伟特牌逐张看图标注，让 AI 先看牌面再解读，另附在线抽牌页和数据集。
+
+  ```bash
+  npx skills add gloriaowowo/esoteric-tarot-3d
+  ```
+
 - [horosa-skill](https://github.com/Horace-Maxwell/horosa-skill) - 一个 skill 背后 133 个玄学术数工具，带离线 runtime。
 
   ```bash
   claude plugin install horosa --marketplace Horace-Maxwell/horosa-skill
   ```
 
+- [qintianjian](https://github.com/y16689540962-cloud/qintianjian) - 钦天监：九种中文术数共用一套零依赖排盘引擎，盘由脚本算、模型只负责翻译，每条判断都标出处等级。
 - [tarot-skill](https://github.com/daman-ovo-0404/tarot-skill) - 塔罗占卜：78 张牌义、6 种牌阵、真随机抽牌。
 
 ## Skill 玩 Skill

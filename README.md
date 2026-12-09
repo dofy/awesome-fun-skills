@@ -67,6 +67,12 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 ## Straight Talk
 
 - [anti-sycophancy](https://github.com/Telos-evals/anti-sycophancy) - Catches four sycophancy patterns before they reach you, with a /sycophancy-check audit that grades how often they slipped through.
+- [antiagree](https://github.com/antiagree/antiagree) - Reviews your plan the way an outside reviewer with no stake in it would, labels every claim fact or speculation, and ends on GO, ITERATE, RETHINK or KILL.
+
+  ```bash
+  claude plugin install antiagree@anthropic-plugin-directory
+  ```
+
 - [awesome-o](https://github.com/PrecisionUtilityGuild/Awesome-0) - A model in a cardboard suit that keeps generated code answering to the contract when a confident prompt tries to talk it out of a guard.
 
   ```bash
@@ -79,10 +85,22 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add huxleyli15/frank
   ```
 
+- [hegel-laozi-skill](https://github.com/bengaochuan/hegel-laozi-skill) - Hegel's sword against the weathervane and Laozi's brake against the silver bullet: the agent has to negate its own answer before it hands you one.
+
+  ```bash
+  npx skills add bengaochuan/hegel-laozi-skill
+  ```
+
 - [i-have-adhd](https://github.com/ayghri/i-have-adhd) - Stops the agent from burying the answer in paragraph five.
 
   ```bash
   npx skills add https://github.com/ayghri/i-have-adhd --skill i-have-adhd
+  ```
+
+- [nein](https://github.com/Luio111/nein) - German directness with an open benchmark: your agent stops saying "You're absolutely right!" and starts saying "Nein."
+
+  ```bash
+  npx skills add Luio111/nein
   ```
 
 
@@ -109,12 +127,19 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/aiwithremy/claude-skills-llm-council --skill llm-council
   ```
 
+- [neon-carbon-debate](https://github.com/tianwdong/neon-carbon-debate) - Two flagship models argue your question out with steelman, pre-mortem and double crux, while an orchestrator fact-checks both sides.
+
+  ```bash
+  npx skills add tianwdong/neon-carbon-debate
+  ```
+
 - [roast-room](https://github.com/nateherkai/roast-room) - Seven famous-founder advisors debate and roast your business idea.
 
   ```bash
   npx skills add https://github.com/nateherkai/roast-room --skill roast-room
   ```
 
+- [socratic-tutor](https://github.com/janestreet/agent_skills/tree/master/socratic-tutor) - Jane Street's strict tutor: a diagnostic, a skill map from level 0 to 5, one question at a time, spaced review and a final assessment.
 - [vibe-check](https://github.com/TexasBedouin/vibe-check) - Takes a vague idea to a buildable plan, then grills it.
 
   ```bash
@@ -201,6 +226,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/helloianneo/ian-xiaohei-scenes --skill ian-xiaohei-scenes
   ```
 
+- [kubai-icons](https://github.com/kubai087/kubai-icons) - Draws animated icons in one consistent hand, checking each new icon against the existing set until every item on the checklist passes.
 - [logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) - Logo design from principles and process to SVG craft.
 - [photo-revival](https://github.com/dacnay816y62-hub/photo-revival) - Turns everyday photos into poetic white-paper hand drawings.
 
@@ -261,6 +287,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/zarazhangrui/codebase-to-course --skill codebase-to-course
   ```
 
+- [codechart](https://github.com/MiscomLab/codechart) - Turns the agent's plan or change summary into a map or flowchart, checked against your code, in the terminal, the chat or an HTML page.
 - [diagram-design](https://github.com/cathrynlavery/diagram-design) - Editorial, magazine-style diagrams in 45 types.
 
   ```bash
@@ -365,7 +392,14 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   ```
 
 - [music-gen-skill](https://github.com/sirruf/music-gen-skill) - Composes MIDI algorithmically and renders it with a SoundFont, fully local, no model calls.
+- [music-skill](https://github.com/owoevan-dev/music-skill) - Writes every note itself instead of calling an audio model, then performs, mixes and masters it on sampled instruments and synthesizers, and hands you the MIDI, the stems and the project file.
+
+  ```bash
+  npx skills add owoevan-dev/music-skill
+  ```
+
 - [music-theory-skill](https://github.com/jamcgrath/music-theory-skill) - Jazz-influenced electronic composition with real music theory behind each choice.
+- [video-score-composer](https://github.com/SJLH2004/video-score-composer) - Reads where your footage moves, builds a tempo grid around those frames, and synthesises an original score from oscillators so every cut lands on a musical gesture.
 - [voice-book](https://github.com/tr1ckyf0x/voice-book) - Turns an e-book into an M4B audiobook with per-character voices on your own GPU host (Russian).
 
 ## Game Assets
@@ -391,6 +425,8 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/patch-gg/pixelfx --skill pixelfx
   ```
 
+- [pixelsmith](https://github.com/lightvu25/pixelsmith) - Keeps pixel art on a locked palette and patches only the pixels that move, so animation frames stay consistent instead of being redrawn from scratch.
+- [polywright](https://github.com/m4bwav/polywright) - Seven 3D skills that pick the cheapest route to a mesh, from open map data and photogrammetry to image-to-3D and headless Blender, then check the numbers.
 - [sprite-gen](https://github.com/aldegad/sprite-gen) - Clean 2D game sprites and animation atlases.
 
   ```bash
@@ -448,6 +484,13 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 
   ```bash
   claude plugin install coros-widget --marketplace ducbvh/coros-widget
+  ```
+
+- [givememod](https://github.com/timoncool/givememod) - Reads your conversation and builds the Claude Code mod that fits: a plan progress bar, a files pane, a context gauge or a risky-command guard.
+
+  ```bash
+  claude plugin marketplace add timoncool/givememod
+  claude plugin install givememod@givememod
   ```
 
 - [live-panel-skill](https://github.com/ythx-101/live-panel-skill) - Turns one JSON file into an always-running, terminal-style animated diagram.
@@ -510,12 +553,19 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 ## Divination and Ritual
 
 - [astro-tarot-bazi-divination-skills](https://github.com/CharlotteShen/astro-tarot-bazi-divination-skills) - Six divination skills with deterministic, scripted charts: natal astrology, tarot, bazi, zi wei dou shu, sukuyo and an east-west cross reading.
+- [esoteric-tarot-3d](https://github.com/gloriaowowo/esoteric-tarot-3d) - Annotates all 78 Rider-Waite cards image by image so the agent looks at the card before it reads it, with a live draw page and a dataset.
+
+  ```bash
+  npx skills add gloriaowowo/esoteric-tarot-3d
+  ```
+
 - [horosa-skill](https://github.com/Horace-Maxwell/horosa-skill) - 133 Chinese metaphysics and fortune-telling tools behind one skill, with an offline runtime (Chinese).
 
   ```bash
   claude plugin install horosa --marketplace Horace-Maxwell/horosa-skill
   ```
 
+- [qintianjian](https://github.com/y16689540962-cloud/qintianjian) - Nine Chinese divination arts on one dependency-free chart engine: scripts compute, the model only reads them out, and every judgement carries a source grade (Chinese).
 - [tarot-skill](https://github.com/daman-ovo-0404/tarot-skill) - Tarot readings with 78 card meanings, 6 spreads and true-random draws (Chinese).
 
 ## Skills That Play With Skills
