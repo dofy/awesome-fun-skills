@@ -38,10 +38,17 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/kiterlin/anti-defensive-writing --skill anti-defensive-writing
   ```
 
+- [be-ambitious](https://github.com/robonuggets/be-ambitious) - Turns Felix Rieseberg's three kinds of ambition into steps, so the agent aims higher, deeper and wider than the task you typed.
 - [caveman](https://github.com/JuliusBrussee/caveman) - Why use many token when few token do trick. Makes the agent talk like a caveman to save tokens.
 
   ```bash
   npx skills add https://github.com/juliusbrussee/caveman --skill caveman
+  ```
+
+- [delusional](https://github.com/amazadfar/delusional) - Bans the consensus answer, writes the headline experts would call impossible, and makes the agent hunt the breakthrough instead.
+
+  ```bash
+  npx skills add amazadfar/delusional
   ```
 
 - [humanizer](https://github.com/blader/humanizer) - Removes signs of AI-generated writing from text.
@@ -240,6 +247,12 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/nousresearch/hermes-agent --skill pixel-art
   ```
 
+- [pixelcore](https://github.com/xikhar/pixelcore) - Composes every pixel-art frame from depth planes, materials and light operators instead of sprite sheets, for stills, posters, characters and seamless loops.
+
+  ```bash
+  npx skills add xikhar/pixelcore
+  ```
+
 - [site-to-map](https://github.com/dofy/site-to-map) - Turns a personal homepage or navigation site into a folded-paper 3D map where categories are towns and links are buildings.
 - [sketchy](https://github.com/ddkbs/sketchy) - Draws interactive, hand-sketched diagrams in Claude chat with hover details and step-by-step walkthroughs.
 - [slack-gif-creator](https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator) - Animated GIFs sized for Slack, from Anthropic.
@@ -295,10 +308,23 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   ```
 
 - [graphify](https://github.com/Graphify-Labs/graphify) - Turns a codebase, with its docs, SQL schemas, configs and PDFs, into a queryable knowledge graph, with local AST parsing and every edge explained.
+- [inkworks](https://github.com/Moh4696/inkworks-skill) - Interactive 3D "how it works" pages that look like an engineering drawing.
+
+  ```bash
+  npx skills add Moh4696/inkworks-skill
+  ```
+
+- [iso-figure](https://github.com/MrBongoC/ai-iso-skill) - Name an object and get one HTML file back: a hairline isometric drawing on a numbered plate, with parts that work when you press them.
 - [lanshu-animated-architecture-diagram](https://github.com/cclank/lanshu-animated-architecture-diagram) - Hand-drawn, animated architecture diagrams.
 
   ```bash
   npx skills add https://github.com/cclank/lanshu-animated-architecture-diagram --skill lanshu-animated-architecture-diagram
+  ```
+
+- [stack-diagram](https://github.com/caru-ini/stack-diagram) - Describe your stack in a sentence and get an architecture diagram with the official logos on it.
+
+  ```bash
+  npx skills add caru-ini/stack-diagram
   ```
 
 - [system-atlas](https://github.com/inkboard/system-atlas) - Turns an architecture discussion into an explorable isometric atlas.
@@ -330,6 +356,12 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/latent-spaces/brag --skill brag
   ```
 
+- [cinematic-film](https://github.com/Moh4696/cinematic-skill) - Narrated cinematic films built entirely from code, no footage and no video model.
+
+  ```bash
+  npx skills add Moh4696/cinematic-skill
+  ```
+
 - [claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts) - Animated story shorts with 2D characters in a 3D world, built on three.js and Remotion.
 - [code-animation-prompts](https://github.com/XiaoyeCodes/code-animation-prompts) - 341 code animation styles with reference frames and an offline picker.
 
@@ -349,6 +381,8 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/alchaincyf/huashu-art-motion --skill huashu-art-motion
   ```
 
+- [line-art-animation](https://github.com/JDhruv14/line-art-animation) - Ink-on-paper figures that walk, ride and react, drawn live in SVG in scenes that run from day to night.
+- [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) - Looksmaxxing for motion graphics: measures type, easing and timing against named values, then re-snaps the shot until it reads as made by a human.
 - [remotion-video](https://github.com/TechNomadCode/AI-Product-Development-Toolkit/tree/main/agent-skills/remotion-video) - Turns product copy and brand assets into a storyboard, then renders the approved scenes and synthesized sound effects as an MP4.
 - [vibe-creating-skill](https://github.com/Alisa0808/vibe-creating-skill) - Rewrites rough ideas into model-ready text-to-video prompts.
 - [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) - Cinematic, editable product promos with Remotion shot recipes.
@@ -361,6 +395,12 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 
   ```bash
   npx skills add https://github.com/feicaiclub/video-spec-builder --skill video-spec-builder
+  ```
+
+- [wish-motion](https://github.com/wish-motion/skills) - Three skills that chain code animation, Blender 3D and CC0 real-instrument audio into one finished film (Chinese).
+
+  ```bash
+  npx skills add wish-motion/skills
   ```
 
 
@@ -401,6 +441,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 - [music-theory-skill](https://github.com/jamcgrath/music-theory-skill) - Jazz-influenced electronic composition with real music theory behind each choice.
 - [video-score-composer](https://github.com/SJLH2004/video-score-composer) - Reads where your footage moves, builds a tempo grid around those frames, and synthesises an original score from oscillators so every cut lands on a musical gesture.
 - [voice-book](https://github.com/tr1ckyf0x/voice-book) - Turns an e-book into an M4B audiobook with per-character voices on your own GPU host (Russian).
+- [xsxb-band](https://github.com/sparklecatta-lang/XSXB-Band) - The agent writes a score where every note can be changed, then a local studio plays it on real recorded instruments and exports WAV, MIDI and stems (Chinese).
 
 ## Game Assets
 
@@ -410,6 +451,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/ozanzeng/blender-lpm-skill --skill blender-lpm-skill
   ```
 
+- [blender-skills](https://github.com/EL4CTEO/blender-skills) - 28 tested Blender skills covering animation, character rigging, clothing, environment kits, export pipelines and asset QA.
 - [cxp-character-forge](https://github.com/CXP-2024/cxp-character-forge) - Builds an MMD-ready 3D character from one illustration.
 - [live2d-halfbody-skill](https://github.com/bellisji233/live2d-halfbody-skill) - Turns one illustration into a half-body Live2D avatar for VTube Studio.
 - [origami-3dfolder-ai](https://github.com/lejrimostfa/Origami-3Dfolder-ai) - Paints papercraft dielines with AI, then folds them in Blender into textured low-poly GLB assets with fold animations.
@@ -497,6 +539,12 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 - [macos-desktop-widget](https://github.com/luka-sophrony-beaton/macos-desktop-widget) - Builds native macOS WidgetKit widgets with no Apple Developer account required.
 
 ## Design Taste
+
+- [awwwards](https://github.com/juliobsz/skills) - Builds award-caliber websites from one line, with a companion jury skill that scores the result.
+
+  ```bash
+  npx skills add juliobsz/skills -g
+  ```
 
 - [frontend-design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) - Distinctive, production-grade frontend interfaces, from Anthropic.
 
@@ -593,6 +641,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 - [awesome-claude-skills (ComposioHQ)](https://github.com/ComposioHQ/awesome-claude-skills) - Claude skills, resources and tools.
 - [awesome-claude-skills (travisvn)](https://github.com/travisvn/awesome-claude-skills) - Claude skills, focused on Claude Code.
 - [awesome-design-skills](https://github.com/bergside/awesome-design-skills) - DESIGN.md and SKILL.md design systems.
+- [awesome-skills](https://github.com/Sagargupta16/awesome-skills) - CI-checked agent skills with a searchable site rebuilt from the list every hour.
 - [LobeHub Skills Marketplace](https://lobehub.com/skills) - Searchable agent skills marketplace with curated collections.
 
 ## Contributing

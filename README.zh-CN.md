@@ -38,10 +38,17 @@
   npx skills add https://github.com/kiterlin/anti-defensive-writing --skill anti-defensive-writing
   ```
 
+- [be-ambitious](https://github.com/robonuggets/be-ambitious) - 把 Felix Rieseberg 讲的三种野心拆成步骤，让 agent 瞄得比你随手输入的那句更高、更深、更广。
 - [caveman](https://github.com/JuliusBrussee/caveman) - why use many token when few token do trick。让 agent 像原始人一样说话，省 token。
 
   ```bash
   npx skills add https://github.com/juliusbrussee/caveman --skill caveman
+  ```
+
+- [delusional](https://github.com/amazadfar/delusional) - 禁用共识答案，先写一个专家会说"不可能"的标题，逼 agent 去找那个突破性答案。
+
+  ```bash
+  npx skills add amazadfar/delusional
   ```
 
 - [humanizer](https://github.com/blader/humanizer) - 抹掉文字里的 AI 味。
@@ -240,6 +247,12 @@
   npx skills add https://github.com/nousresearch/hermes-agent --skill pixel-art
   ```
 
+- [pixelcore](https://github.com/xikhar/pixelcore) - 不拼精灵图，每一帧都用景深层、材质和光照算子现场合成：静帧、海报、角色、无缝循环都能画。
+
+  ```bash
+  npx skills add xikhar/pixelcore
+  ```
+
 - [site-to-map](https://github.com/dofy/site-to-map) - 把个人主页或导航站变成折纸风 3D 地图，分类是城，链接是建筑。
 - [sketchy](https://github.com/ddkbs/sketchy) - 在 Claude 对话中绘制交互式手绘图，读者可悬停查看细节，逐步跟随讲解。
 - [slack-gif-creator](https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator) - 适配 Slack 尺寸的动图，Anthropic 官方。
@@ -295,10 +308,23 @@
   ```
 
 - [graphify](https://github.com/Graphify-Labs/graphify) - 把代码库连同文档、SQL schema、配置和 PDF 一起变成可查询的知识图谱，本地 AST 解析，每条边都能解释来源。
+- [inkworks](https://github.com/Moh4696/inkworks-skill) - 做成工程制图样子的交互式 3D「原理拆解」页面。
+
+  ```bash
+  npx skills add Moh4696/inkworks-skill
+  ```
+
+- [iso-figure](https://github.com/MrBongoC/ai-iso-skill) - 说一个物件名，回你一个 HTML 文件：编号图板上的细线等轴测图，零件按下去真的会动。
 - [lanshu-animated-architecture-diagram](https://github.com/cclank/lanshu-animated-architecture-diagram) - 手绘风动态架构图。
 
   ```bash
   npx skills add https://github.com/cclank/lanshu-animated-architecture-diagram --skill lanshu-animated-architecture-diagram
+  ```
+
+- [stack-diagram](https://github.com/caru-ini/stack-diagram) - 一句话描述你的技术栈，输出带官方 logo 的架构图。
+
+  ```bash
+  npx skills add caru-ini/stack-diagram
   ```
 
 - [system-atlas](https://github.com/inkboard/system-atlas) - 把架构讨论变成可探索的等距地图集。
@@ -330,6 +356,12 @@
   npx skills add https://github.com/latent-spaces/brag --skill brag
   ```
 
+- [cinematic-film](https://github.com/Moh4696/cinematic-skill) - 全靠代码做出的带旁白电影感短片，不用素材也不调视频模型。
+
+  ```bash
+  npx skills add Moh4696/cinematic-skill
+  ```
+
 - [claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts) - 3D 世界里的 2D 角色动画短片，基于 three.js 和 Remotion。
 - [code-animation-prompts](https://github.com/XiaoyeCodes/code-animation-prompts) - 341 种代码动画风格，带参考静帧和离线挑选器。
 
@@ -349,6 +381,8 @@
   npx skills add https://github.com/alchaincyf/huashu-art-motion --skill huashu-art-motion
   ```
 
+- [line-art-animation](https://github.com/JDhruv14/line-art-animation) - 纸上钢笔线稿里的小人会走路、骑车、有反应，全程 SVG 实时绘制，场景还能从白天过到夜晚。
+- [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) - 给动态图形做"颜值优化"：把字重、缓动和节奏逐项量成具体数值，再重新吸附，直到看起来像人做的。
 - [remotion-video](https://github.com/TechNomadCode/AI-Product-Development-Toolkit/tree/main/agent-skills/remotion-video) - 用产品文案和品牌素材设计分镜，确认后用代码生成动画与音效，导出 MP4 短片。
 - [vibe-creating-skill](https://github.com/Alisa0808/vibe-creating-skill) - 把粗糙点子改写成可直接用的文生视频提示词。
 - [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) - 基于 Remotion 镜头配方的电影感可编辑产品宣传片。
@@ -361,6 +395,12 @@
 
   ```bash
   npx skills add https://github.com/feicaiclub/video-spec-builder --skill video-spec-builder
+  ```
+
+- [wish-motion](https://github.com/wish-motion/skills) - 三个 skill 把代码动画、Blender 3D 和 CC0 真乐器录音串成一条成片流水线。
+
+  ```bash
+  npx skills add wish-motion/skills
   ```
 
 
@@ -401,6 +441,7 @@
 - [music-theory-skill](https://github.com/jamcgrath/music-theory-skill) - 带真实乐理依据的爵士风电子乐作曲。
 - [video-score-composer](https://github.com/SJLH2004/video-score-composer) - 先读出画面在哪动，围着这些帧搭节拍网格，再用振荡器合成原创配乐，让每个剪辑点都落在一个音乐动作上。
 - [voice-book](https://github.com/tr1ckyf0x/voice-book) - 把电子书做成 M4B 有声书，按角色分配音色，在自己的 GPU 机器上跑（俄语）。
+- [xsxb-band](https://github.com/sparklecatta-lang/XSXB-Band) - 小宝乐队：agent 写出每个音都能改的乐谱，本地工作室用真人录音的乐器演奏出来，导出 WAV、MIDI 和分轨。
 
 ## 游戏素材
 
@@ -409,6 +450,8 @@
   ```bash
   npx skills add https://github.com/ozanzeng/blender-lpm-skill --skill blender-lpm-skill
   ```
+
+- [blender-skills](https://github.com/EL4CTEO/blender-skills) - 28 个经过测试的 Blender skill，覆盖动画、角色绑定、服装、场景套件、导出管线和素材质检。
 
 - [cxp-character-forge](https://github.com/CXP-2024/cxp-character-forge) - 一张插画生成可用于 MMD 的 3D 角色。
 - [live2d-halfbody-skill](https://github.com/bellisji233/live2d-halfbody-skill) - 一张插画生成 VTube Studio 可用的半身 Live2D 形象。
@@ -497,6 +540,12 @@
 - [macos-desktop-widget](https://github.com/luka-sophrony-beaton/macos-desktop-widget) - 不用 Apple 开发者账号，也能做原生 macOS WidgetKit 桌面组件。
 
 ## 设计品味
+
+- [awwwards](https://github.com/juliobsz/skills) - 一句话做出能拿奖级别的网站，另配一个评审 skill 给结果打分。
+
+  ```bash
+  npx skills add juliobsz/skills -g
+  ```
 
 - [frontend-design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) - 有辨识度、可上线的前端界面，Anthropic 官方。
 
@@ -593,6 +642,7 @@
 - [awesome-claude-skills (ComposioHQ)](https://github.com/ComposioHQ/awesome-claude-skills) - Claude skills、资源和工具。
 - [awesome-claude-skills (travisvn)](https://github.com/travisvn/awesome-claude-skills) - 偏 Claude Code 的 Claude skills。
 - [awesome-design-skills](https://github.com/bergside/awesome-design-skills) - DESIGN.md 和 SKILL.md 设计系统。
+- [awesome-skills](https://github.com/Sagargupta16/awesome-skills) - 经 CI 校验的 agent skill 列表，配一个每小时重建的可搜索站点。
 - [LobeHub Skills Marketplace](https://lobehub.com/skills) - 可搜索的 agent skill 市场，带精选合集。
 
 ## 参与贡献
