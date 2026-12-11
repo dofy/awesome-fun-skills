@@ -20,6 +20,7 @@ Each entry must:
 - Add it to both `README.md` and `README.zh-CN.md`, in alphabetical order within the matching section.
 - Use the format `- [name](link) - Description.` The description starts with an uppercase letter (English) and ends with a period.
 - Do not add star counts or badges to entries.
+- Run `node scripts/update-stats.mjs` and include the result. It refreshes the totals above the Contents list and the count after each Contents link; those numbers are generated, so do not edit them by hand.
 - Use a pull request title like `Add skill-name`.
 
 Thank you for your suggestions!

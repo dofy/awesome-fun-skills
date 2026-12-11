@@ -34,6 +34,20 @@ prompt cannot hang the job.
   the commit message when you use the exception.
 - Commit only the changes for your task. Keep other local changes as they are.
 
+## Counts in the READMEs
+
+The summary line above the Contents list and the number after each Contents link are generated.
+Do not edit them by hand. After you add or remove an entry or a section, run:
+
+```bash
+node scripts/update-stats.mjs
+```
+
+It recounts both files, rewrites the numbers and the date, and fails if the two files disagree.
+Include its changes in the same commit as the entry. `node scripts/update-stats.mjs --check`
+reports whether the numbers are current without writing anything. The date it writes is the day
+the count was taken, in Asia/Shanghai.
+
 ## When a push is rejected
 
 `! [rejected] main -> main (fetch first)` or `non-fast-forward` means the remote has commits

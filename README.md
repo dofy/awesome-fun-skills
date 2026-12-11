@@ -6,23 +6,27 @@ English | [简体中文](README.zh-CN.md)
 
 Not here: yet another coding-style skill. Here: skills that change how your agent talks, refuse to flatter you, borrow someone's brain, draw, animate, make noise, play games, read your fortune, sit on your desktop, or improve themselves.
 
+<!-- stats -->
+**166 skills** in 15 categories · last counted 2026-12-11
+<!-- /stats -->
+
 ## Contents
 
-- [Personality and Voice](#personality-and-voice)
-- [Straight Talk](#straight-talk)
-- [Grill Me](#grill-me)
-- [Distill a Person](#distill-a-person)
-- [Draw Something](#draw-something)
-- [Explain and Diagram](#explain-and-diagram)
-- [Motion and Video](#motion-and-video)
-- [Sound and Music](#sound-and-music)
-- [Game Assets](#game-assets)
-- [Playable Things](#playable-things)
-- [Desktop and Terminal Toys](#desktop-and-terminal-toys)
-- [Design Taste](#design-taste)
-- [Stories and Writing](#stories-and-writing)
-- [Divination and Ritual](#divination-and-ritual)
-- [Skills That Play With Skills](#skills-that-play-with-skills)
+- [Personality and Voice](#personality-and-voice) (8)
+- [Straight Talk](#straight-talk) (7)
+- [Grill Me](#grill-me) (10)
+- [Distill a Person](#distill-a-person) (11)
+- [Draw Something](#draw-something) (20)
+- [Explain and Diagram](#explain-and-diagram) (17)
+- [Motion and Video](#motion-and-video) (19)
+- [Sound and Music](#sound-and-music) (17)
+- [Game Assets](#game-assets) (15)
+- [Playable Things](#playable-things) (10)
+- [Desktop and Terminal Toys](#desktop-and-terminal-toys) (3)
+- [Design Taste](#design-taste) (14)
+- [Stories and Writing](#stories-and-writing) (2)
+- [Divination and Ritual](#divination-and-ritual) (7)
+- [Skills That Play With Skills](#skills-that-play-with-skills) (6)
 
 ## Personality and Voice
 
