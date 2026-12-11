@@ -122,6 +122,7 @@
   npx skills add https://github.com/mattpocock/skills --skill grill-me
   ```
 
+- [grill-with-ui](https://github.com/jasonku09/grill-with-ui) - 把「拷问」从终端搬到本地网页：每个问题是一张卡片，可以乱序回答、先放着，也可以单独拉出来一条条讨论。
 - [learning-opportunities](https://github.com/DrCatHicks/learning-opportunities) - 把 AI 辅助编程变成人的刻意练习。
 
   ```bash
@@ -184,6 +185,7 @@
 
 - [minimalist-entrepreneur](https://github.com/slavingia/skills) - 把 Sahil Lavingia 的《The Minimalist Entrepreneur》做成 skill。
 - [nuwa-skill](https://github.com/alchaincyf/nuwa-skill) - 女娲.skill：蒸馏任何人的心智模型、决策启发式和表达 DNA。
+- [persona-loop](https://github.com/Eas00000n/persona-loop) - 用真正上线的模型跑几百条回复，让看不到人设的 reviewer agent 一条条盲审，再指出是人设里的哪句话露了馅。
 - [writing-dna-skill](https://github.com/larashero3-dotcom/writing-dna-skill) - 写作蒸馏器，复刻任意文风。
 
   ```bash
@@ -294,6 +296,7 @@
   npx skills add https://github.com/tt-a1i/archify --skill archify
   ```
 
+- [cinematic-deck](https://github.com/romanticamaj/cinematic-deck) - 把一场演讲、一堂课或一份大纲变成有叙事的 3D 电影式讲稿，输出单个离线 HTML，可以一拍一拍地讲，也能当短片播。
 - [codebase-to-course](https://github.com/zarazhangrui/codebase-to-course) - 把任意代码库变成交互式单页 HTML 课程。
 
   ```bash
@@ -305,6 +308,12 @@
 
   ```bash
   npx skills add https://github.com/cathrynlavery/diagram-design --skill diagram-design
+  ```
+
+- [drawio-design](https://github.com/MitchStares/drawio-design) - 把图表画成原生可编辑的 draw.io 文件，52 种图型、品牌配置，外加一个技术校验器。
+
+  ```bash
+  npx skills add MitchStares/drawio-design
   ```
 
 - [graphify](https://github.com/Graphify-Labs/graphify) - 把代码库连同文档、SQL schema、配置和 PDF 一起变成可查询的知识图谱，本地 AST 解析，每条边都能解释来源。
@@ -321,6 +330,7 @@
   npx skills add https://github.com/cclank/lanshu-animated-architecture-diagram --skill lanshu-animated-architecture-diagram
   ```
 
+- [paper-terrain](https://github.com/alexanderchen/paper-terrain) - 几百年的历史地图做成 3D 纸质地形：28 个地点、可切换的地图版本，还能来一趟带生成音效的导览飞行。
 - [stack-diagram](https://github.com/caru-ini/stack-diagram) - 一句话描述你的技术栈，输出带官方 logo 的架构图。
 
   ```bash
@@ -382,6 +392,12 @@
   ```
 
 - [line-art-animation](https://github.com/JDhruv14/line-art-animation) - 纸上钢笔线稿里的小人会走路、骑车、有反应，全程 SVG 实时绘制，场景还能从白天过到夜晚。
+- [make-the-film](https://github.com/JamesDimachkie/make-the-film) - 57 行的短片 skill：渲染器自己写，音频和画面跑同一个时钟，不用视频框架也不套模板。
+
+  ```bash
+  npx skills add JamesDimachkie/make-the-film
+  ```
+
 - [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) - 给动态图形做"颜值优化"：把字重、缓动和节奏逐项量成具体数值，再重新吸附，直到看起来像人做的。
 - [remotion-video](https://github.com/TechNomadCode/AI-Product-Development-Toolkit/tree/main/agent-skills/remotion-video) - 用产品文案和品牌素材设计分镜，确认后用代码生成动画与音效，导出 MP4 短片。
 - [vibe-creating-skill](https://github.com/Alisa0808/vibe-creating-skill) - 把粗糙点子改写成可直接用的文生视频提示词。
@@ -401,6 +417,12 @@
 
   ```bash
   npx skills add wish-motion/skills
+  ```
+
+- [wrap-anything](https://github.com/Butter-Creatives/wrap-anything) - 把你自己的数据做成竖屏动画年度总结，Spotify Wrapped 那个味道。
+
+  ```bash
+  npx skills add Butter-Creatives/wrap-anything
   ```
 
 
@@ -431,6 +453,12 @@
   claude plugin install sfx --marketplace latentastronaut/la-sfx-skill
   ```
 
+- [lumina-sfx](https://github.com/LuminaBench/lumina-sfx) - 一间离线音效工作室：从 2,882 个可编辑音效里调出一次按键声，或叠出一场海岸风暴，导出 WAV 给游戏、应用和视频用。
+
+  ```bash
+  npx skills add LuminaBench/lumina-sfx -g
+  ```
+
 - [music-gen-skill](https://github.com/sirruf/music-gen-skill) - 算法生成 MIDI 再用 SoundFont 渲染成音频，全程本地，不调模型。
 - [music-skill](https://github.com/owoevan-dev/music-skill) - 不调音频模型，每个音符都自己写，再用采样音源和合成器演奏、混音、母带，连 MIDI、分轨和工程文件一起给你。
 
@@ -439,6 +467,14 @@
   ```
 
 - [music-theory-skill](https://github.com/jamcgrath/music-theory-skill) - 带真实乐理依据的爵士风电子乐作曲。
+- [ReelCue](https://github.com/bmz404/ReelCue) - 给它一个你喜欢配乐的视频，再给它你自己的片子，它会重新作曲、把音效卡在关键动作上，同时不动原来的对白。
+- [sfx-skill](https://github.com/owoevan-dev/sfx-skill) - 把原创音效做成可编辑的合成层加 CC0 实录素材，再批量出变体、统一电平，按游戏引擎的要求导出。
+
+  ```bash
+  npx skills add owoevan-dev/sfx-skill
+  ```
+
+- [shouzhuo-sfx](https://github.com/Shouzhuo03/Shouzhuo-SFX-skill) - 读动画代码找出关键动作，顺着时间轴把对应的音效配上去。
 - [video-score-composer](https://github.com/SJLH2004/video-score-composer) - 先读出画面在哪动，围着这些帧搭节拍网格，再用振荡器合成原创配乐，让每个剪辑点都落在一个音乐动作上。
 - [voice-book](https://github.com/tr1ckyf0x/voice-book) - 把电子书做成 M4B 有声书，按角色分配音色，在自己的 GPU 机器上跑（俄语）。
 - [xsxb-band](https://github.com/sparklecatta-lang/XSXB-Band) - 小宝乐队：agent 写出每个音都能改的乐谱，本地工作室用真人录音的乐器演奏出来，导出 WAV、MIDI 和分轨。
@@ -455,7 +491,14 @@
 
 - [cxp-character-forge](https://github.com/CXP-2024/cxp-character-forge) - 一张插画生成可用于 MMD 的 3D 角色。
 - [live2d-halfbody-skill](https://github.com/bellisji233/live2d-halfbody-skill) - 一张插画生成 VTube Studio 可用的半身 Live2D 形象。
+- [maneki-vfx](https://github.com/francosae/maneki-vfx) - 给 Godot 4 做游戏特效：写成 JSON 再编译成 GLSL，你描述一个效果，agent 就把它搭出来，附 63 个示例、12 种风格。
+
+  ```bash
+  npx skills add francosae/maneki-vfx
+  ```
+
 - [origami-3dfolder-ai](https://github.com/lejrimostfa/Origami-3Dfolder-ai) - 用 AI 为纸模展开图上色，再在 Blender 中折成带折叠动画的低多边形 GLB 素材。
+- [paper-vinyl](https://github.com/Rain-dust/paper-vinyl) - 用纯 Three.js 把旋转唱片做成一个微缩世界：唱针落下，盘面上的地形、建筑和道具随第一圈转动依次展开。
 - [pixel-mascot](https://github.com/cheeseburgerhere/pixel-mascot) - 把角色描述变成一个像素动画 SVG，可在本地编辑器中逐像素调整待机、行走或睡眠动作。
 
   ```bash
@@ -488,6 +531,8 @@
   npx skills add https://github.com/sunghwan0112/spritecast --skill spritecast
   ```
 
+- [unrender](https://github.com/chingswy/unrender) - 把一张照片变成 Blender Python 代码再用 Cycles 渲染：网格、材质、灯光全是代码写出来的，不做三维重建也不导模型。
+
 
 ## 能玩的东西
 
@@ -512,6 +557,13 @@
   npx skills add https://github.com/jonwheatley/pixel-path --skill pixel-path
   ```
 
+- [rea-games](https://github.com/erkamyaman/rea-games) - 逆向一个游戏，用另一个引擎重做，再逐帧证明重做的版本玩起来一模一样，行为规格写成公开的 GAME.md 格式。
+
+  ```bash
+  claude plugin marketplace add erkamyaman/rea-games
+  claude plugin install rea-games@rea-games
+  ```
+
 - [tabletop-dm](https://github.com/bradbushSFAI/tabletop-dm) - 主持可存档续玩的文字跑团，由 Python 脚本掷骰并记录生命值、法术位和物品。
 
   ```bash
@@ -522,6 +574,12 @@
 - [webgpu-claude-skill](https://github.com/dgreenheck/webgpu-claude-skill) - 用 Three.js 做 WebGPU 应用。
 
 ## 桌面与终端小玩意
+
+- [asciify-engine](https://github.com/ayangabryl/asciify-engine) - 给终端和网页用的 ASCII 引擎：40 个 GPU 绘制的界面组件、动态背景，图片、GIF、视频和 3D 都能转成字符。
+
+  ```bash
+  npx skills add ayangabryl/asciify-engine
+  ```
 
 - [coros-widget](https://github.com/ducbvh/coros-widget) - 把 COROS 运动记录做成 macOS 桌面上的 Strava 风周连续打卡日历。
 
@@ -547,6 +605,7 @@
   npx skills add juliobsz/skills -g
   ```
 
+- [design-interview](https://github.com/Zazai840/design-interview) - 像资深产品设计师那样问你一轮，然后写出一套只装着你的品味的设计系统。
 - [frontend-design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) - 有辨识度、可上线的前端界面，Anthropic 官方。
 
   ```bash
@@ -563,6 +622,12 @@
 
   ```bash
   npx skills add https://github.com/op7418/guizang-social-card-skill --skill guizang-social-card-skill
+  ```
+
+- [hallmark](https://github.com/Nutlope/hallmark) - 一个拒绝看起来像 AI 做的设计 skill，自带五十套主题，还能按名字重做或审查。
+
+  ```bash
+  npx skills add nutlope/hallmark -g
   ```
 
 - [huashu-design](https://github.com/alchaincyf/huashu-design) - 花叔设计：一句话拿回能交付的网页、App 原型、PPTX、动画、信息图。
@@ -619,6 +684,7 @@
 
 ## Skill 玩 Skill
 
+- [cos-topconf-skill](https://github.com/OrrrGE/cos-topconf-skill) - 元 skill：读完某个方向的顶会论文，提炼成一个独立可安装的科研与写作 skill，每条结论都要机械回查原文。
 - [darwin-skill](https://github.com/alchaincyf/darwin-skill) - 达尔文.skill：评估、改进、测试、保留或回滚，让 skill 自己进化。
 
   ```bash
@@ -631,6 +697,12 @@
 
   ```bash
   npx skills add https://github.com/anthropics/skills --skill skill-creator
+  ```
+
+- [skillland](https://github.com/skillland-io/skills) - 三个用来造、查、修其他 skill 的 skill，校验器的每条规则都引用它依据的官方说明。
+
+  ```bash
+  npx skills add skillland-io/skills
   ```
 
 
