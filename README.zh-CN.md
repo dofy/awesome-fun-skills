@@ -98,6 +98,18 @@
   npx skills add bengaochuan/hegel-laozi-skill
   ```
 
+- [heavy-truth](https://github.com/duck1044/heavy-truth) - 遇到带着答案来的提问，先说清前提本身不成立；你空口推回去，它也不改口。
+
+  ```bash
+  npx skills add duck1044/heavy-truth
+  ```
+
+- [heizi-shuohua](https://github.com/buttercannfly/heizi-shuohua) - 一个脾气不好的黑盒访客，只拿证据给你的网站、仓库或商业计划打 P0-P3，还能开「上诉法庭」跟你对嘴，外加一面公开的耻辱墙。
+
+  ```bash
+  npx skills add buttercannfly/heizi-shuohua
+  ```
+
 - [i-have-adhd](https://github.com/ayghri/i-have-adhd) - 别把答案埋在第五段。
 
   ```bash
@@ -108,6 +120,13 @@
 
   ```bash
   npx skills add Luio111/nein
+  ```
+
+- [netclaude](https://github.com/omer-faruk-g/NetClaude) - 只有一个 SKILL.md：禁用「好主意！」，第一句就把问题说出来，每条都写成缺陷、技术影响和硬解法。
+- [tough-partner](https://github.com/tonydzi/anti-sycophancy-persona) - 一个会跟你吵架的工作伙伴：反对意见逐条编号，只被证据说服、不被态度推动，还留一份日志记下她哪部分人格始终没触发。
+
+  ```bash
+  npx skills add tonydzi/anti-sycophancy-persona
   ```
 
 
@@ -310,6 +329,12 @@
   npx skills add https://github.com/cathrynlavery/diagram-design --skill diagram-design
   ```
 
+- [diagramsmith](https://github.com/Zune2004/diagramsmith) - 在本机画 Mermaid 和手绘白板风格的图，再打包成一个交互式 HTML：能钻进子图、能走导览，还有七种风格可切换。
+
+  ```bash
+  npx skills add Zune2004/diagramsmith
+  ```
+
 - [drawio-design](https://github.com/MitchStares/drawio-design) - 把图表画成原生可编辑的 draw.io 文件，52 种图型、品牌配置，外加一个技术校验器。
 
   ```bash
@@ -349,6 +374,8 @@
   npx skills add https://github.com/nicobailon/visual-explainer --skill visual-explainer
   ```
 
+- [visualize](https://github.com/Aaryan1524/Visualize) - 一句话换一个可交互的 3D 剖面图，或一台布劳恩风格的实体仪器；背后是跑得通的仿真模型，并在无头浏览器里验收过。
+
 
 ## 动画与视频
 
@@ -385,6 +412,12 @@
   npx skills add https://github.com/kelvinkn17/skills --skill fun-isometric
   ```
 
+- [guizang-audio-drama-skill](https://github.com/op7418/guizang-audio-drama-skill) - 把 AI 生成的多人广播剧做成带插画的 1080p 视频，画面里还把每句话的提示词演给你看；只出静态图，运动和特效都由代码完成，不调视频模型。
+
+  ```bash
+  npx skills add https://github.com/op7418/guizang-audio-drama-skill --skill guizang-audio-drama-skill
+  ```
+
 - [huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion) - 35 种艺术风格，用代码让画动起来。
 
   ```bash
@@ -400,6 +433,7 @@
 
 - [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) - 给动态图形做"颜值优化"：把字重、缓动和节奏逐项量成具体数值，再重新吸附，直到看起来像人做的。
 - [remotion-video](https://github.com/TechNomadCode/AI-Product-Development-Toolkit/tree/main/agent-skills/remotion-video) - 用产品文案和品牌素材设计分镜，确认后用代码生成动画与音效，导出 MP4 短片。
+- [threejs-cinematic-scenes](https://github.com/michaelheina/threejs-cinematic-skill-for-agents) - 给一张参考图，还你一个实时渲染的 three.js 场景，拍得像电影：镜头后处理链、体积光、跟着音乐剪的镜头，仓库里还放了两支成片的完整源码。
 - [vibe-creating-skill](https://github.com/Alisa0808/vibe-creating-skill) - 把粗糙点子改写成可直接用的文生视频提示词。
 - [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) - 基于 Remotion 镜头配方的电影感可编辑产品宣传片。
 
@@ -441,6 +475,7 @@
   npx skills add https://github.com/abagames/agentic-gamedev-skills --skill building-era-authentic-game-audio
   ```
 
+- [dancing-notes](https://github.com/SyanChen7/dancing-notes) - 发光小球沿着真实符头一路跳过去，在纸面上拖出光痕，做成 3D 曲谱动画。
 - [game-soundtrack](https://github.com/Vocaler-AI/music-skills/tree/main/skills/game-soundtrack) - 按游戏区域设计配乐，规划可循环的主题、探索与战斗时叠加的声部，并为每段配乐写生成提示词。
 
   ```bash
@@ -459,6 +494,7 @@
   npx skills add LuminaBench/lumina-sfx -g
   ```
 
+- [music-composition-skills](https://github.com/jtydhr88/music-composition-skills) - 29 个作曲编曲 skill，来自 50 本书和 62 首实测编曲：先把需求写成编曲规格单，再编译成 Suno、YuE2 或制谱软件的输入。
 - [music-gen-skill](https://github.com/sirruf/music-gen-skill) - 算法生成 MIDI 再用 SoundFont 渲染成音频，全程本地，不调模型。
 - [music-skill](https://github.com/owoevan-dev/music-skill) - 不调音频模型，每个音符都自己写，再用采样音源和合成器演奏、混音、母带，连 MIDI、分轨和工程文件一起给你。
 
@@ -467,6 +503,7 @@
   ```
 
 - [music-theory-skill](https://github.com/jamcgrath/music-theory-skill) - 带真实乐理依据的爵士风电子乐作曲。
+- [pdf2midi](https://github.com/Essoz/pdf2midi) - 给合唱排练用：把 PDF 乐谱识别成可编辑乐谱，逐小节对着原谱精校，再导出 MIDI、总谱和各声部练习音频。
 - [ReelCue](https://github.com/bmz404/ReelCue) - 给它一个你喜欢配乐的视频，再给它你自己的片子，它会重新作曲、把音效卡在关键动作上，同时不动原来的对白。
 - [sfx-skill](https://github.com/owoevan-dev/sfx-skill) - 把原创音效做成可编辑的合成层加 CC0 实录素材，再批量出变体、统一电平，按游戏引擎的要求导出。
 
@@ -488,6 +525,12 @@
   ```
 
 - [blender-skills](https://github.com/EL4CTEO/blender-skills) - 28 个经过测试的 Blender skill，覆盖动画、角色绑定、服装、场景套件、导出管线和素材质检。
+
+- [blueprint](https://github.com/Nyxera0x/blueprint) - 一张手绘草图或售楼书户型图，变成用 Blender 代码一件件写出来的房子，再拍一段它在原图上自己盖起来的片子。
+
+  ```bash
+  npx skills add Nyxera0x/blueprint -g -a claude-code
+  ```
 
 - [cxp-character-forge](https://github.com/CXP-2024/cxp-character-forge) - 一张插画生成可用于 MMD 的 3D 角色。
 - [live2d-halfbody-skill](https://github.com/bellisji233/live2d-halfbody-skill) - 一张插画生成 VTube Studio 可用的半身 Live2D 形象。
@@ -544,7 +587,9 @@
   npx skills add https://github.com/haichaolihc/create-photo-flipbook-ui --skill create-photo-flipbook-ui
   ```
 
+- [guizang-game-skill](https://github.com/op7418/guizang-game-skill) - 从零做出一个能在浏览器里玩的 3D 动作游戏：自己接素材生成工具、自己截图核对，还附一个能直接开打的仙侠演示《雾锁山门》。
 - [interactive-fiction-studio](https://github.com/acatovic/wyrd-ai) - 制作可在浏览器游玩的第一人称文字冒险，支持自然语言指令。
+- [matrix-game-builder](https://github.com/chrizbo/matrix-game-builder) - 把一份矩阵兵棋 PDF 变成能单人开局的网页：其他席位由 AI 玩家坐，另有一个独立的 AI 裁判先给每条论证评级，再掷骰。
 - [papercraft](https://github.com/xikhar/papercraft) - 制作像立体纸艺书一样展开的游戏和交互场景。
 
   ```bash
@@ -557,6 +602,7 @@
   npx skills add https://github.com/jonwheatley/pixel-path --skill pixel-path
   ```
 
+- [playable-notes](https://github.com/MCTsai412/playable-notes) - 读完你的课件、笔记和往年卷，给这一门课单独发明一个复习游戏，每道题都标明出自哪一页。
 - [rea-games](https://github.com/erkamyaman/rea-games) - 逆向一个游戏，用另一个引擎重做，再逐帧证明重做的版本玩起来一模一样，行为规格写成公开的 GAME.md 格式。
 
   ```bash
@@ -680,7 +726,9 @@
   ```
 
 - [qintianjian](https://github.com/y16689540962-cloud/qintianjian) - 钦天监：九种中文术数共用一套零依赖排盘引擎，盘由脚本算、模型只负责翻译，每条判断都标出处等级。
+- [tarot-astrology](https://github.com/lzzut/tarot-astrology) - 78 张牌由脚本真洗，星盘在本机手算、不出这台机器，每局留一个会话号，事后能复算出同一副牌。
 - [tarot-skill](https://github.com/daman-ovo-0404/tarot-skill) - 塔罗占卜：78 张牌义、6 种牌阵、真随机抽牌。
+- [zhifou-oracle-skills](https://github.com/moka992/zhifou-oracle-skills) - 铜钱六爻和韦特塔罗：本地代码定下卦象和牌面，还出一张可核对的凭据，模型只管解读。
 
 ## Skill 玩 Skill
 

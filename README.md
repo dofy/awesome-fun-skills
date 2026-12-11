@@ -98,6 +98,18 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add bengaochuan/hegel-laozi-skill
   ```
 
+- [heavy-truth](https://github.com/duck1044/heavy-truth) - Answers a leading question by naming the unsafe premise, and does not fold when you push back without evidence.
+
+  ```bash
+  npx skills add duck1044/heavy-truth
+  ```
+
+- [heizi-shuohua](https://github.com/buttercannfly/heizi-shuohua) - A grumpy black-box critic that roasts your site, repo or pitch with evidence-only P0-P3 verdicts, an Appeals Court for your comebacks and a live Hall of Shame.
+
+  ```bash
+  npx skills add buttercannfly/heizi-shuohua
+  ```
+
 - [i-have-adhd](https://github.com/ayghri/i-have-adhd) - Stops the agent from burying the answer in paragraph five.
 
   ```bash
@@ -108,6 +120,13 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 
   ```bash
   npx skills add Luio111/nein
+  ```
+
+- [netclaude](https://github.com/omer-faruk-g/NetClaude) - One prompt-only SKILL.md that bans "Great idea!", puts the flaw in the first sentence, and gives every finding as flaw, technical impact and hard fix.
+- [tough-partner](https://github.com/tonydzi/anti-sycophancy-persona) - A work partner who argues with numbered objections, moves only on evidence and not on pressure, and keeps a journal of which parts of her character never fired.
+
+  ```bash
+  npx skills add tonydzi/anti-sycophancy-persona
   ```
 
 
@@ -310,6 +329,12 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/cathrynlavery/diagram-design --skill diagram-design
   ```
 
+- [diagramsmith](https://github.com/Zune2004/diagramsmith) - Draws Mermaid and hand-drawn whiteboard diagrams locally, then packs them into one interactive HTML explorer with drill-down, a guided tour and seven styles.
+
+  ```bash
+  npx skills add Zune2004/diagramsmith
+  ```
+
 - [drawio-design](https://github.com/MitchStares/drawio-design) - Draws editorial diagrams as native, editable draw.io files, with 52 visual types, brand profiles and a technical checker.
 
   ```bash
@@ -349,6 +374,8 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/nicobailon/visual-explainer --skill visual-explainer
   ```
 
+- [visualize](https://github.com/Aaryan1524/Visualize) - Turns a one-line question into an interactive 3D cutaway or a Braun-style tactile instrument, driven by a tested simulation model and checked in headless Chrome.
+
 
 ## Motion and Video
 
@@ -385,6 +412,12 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/kelvinkn17/skills --skill fun-isometric
   ```
 
+- [guizang-audio-drama-skill](https://github.com/op7418/guizang-audio-drama-skill) - Turns an AI audio drama into an illustrated 1080p video that shows the prompt behind every line, with still images and code-driven motion instead of a video model (Chinese).
+
+  ```bash
+  npx skills add https://github.com/op7418/guizang-audio-drama-skill --skill guizang-audio-drama-skill
+  ```
+
 - [huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion) - Makes paintings move with code, in 35 art styles.
 
   ```bash
@@ -400,6 +433,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 
 - [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) - Looksmaxxing for motion graphics: measures type, easing and timing against named values, then re-snaps the shot until it reads as made by a human.
 - [remotion-video](https://github.com/TechNomadCode/AI-Product-Development-Toolkit/tree/main/agent-skills/remotion-video) - Turns product copy and brand assets into a storyboard, then renders the approved scenes and synthesized sound effects as an MP4.
+- [threejs-cinematic-scenes](https://github.com/michaelheina/threejs-cinematic-skill-for-agents) - A reference image becomes a real-time three.js scene shot like film: lens post chain, volumetric light and shots cut to music, with two finished trailers as source.
 - [vibe-creating-skill](https://github.com/Alisa0808/vibe-creating-skill) - Rewrites rough ideas into model-ready text-to-video prompts.
 - [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) - Cinematic, editable product promos with Remotion shot recipes.
 
@@ -441,6 +475,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/abagames/agentic-gamedev-skills --skill building-era-authentic-game-audio
   ```
 
+- [dancing-notes](https://github.com/SyanChen7/dancing-notes) - A glowing ball bounces from notehead to notehead along the real score, trailing light across the paper in a 3D sheet-music animation (Chinese).
 - [game-soundtrack](https://github.com/Vocaler-AI/music-skills/tree/main/skills/game-soundtrack) - Plans a game score by area, with looping themes, layers for exploration and combat, and a music prompt for each cue.
 
   ```bash
@@ -459,6 +494,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add LuminaBench/lumina-sfx -g
   ```
 
+- [music-composition-skills](https://github.com/jtydhr88/music-composition-skills) - Twenty-nine skills distilled from fifty books and sixty-two measured arrangements: the brief becomes an arrangement spec sheet, then input for Suno, YuE2 or your music software (Chinese).
 - [music-gen-skill](https://github.com/sirruf/music-gen-skill) - Composes MIDI algorithmically and renders it with a SoundFont, fully local, no model calls.
 - [music-skill](https://github.com/owoevan-dev/music-skill) - Writes every note itself instead of calling an audio model, then performs, mixes and masters it on sampled instruments and synthesizers, and hands you the MIDI, the stems and the project file.
 
@@ -467,6 +503,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   ```
 
 - [music-theory-skill](https://github.com/jamcgrath/music-theory-skill) - Jazz-influenced electronic composition with real music theory behind each choice.
+- [pdf2midi](https://github.com/Essoz/pdf2midi) - Scans a PDF score into an editable one for choir rehearsal, proofreads it bar by bar against the original, then exports MIDI, the full score and one practice track per voice (Chinese).
 - [ReelCue](https://github.com/bmz404/ReelCue) - Give it a video whose music you like and one of your own, and it composes a new score, times the effects to key actions and leaves the dialogue intact.
 - [sfx-skill](https://github.com/owoevan-dev/sfx-skill) - Designs original sound effects as editable layers of synthesis and CC0 field recordings, then renders variants, levels the set and exports for game engines.
 
@@ -488,6 +525,12 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   ```
 
 - [blender-skills](https://github.com/EL4CTEO/blender-skills) - 28 tested Blender skills covering animation, character rigging, clothing, environment kits, export pipelines and asset QA.
+- [blueprint](https://github.com/Nyxera0x/blueprint) - A pen sketch or a brochure floor plan becomes a house written as Blender code part by part, which then films itself assembling on top of the drawing.
+
+  ```bash
+  npx skills add Nyxera0x/blueprint -g -a claude-code
+  ```
+
 - [cxp-character-forge](https://github.com/CXP-2024/cxp-character-forge) - Builds an MMD-ready 3D character from one illustration.
 - [live2d-halfbody-skill](https://github.com/bellisji233/live2d-halfbody-skill) - Turns one illustration into a half-body Live2D avatar for VTube Studio.
 - [maneki-vfx](https://github.com/francosae/maneki-vfx) - Game VFX for Godot 4 written as JSON that compiles to GLSL: describe an effect and the agent builds it, with 63 examples in 12 styles.
@@ -543,7 +586,9 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/haichaolihc/create-photo-flipbook-ui --skill create-photo-flipbook-ui
   ```
 
+- [guizang-game-skill](https://github.com/op7418/guizang-game-skill) - Builds a playable browser 3D action game from nothing, generating its own art and voice assets and checking its own screenshots, with a wuxia demo you can play in the page (Chinese).
 - [interactive-fiction-studio](https://github.com/acatovic/wyrd-ai) - Builds browser-playable first-person text adventures with natural-language commands.
+- [matrix-game-builder](https://github.com/chrizbo/matrix-game-builder) - Turns a matrix wargame PDF into a page you can play solo: AI players take the other seats and a separate AI umpire rates every argument before the dice decide.
 - [papercraft](https://github.com/xikhar/papercraft) - Builds games and interactive scenes that unfold like a paper pop-up book.
 
   ```bash
@@ -556,6 +601,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/jonwheatley/pixel-path --skill pixel-path
   ```
 
+- [playable-notes](https://github.com/MCTsai412/playable-notes) - Reads your slides, notes and past exams, then invents a review game for that one course where every question cites the page it came from.
 - [rea-games](https://github.com/erkamyaman/rea-games) - Reverse-engineers a game, rebuilds it in another engine and proves the rebuild plays the same frame by frame, with the behaviour written down in the open GAME.md format.
 
   ```bash
@@ -679,7 +725,9 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   ```
 
 - [qintianjian](https://github.com/y16689540962-cloud/qintianjian) - Nine Chinese divination arts on one dependency-free chart engine: scripts compute, the model only reads them out, and every judgement carries a source grade (Chinese).
+- [tarot-astrology](https://github.com/lzzut/tarot-astrology) - Shuffles the 78 cards in a script and computes the natal chart on your own machine, with a session number that replays the same draw later (Chinese).
 - [tarot-skill](https://github.com/daman-ovo-0404/tarot-skill) - Tarot readings with 78 card meanings, 6 spreads and true-random draws (Chinese).
+- [zhifou-oracle-skills](https://github.com/moka992/zhifou-oracle-skills) - Three-coin I Ching and Rider-Waite-Smith tarot where local code fixes the draw and a receipt checks it, leaving the agent only the interpretation.
 
 ## Skills That Play With Skills
 
