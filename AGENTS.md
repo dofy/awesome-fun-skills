@@ -28,6 +28,10 @@ prompt cannot hang the job.
 - If you add, rename or remove a section, update the Contents list in both files.
 - Do not add archived repositories, repositories with no commit in the last 12 months, or
   projects that are not skills (desktop apps, plain MCP servers, API wrappers).
+- Do not add a repository with fewer than 30 stars. The only exception is a project that is
+  still clearly maintained and substantial on its own merits — many commits over time, a real
+  skill file, and supporting material such as references, examples, evals or tests. Say why in
+  the commit message when you use the exception.
 - Commit only the changes for your task. Keep other local changes as they are.
 
 ## When a push is rejected

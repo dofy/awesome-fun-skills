@@ -45,12 +45,6 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/juliusbrussee/caveman --skill caveman
   ```
 
-- [delusional](https://github.com/amazadfar/delusional) - Bans the consensus answer, writes the headline experts would call impossible, and makes the agent hunt the breakthrough instead.
-
-  ```bash
-  npx skills add amazadfar/delusional
-  ```
-
 - [humanizer](https://github.com/blader/humanizer) - Removes signs of AI-generated writing from text.
 
   ```bash
@@ -98,12 +92,6 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add bengaochuan/hegel-laozi-skill
   ```
 
-- [heavy-truth](https://github.com/duck1044/heavy-truth) - Answers a leading question by naming the unsafe premise, and does not fold when you push back without evidence.
-
-  ```bash
-  npx skills add duck1044/heavy-truth
-  ```
-
 - [heizi-shuohua](https://github.com/buttercannfly/heizi-shuohua) - A grumpy black-box critic that roasts your site, repo or pitch with evidence-only P0-P3 verdicts, an Appeals Court for your comebacks and a live Hall of Shame.
 
   ```bash
@@ -116,23 +104,9 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/ayghri/i-have-adhd --skill i-have-adhd
   ```
 
-- [nein](https://github.com/Luio111/nein) - German directness with an open benchmark: your agent stops saying "You're absolutely right!" and starts saying "Nein."
-
-  ```bash
-  npx skills add Luio111/nein
-  ```
-
-- [netclaude](https://github.com/omer-faruk-g/NetClaude) - One prompt-only SKILL.md that bans "Great idea!", puts the flaw in the first sentence, and gives every finding as flaw, technical impact and hard fix.
-- [tough-partner](https://github.com/tonydzi/anti-sycophancy-persona) - A work partner who argues with numbered objections, moves only on evidence and not on pressure, and keeps a journal of which parts of her character never fired.
-
-  ```bash
-  npx skills add tonydzi/anti-sycophancy-persona
-  ```
-
 
 ## Grill Me
 
-- [call-me-skill](https://github.com/zarazhangrui/call-me-skill) - An AI voice agent phones you, interviews you, and turns the call into posts.
 - [dbskill](https://github.com/dontbesilent2025/dbskill) - Blunt business diagnosis in dontbesilent's style (Chinese).
 - [founder-skill](https://github.com/Jakeschincariol/founder-skill) - A board trained on Hormozi, Thiel and Jobs stress-tests a business before launch.
 - [grill-me](https://github.com/mattpocock/skills/tree/main/skills/productivity/grill-me) - Interviews you relentlessly until you and the agent share one understanding of the plan.
@@ -386,7 +360,6 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/vincentwei1021/anything2explainer --skill anything2explainer
   ```
 
-- [ascii-motion](https://github.com/zgyk4167/ascii-motion) - Creates animated ASCII scenes and bundles them into a self-contained HTML file.
 - [brag](https://github.com/latent-spaces/brag) - Turns the project you just built into a short launch video with one command.
 
   ```bash
@@ -495,7 +468,6 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   ```
 
 - [music-composition-skills](https://github.com/jtydhr88/music-composition-skills) - Twenty-nine skills distilled from fifty books and sixty-two measured arrangements: the brief becomes an arrangement spec sheet, then input for Suno, YuE2 or your music software (Chinese).
-- [music-gen-skill](https://github.com/sirruf/music-gen-skill) - Composes MIDI algorithmically and renders it with a SoundFont, fully local, no model calls.
 - [music-skill](https://github.com/owoevan-dev/music-skill) - Writes every note itself instead of calling an audio model, then performs, mixes and masters it on sampled instruments and synthesizers, and hands you the MIDI, the stems and the project file.
 
   ```bash
@@ -541,12 +513,6 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 
 - [origami-3dfolder-ai](https://github.com/lejrimostfa/Origami-3Dfolder-ai) - Paints papercraft dielines with AI, then folds them in Blender into textured low-poly GLB assets with fold animations.
 - [paper-vinyl](https://github.com/Rain-dust/paper-vinyl) - A spinning record as a miniature world in pure Three.js: the needle drops and the terrain, buildings and props unfold over the first revolution (Chinese).
-- [pixel-mascot](https://github.com/cheeseburgerhere/pixel-mascot) - Turns a character description into one animated pixel-art SVG with editable idle, walk, or sleep states.
-
-  ```bash
-  claude plugin install pixel-mascot --marketplace cheeseburgerhere/pixel-mascot
-  ```
-
 - [pixelfx](https://github.com/patch-gg/pixelfx) - Creates and remixes pixel-art effects in code, then exports sprite sheets for game engines.
 
   ```bash
@@ -587,8 +553,6 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   ```
 
 - [guizang-game-skill](https://github.com/op7418/guizang-game-skill) - Builds a playable browser 3D action game from nothing, generating its own art and voice assets and checking its own screenshots, with a wuxia demo you can play in the page (Chinese).
-- [interactive-fiction-studio](https://github.com/acatovic/wyrd-ai) - Builds browser-playable first-person text adventures with natural-language commands.
-- [matrix-game-builder](https://github.com/chrizbo/matrix-game-builder) - Turns a matrix wargame PDF into a page you can play solo: AI players take the other seats and a separate AI umpire rates every argument before the dice decide.
 - [papercraft](https://github.com/xikhar/papercraft) - Builds games and interactive scenes that unfold like a paper pop-up book.
 
   ```bash
@@ -626,12 +590,6 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add ayangabryl/asciify-engine
   ```
 
-- [coros-widget](https://github.com/ducbvh/coros-widget) - Puts your COROS workouts on the macOS desktop as a Strava-style weekly streak calendar.
-
-  ```bash
-  claude plugin install coros-widget --marketplace ducbvh/coros-widget
-  ```
-
 - [givememod](https://github.com/timoncool/givememod) - Reads your conversation and builds the Claude Code mod that fits: a plan progress bar, a files pane, a context gauge or a risky-command guard.
 
   ```bash
@@ -640,7 +598,6 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   ```
 
 - [live-panel-skill](https://github.com/ythx-101/live-panel-skill) - Turns one JSON file into an always-running, terminal-style animated diagram.
-- [macos-desktop-widget](https://github.com/luka-sophrony-beaton/macos-desktop-widget) - Builds native macOS WidgetKit widgets with no Apple Developer account required.
 
 ## Design Taste
 

@@ -45,12 +45,6 @@
   npx skills add https://github.com/juliusbrussee/caveman --skill caveman
   ```
 
-- [delusional](https://github.com/amazadfar/delusional) - 禁用共识答案，先写一个专家会说"不可能"的标题，逼 agent 去找那个突破性答案。
-
-  ```bash
-  npx skills add amazadfar/delusional
-  ```
-
 - [humanizer](https://github.com/blader/humanizer) - 抹掉文字里的 AI 味。
 
   ```bash
@@ -98,12 +92,6 @@
   npx skills add bengaochuan/hegel-laozi-skill
   ```
 
-- [heavy-truth](https://github.com/duck1044/heavy-truth) - 遇到带着答案来的提问，先说清前提本身不成立；你空口推回去，它也不改口。
-
-  ```bash
-  npx skills add duck1044/heavy-truth
-  ```
-
 - [heizi-shuohua](https://github.com/buttercannfly/heizi-shuohua) - 一个脾气不好的黑盒访客，只拿证据给你的网站、仓库或商业计划打 P0-P3，还能开「上诉法庭」跟你对嘴，外加一面公开的耻辱墙。
 
   ```bash
@@ -116,23 +104,9 @@
   npx skills add https://github.com/ayghri/i-have-adhd --skill i-have-adhd
   ```
 
-- [nein](https://github.com/Luio111/nein) - 德式直接，附公开基准：agent 不再说「你说得太对了」，改说「Nein」。
-
-  ```bash
-  npx skills add Luio111/nein
-  ```
-
-- [netclaude](https://github.com/omer-faruk-g/NetClaude) - 只有一个 SKILL.md：禁用「好主意！」，第一句就把问题说出来，每条都写成缺陷、技术影响和硬解法。
-- [tough-partner](https://github.com/tonydzi/anti-sycophancy-persona) - 一个会跟你吵架的工作伙伴：反对意见逐条编号，只被证据说服、不被态度推动，还留一份日志记下她哪部分人格始终没触发。
-
-  ```bash
-  npx skills add tonydzi/anti-sycophancy-persona
-  ```
-
 
 ## 拷问我
 
-- [call-me-skill](https://github.com/zarazhangrui/call-me-skill) - AI 语音助手给你打电话采访你，再把通话变成可发布的帖子。
 - [dbskill](https://github.com/dontbesilent2025/dbskill) - dontbesilent 风格的毒舌商业诊断。
 - [founder-skill](https://github.com/Jakeschincariol/founder-skill) - 照 Hormozi、Thiel、Jobs 训练的董事会，上线前给生意做压力测试。
 - [grill-me](https://github.com/mattpocock/skills/tree/main/skills/productivity/grill-me) - 不停追问，直到你和 agent 对计划的理解完全一致。
@@ -386,7 +360,6 @@
   npx skills add https://github.com/vincentwei1021/anything2explainer --skill anything2explainer
   ```
 
-- [ascii-motion](https://github.com/zgyk4167/ascii-motion) - 创作 ASCII 字符动画场景，打包成可独立打开的 HTML 文件。
 - [brag](https://github.com/latent-spaces/brag) - 项目做完了？一条命令生成炫耀用的发布短片。
 
   ```bash
@@ -495,7 +468,6 @@
   ```
 
 - [music-composition-skills](https://github.com/jtydhr88/music-composition-skills) - 29 个作曲编曲 skill，来自 50 本书和 62 首实测编曲：先把需求写成编曲规格单，再编译成 Suno、YuE2 或制谱软件的输入。
-- [music-gen-skill](https://github.com/sirruf/music-gen-skill) - 算法生成 MIDI 再用 SoundFont 渲染成音频，全程本地，不调模型。
 - [music-skill](https://github.com/owoevan-dev/music-skill) - 不调音频模型，每个音符都自己写，再用采样音源和合成器演奏、混音、母带，连 MIDI、分轨和工程文件一起给你。
 
   ```bash
@@ -542,12 +514,6 @@
 
 - [origami-3dfolder-ai](https://github.com/lejrimostfa/Origami-3Dfolder-ai) - 用 AI 为纸模展开图上色，再在 Blender 中折成带折叠动画的低多边形 GLB 素材。
 - [paper-vinyl](https://github.com/Rain-dust/paper-vinyl) - 用纯 Three.js 把旋转唱片做成一个微缩世界：唱针落下，盘面上的地形、建筑和道具随第一圈转动依次展开。
-- [pixel-mascot](https://github.com/cheeseburgerhere/pixel-mascot) - 把角色描述变成一个像素动画 SVG，可在本地编辑器中逐像素调整待机、行走或睡眠动作。
-
-  ```bash
-  claude plugin install pixel-mascot --marketplace cheeseburgerhere/pixel-mascot
-  ```
-
 - [pixelfx](https://github.com/patch-gg/pixelfx) - 用代码创作和改编像素特效，再导出游戏引擎可用的精灵图集。
 
   ```bash
@@ -588,8 +554,6 @@
   ```
 
 - [guizang-game-skill](https://github.com/op7418/guizang-game-skill) - 从零做出一个能在浏览器里玩的 3D 动作游戏：自己接素材生成工具、自己截图核对，还附一个能直接开打的仙侠演示《雾锁山门》。
-- [interactive-fiction-studio](https://github.com/acatovic/wyrd-ai) - 制作可在浏览器游玩的第一人称文字冒险，支持自然语言指令。
-- [matrix-game-builder](https://github.com/chrizbo/matrix-game-builder) - 把一份矩阵兵棋 PDF 变成能单人开局的网页：其他席位由 AI 玩家坐，另有一个独立的 AI 裁判先给每条论证评级，再掷骰。
 - [papercraft](https://github.com/xikhar/papercraft) - 制作像立体纸艺书一样展开的游戏和交互场景。
 
   ```bash
@@ -627,12 +591,6 @@
   npx skills add ayangabryl/asciify-engine
   ```
 
-- [coros-widget](https://github.com/ducbvh/coros-widget) - 把 COROS 运动记录做成 macOS 桌面上的 Strava 风周连续打卡日历。
-
-  ```bash
-  claude plugin install coros-widget --marketplace ducbvh/coros-widget
-  ```
-
 - [givememod](https://github.com/timoncool/givememod) - 读完你的对话，现做一个合适的 Claude Code mod：计划进度条、文件面板、上下文仪表、危险命令拦截。
 
   ```bash
@@ -641,7 +599,6 @@
   ```
 
 - [live-panel-skill](https://github.com/ythx-101/live-panel-skill) - 一个 JSON 生成一直在跑的终端风动态图。
-- [macos-desktop-widget](https://github.com/luka-sophrony-beaton/macos-desktop-widget) - 不用 Apple 开发者账号，也能做原生 macOS WidgetKit 桌面组件。
 
 ## 设计品味
 

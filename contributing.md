@@ -11,6 +11,7 @@ Each entry must:
 - Be an agent skill (a `SKILL.md` or a pack of them) usable in at least one agent such as Claude Code, Codex or Cursor.
 - Have a README that explains what it does and how to install it.
 - Not be archived or abandoned.
+- Have at least 30 stars. A younger project with fewer stars is still welcome if it stands on its own merits: real iteration over time rather than a single upload, and substance beyond the skill file, such as references, examples, evals or tests. Say so in the pull request.
 
 ## How to add an entry
 
