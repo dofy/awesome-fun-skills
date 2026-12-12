@@ -7,7 +7,7 @@
 不收：又一个代码规范 skill。收：改变 agent 说话方式、不再一味顺着你、借用别人的脑子、画画、做动画、发出声音、做游戏、给你算命、待在你桌面上、自我进化的 skill。
 
 <!-- stats -->
-**已收录 166 个 skill**，分布在 15 个分类 · 最后统计于 2026-12-11
+**已收录 181 个 skill**，分布在 15 个分类 · 最后统计于 2026-12-12
 <!-- /stats -->
 
 ## 目录
@@ -17,14 +17,14 @@
 - [拷问我](#拷问我) (10)
 - [蒸馏一个人](#蒸馏一个人) (11)
 - [画点什么](#画点什么) (20)
-- [解释与图解](#解释与图解) (17)
-- [动画与视频](#动画与视频) (19)
+- [解释与图解](#解释与图解) (21)
+- [动画与视频](#动画与视频) (22)
 - [声音与音乐](#声音与音乐) (17)
-- [游戏素材](#游戏素材) (15)
-- [能玩的东西](#能玩的东西) (10)
+- [游戏素材](#游戏素材) (17)
+- [能玩的东西](#能玩的东西) (15)
 - [桌面与终端小玩意](#桌面与终端小玩意) (3)
 - [设计品味](#设计品味) (14)
-- [故事与写作](#故事与写作) (2)
+- [故事与写作](#故事与写作) (3)
 - [占卜与仪式](#占卜与仪式) (7)
 - [Skill 玩 Skill](#skill-玩-skill) (6)
 
@@ -287,6 +287,12 @@
   npx skills add https://github.com/wheresryan22/anatomy --skill anatomy
   ```
 
+- [anim-slides](https://github.com/KehanLiu/anim-slides) - 把一页干巴巴的要点幻灯片做成可贴回演示稿的动态 SVG 图，图上每个标签都来自原幻灯片。
+
+  ```bash
+  npx skills add KehanLiu/anim-slides
+  ```
+
 - [archify](https://github.com/tt-a1i/archify) - 把任何想法、计划或代码库变成交互图。
 
   ```bash
@@ -320,6 +326,8 @@
   ```
 
 - [graphify](https://github.com/Graphify-Labs/graphify) - 把代码库连同文档、SQL schema、配置和 PDF 一起变成可查询的知识图谱，本地 AST 解析，每条边都能解释来源。
+- [guage-svg-gen](https://github.com/guage1029/guage-svg-gen) - 纯代码生成 SVG 技术图：先写明布局契约，再用结构、语言、色彩 token 和几何四道确定性闸门卡住结果。
+- [hdldiagZero](https://github.com/lcapossio/hdldiagZero) - 把 HDL、RTL 或 SoC 架构描述画成干净的 SVG 框图，按时钟域配色，并校验几何确保连线不穿过模块。
 - [inkworks](https://github.com/Moh4696/inkworks-skill) - 做成工程制图样子的交互式 3D「原理拆解」页面。
 
   ```bash
@@ -331,6 +339,12 @@
 
   ```bash
   npx skills add https://github.com/cclank/lanshu-animated-architecture-diagram --skill lanshu-animated-architecture-diagram
+  ```
+
+- [openhop](https://github.com/naorsabag/openhop) - 把自己的代码变成多层级的交互式数据流讲解，本地生成，一跳一跳地走给你看。
+
+  ```bash
+  npx openskills install naorsabag/openhop
   ```
 
 - [paper-terrain](https://github.com/alexanderchen/paper-terrain) - 几百年的历史地图做成 3D 纸质地形：28 个地点、可切换的地图版本，还能来一趟带生成音效的导览飞行。
@@ -383,6 +397,7 @@
   npx skills add https://github.com/xiaoyecodes/code-animation-prompts --skill code-animation-prompts
   ```
 
+- [digital-human-koubo-comfyui](https://github.com/walkskysu/digital-human-koubo-comfyui) - 一张照片生成数字人口播视频，全流程跑在本地 ComfyUI 上：克隆声音、对口型，外加五种剪辑风格。
 - [fun-isometric](https://github.com/kelvinkn17/skills/tree/main/skills/fun-isometric) - 把文字描述做成等距动画贴纸，支持关键帧动画和循环视频导出。
 
   ```bash
@@ -409,7 +424,14 @@
   ```
 
 - [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) - 给动态图形做"颜值优化"：把字重、缓动和节奏逐项量成具体数值，再重新吸附，直到看起来像人做的。
+- [remotion-superpowers](https://github.com/DojoCodingLabs/remotion-superpowers) - 15 个 skill 把 Remotion 变成完整的视频工作室：配音、配乐、素材库、字幕、转场，还有一轮 AI 审片。
+
+  ```bash
+  npx skills add DojoCodingLabs/remotion-superpowers
+  ```
+
 - [remotion-video](https://github.com/TechNomadCode/AI-Product-Development-Toolkit/tree/main/agent-skills/remotion-video) - 用产品文案和品牌素材设计分镜，确认后用代码生成动画与音效，导出 MP4 短片。
+- [stickman-video-director](https://github.com/kaomei/stickman-video-director) - 把一份脚本做成火柴人动画视频，带配音、字幕和音效，20 多种风格可选。
 - [threejs-cinematic-scenes](https://github.com/michaelheina/threejs-cinematic-skill-for-agents) - 给一张参考图，还你一个实时渲染的 three.js 场景，拍得像电影：镜头后处理链、体积光、跟着音乐剪的镜头，仓库里还放了两支成片的完整源码。
 - [vibe-creating-skill](https://github.com/Alisa0808/vibe-creating-skill) - 把粗糙点子改写成可直接用的文生视频提示词。
 - [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) - 基于 Remotion 镜头配方的电影感可编辑产品宣传片。
@@ -494,6 +516,18 @@
 
 ## 游戏素材
 
+- [3d-inflate](https://github.com/PHUMWIWAT/3d-inflate) - 把一张平面 PNG 在 Blender 里「吹」成可直接入游戏的低多边形道具，带 PBR 材质、动画和粒子特效。
+
+  ```bash
+  npx skills add PHUMWIWAT/3d-inflate
+  ```
+
+- [aseprite-automation](https://github.com/aigengame/aseprite-automation) - 让 agent 操作 Aseprite 来创建、修改、校验和导出像素画与精灵动画。
+
+  ```bash
+  npx skills add aigengame/aseprite-automation --skill spa
+  ```
+
 - [blender-LPM-skill](https://github.com/ozanzeng/blender-LPM-skill) - 在 Blender 里做平涂低多边形模型。
 
   ```bash
@@ -557,7 +591,25 @@
   npx skills add https://github.com/haichaolihc/create-photo-flipbook-ui --skill create-photo-flipbook-ui
   ```
 
+- [geo-sleuth](https://github.com/Oldcircle/geo-sleuth) - 根据地图几何、海拔天际线、卫星图和街景推断照片拍摄地点，并把推理的每一步摊开给你看。
+
+  ```bash
+  npx skills add Oldcircle/geo-sleuth
+  ```
+
+- [godogen](https://github.com/htdt/godogen) - 用 Godot 做游戏，从引擎使用指南到素材生成都包了。
+
+  ```bash
+  npx skills add htdt/godogen
+  ```
+
 - [guizang-game-skill](https://github.com/op7418/guizang-game-skill) - 从零做出一个能在浏览器里玩的 3D 动作游戏：自己接素材生成工具、自己截图核对，还附一个能直接开打的仙侠演示《雾锁山门》。
+- [novel-to-game](https://github.com/zenstory-ai/novel-to-game) - 通读一本小说，把它改成能玩的游戏：玩法与美术策划、代码构建，再做盲玩验收。
+
+  ```bash
+  npx skills add zenstory-ai/novel-to-game -g -y -a claude-code -s '*'
+  ```
+
 - [papercraft](https://github.com/xikhar/papercraft) - 制作像立体纸艺书一样展开的游戏和交互场景。
 
   ```bash
@@ -583,6 +635,18 @@
   ```bash
   claude plugin marketplace add bradbushSFAI/tabletop-dm
   claude plugin install tabletop-dm@tabletop-dm
+  ```
+
+- [threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills) - 10 个 skill 做能玩的 Three.js 浏览器游戏：玩法系统、3A 级画面与特效、UI、QA，还能生成 3D、图像和音频素材。
+
+  ```bash
+  npx skills add majidmanzarpour/threejs-game-skills --skill '*' -a claude-code -g -y
+  ```
+
+- [universal-modder](https://github.com/rehan-remade/universal-modder) - 13 个 skill 给你手上的 PC 游戏做 mod：踩点、逆向、生成美术和音频、游戏内测试，最后出一支演示视频。
+
+  ```bash
+  npx skills add https://github.com/rehan-remade/universal-modder
   ```
 
 - [webgpu-claude-skill](https://github.com/dgreenheck/webgpu-claude-skill) - 用 Three.js 做 WebGPU 应用。
@@ -670,6 +734,7 @@
 
 - [khazix-skills](https://github.com/KKKKhazix/khazix-skills) - 数字生命卡兹克的 skill 合集，含 leader、洁癖、卡兹克文风等。
 - [oh-story-claudecode](https://github.com/zenstory-ai/oh-story-claudecode) - AI 写网文全流程：扫榜选材、拆解爆款、大纲细纲、伏笔追踪、封面。
+- [shuohao-skills](https://github.com/eternityspring/shuohao-skills) - 一条短剧制作流水线：拆角色、排大纲、出场景与道具设定、写剧本、切分镜。
 
 ## 占卜与仪式
 

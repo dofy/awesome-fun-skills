@@ -7,7 +7,7 @@ English | [简体中文](README.zh-CN.md)
 Not here: yet another coding-style skill. Here: skills that change how your agent talks, refuse to flatter you, borrow someone's brain, draw, animate, make noise, play games, read your fortune, sit on your desktop, or improve themselves.
 
 <!-- stats -->
-**166 skills** in 15 categories · last counted 2026-12-11
+**181 skills** in 15 categories · last counted 2026-12-12
 <!-- /stats -->
 
 ## Contents
@@ -17,14 +17,14 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 - [Grill Me](#grill-me) (10)
 - [Distill a Person](#distill-a-person) (11)
 - [Draw Something](#draw-something) (20)
-- [Explain and Diagram](#explain-and-diagram) (17)
-- [Motion and Video](#motion-and-video) (19)
+- [Explain and Diagram](#explain-and-diagram) (21)
+- [Motion and Video](#motion-and-video) (22)
 - [Sound and Music](#sound-and-music) (17)
-- [Game Assets](#game-assets) (15)
-- [Playable Things](#playable-things) (10)
+- [Game Assets](#game-assets) (17)
+- [Playable Things](#playable-things) (15)
 - [Desktop and Terminal Toys](#desktop-and-terminal-toys) (3)
 - [Design Taste](#design-taste) (14)
-- [Stories and Writing](#stories-and-writing) (2)
+- [Stories and Writing](#stories-and-writing) (3)
 - [Divination and Ritual](#divination-and-ritual) (7)
 - [Skills That Play With Skills](#skills-that-play-with-skills) (6)
 
@@ -287,6 +287,12 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/wheresryan22/anatomy --skill anatomy
   ```
 
+- [anim-slides](https://github.com/KehanLiu/anim-slides) - Turns a bullet slide into an animated SVG figure you paste back into the deck, with every label taken from the slide itself.
+
+  ```bash
+  npx skills add KehanLiu/anim-slides
+  ```
+
 - [archify](https://github.com/tt-a1i/archify) - Turns any idea, plan or codebase into an interactive diagram.
 
   ```bash
@@ -320,6 +326,8 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   ```
 
 - [graphify](https://github.com/Graphify-Labs/graphify) - Turns a codebase, with its docs, SQL schemas, configs and PDFs, into a queryable knowledge graph, with local AST parsing and every edge explained.
+- [guage-svg-gen](https://github.com/guage1029/guage-svg-gen) - Pure-code SVG technical diagrams held to an explicit layout contract and four deterministic gates for structure, language, colour tokens and geometry.
+- [hdldiagZero](https://github.com/lcapossio/hdldiagZero) - Turns an HDL, RTL or SoC description into a clean SVG block diagram, colour-coded by clock domain and geometry-checked so no wire crosses a block.
 - [inkworks](https://github.com/Moh4696/inkworks-skill) - Interactive 3D "how it works" pages that look like an engineering drawing.
 
   ```bash
@@ -331,6 +339,12 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 
   ```bash
   npx skills add https://github.com/cclank/lanshu-animated-architecture-diagram --skill lanshu-animated-architecture-diagram
+  ```
+
+- [openhop](https://github.com/naorsabag/openhop) - Interactive, multi-level data-flow walkthroughs of your own code, built locally and stepped through one hop at a time.
+
+  ```bash
+  npx openskills install naorsabag/openhop
   ```
 
 - [paper-terrain](https://github.com/alexanderchen/paper-terrain) - Centuries of historic maps as 3D paper terrain: 28 places, switchable map editions and a guided flight with generative sound.
@@ -383,6 +397,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/xiaoyecodes/code-animation-prompts --skill code-animation-prompts
   ```
 
+- [digital-human-koubo-comfyui](https://github.com/walkskysu/digital-human-koubo-comfyui) - One photo becomes a talking-head presenter video on a local ComfyUI pipeline, with a cloned voice, lip sync and five editing styles (Chinese).
 - [fun-isometric](https://github.com/kelvinkn17/skills/tree/main/skills/fun-isometric) - Draws isometric stickers from a prompt, animates them with keyframes, and exports looping video.
 
   ```bash
@@ -409,7 +424,14 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   ```
 
 - [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) - Looksmaxxing for motion graphics: measures type, easing and timing against named values, then re-snaps the shot until it reads as made by a human.
+- [remotion-superpowers](https://github.com/DojoCodingLabs/remotion-superpowers) - Fifteen skills that turn Remotion into a full video studio: voiceovers, music, stock footage, captions, transitions and an AI review loop.
+
+  ```bash
+  npx skills add DojoCodingLabs/remotion-superpowers
+  ```
+
 - [remotion-video](https://github.com/TechNomadCode/AI-Product-Development-Toolkit/tree/main/agent-skills/remotion-video) - Turns product copy and brand assets into a storyboard, then renders the approved scenes and synthesized sound effects as an MP4.
+- [stickman-video-director](https://github.com/kaomei/stickman-video-director) - Turns a script into an animated stickman video with voiceover, captions and sound effects, in more than 20 styles.
 - [threejs-cinematic-scenes](https://github.com/michaelheina/threejs-cinematic-skill-for-agents) - A reference image becomes a real-time three.js scene shot like film: lens post chain, volumetric light and shots cut to music, with two finished trailers as source.
 - [vibe-creating-skill](https://github.com/Alisa0808/vibe-creating-skill) - Rewrites rough ideas into model-ready text-to-video prompts.
 - [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) - Cinematic, editable product promos with Remotion shot recipes.
@@ -494,6 +516,18 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 
 ## Game Assets
 
+- [3d-inflate](https://github.com/PHUMWIWAT/3d-inflate) - Inflates a flat PNG into a low-poly, game-ready prop in Blender, with PBR materials, animation and particle effects.
+
+  ```bash
+  npx skills add PHUMWIWAT/3d-inflate
+  ```
+
+- [aseprite-automation](https://github.com/aigengame/aseprite-automation) - Drives Aseprite from the agent to create, edit, verify and export pixel art and sprite animations.
+
+  ```bash
+  npx skills add aigengame/aseprite-automation --skill spa
+  ```
+
 - [blender-LPM-skill](https://github.com/ozanzeng/blender-LPM-skill) - Flat-shaded low-poly models in Blender.
 
   ```bash
@@ -556,7 +590,25 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/haichaolihc/create-photo-flipbook-ui --skill create-photo-flipbook-ui
   ```
 
+- [geo-sleuth](https://github.com/Oldcircle/geo-sleuth) - Works out where a photo was taken from map geometry, elevation skylines, satellite imagery and street view, and shows every step of its reasoning.
+
+  ```bash
+  npx skills add Oldcircle/geo-sleuth
+  ```
+
+- [godogen](https://github.com/htdt/godogen) - Builds games in Godot, from an engine guide to generated assets.
+
+  ```bash
+  npx skills add htdt/godogen
+  ```
+
 - [guizang-game-skill](https://github.com/op7418/guizang-game-skill) - Builds a playable browser 3D action game from nothing, generating its own art and voice assets and checking its own screenshots, with a wuxia demo you can play in the page (Chinese).
+- [novel-to-game](https://github.com/zenstory-ai/novel-to-game) - Reads a novel and turns it into a playable game: mechanics and art planning, the code, then blind playtesting (Chinese).
+
+  ```bash
+  npx skills add zenstory-ai/novel-to-game -g -y -a claude-code -s '*'
+  ```
+
 - [papercraft](https://github.com/xikhar/papercraft) - Builds games and interactive scenes that unfold like a paper pop-up book.
 
   ```bash
@@ -582,6 +634,18 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   ```bash
   claude plugin marketplace add bradbushSFAI/tabletop-dm
   claude plugin install tabletop-dm@tabletop-dm
+  ```
+
+- [threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills) - Ten skills for playable Three.js browser games: gameplay systems, AAA-style graphics and VFX, UI, QA, and generated 3D, image and audio assets.
+
+  ```bash
+  npx skills add majidmanzarpour/threejs-game-skills --skill '*' -a claude-code -g -y
+  ```
+
+- [universal-modder](https://github.com/rehan-remade/universal-modder) - Thirteen skills for modding a PC game you own: recon, reverse engineering, generated art and audio, in-game testing and a showcase video.
+
+  ```bash
+  npx skills add https://github.com/rehan-remade/universal-modder
   ```
 
 - [webgpu-claude-skill](https://github.com/dgreenheck/webgpu-claude-skill) - WebGPU applications with Three.js.
@@ -669,6 +733,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 
 - [khazix-skills](https://github.com/KKKKhazix/khazix-skills) - Skills with character, including leader, neat-freak and a house writing style (Chinese).
 - [oh-story-claudecode](https://github.com/zenstory-ai/oh-story-claudecode) - Web-novel pipeline: trend scanning, hit teardowns, outlines, foreshadowing tracking and covers (Chinese).
+- [shuohao-skills](https://github.com/eternityspring/shuohao-skills) - A short-drama production line: character bibles, adaptation outlines, art and prop specs, screenplays and storyboards (Chinese).
 
 ## Divination and Ritual
 
