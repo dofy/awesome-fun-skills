@@ -7,26 +7,26 @@
 不收：又一个代码规范 skill。收：改变 agent 说话方式、不再一味顺着你、借用别人的脑子、画画、做动画、发出声音、做游戏、给你算命、待在你桌面上、自我进化的 skill。
 
 <!-- stats -->
-**已收录 181 个 skill**，分布在 15 个分类 · 最后统计于 2026-12-12
+**已收录 193 个 skill**，分布在 15 个分类 · 最后统计于 2026-12-14
 <!-- /stats -->
 
 ## 目录
 
-- [人格与说话方式](#人格与说话方式) (8)
+- [人格与说话方式](#人格与说话方式) (9)
 - [直话直说](#直话直说) (7)
 - [拷问我](#拷问我) (10)
 - [蒸馏一个人](#蒸馏一个人) (11)
-- [画点什么](#画点什么) (20)
-- [解释与图解](#解释与图解) (21)
-- [动画与视频](#动画与视频) (22)
-- [声音与音乐](#声音与音乐) (17)
-- [游戏素材](#游戏素材) (17)
-- [能玩的东西](#能玩的东西) (15)
+- [画点什么](#画点什么) (21)
+- [解释与图解](#解释与图解) (22)
+- [动画与视频](#动画与视频) (23)
+- [声音与音乐](#声音与音乐) (18)
+- [游戏素材](#游戏素材) (20)
+- [能玩的东西](#能玩的东西) (17)
 - [桌面与终端小玩意](#桌面与终端小玩意) (3)
-- [设计品味](#设计品味) (14)
+- [设计品味](#设计品味) (15)
 - [故事与写作](#故事与写作) (3)
 - [占卜与仪式](#占卜与仪式) (7)
-- [Skill 玩 Skill](#skill-玩-skill) (6)
+- [Skill 玩 Skill](#skill-玩-skill) (7)
 
 ## 人格与说话方式
 
@@ -40,6 +40,12 @@
 
   ```bash
   npx skills add https://github.com/kiterlin/anti-defensive-writing --skill anti-defensive-writing
+  ```
+
+- [antialgorithm](https://github.com/mankidev/antialgorithm) - 起名、文案、海报、UI 这类创作里，先让模型说出自己最平庸的第一直觉，再从项目里找理由偏离它。
+
+  ```bash
+  npx skills add mankidev/antialgorithm
   ```
 
 - [be-ambitious](https://github.com/robonuggets/be-ambitious) - 把 Felix Rieseberg 讲的三种野心拆成步骤，让 agent 瞄得比你随手输入的那句更高、更深、更广。
@@ -232,6 +238,12 @@
   npx skills add https://github.com/helloianneo/ian-xiaohei-scenes --skill ian-xiaohei-scenes
   ```
 
+- [icon-design](https://github.com/Jaksenc/icon-design) - 按应用已有的图标体系补齐，或从零画一套干净的自定义图标，并用盲评脚本验收。
+
+  ```bash
+  npx skills add Jaksenc/icon-design -g
+  ```
+
 - [kubai-icons](https://github.com/kubai087/kubai-icons) - 用同一只手画动效图标：每画一个都和已有图标逐项自检，直到整张清单通过。
 - [logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) - 从原则、流程到 SVG 手艺的 logo 设计。
 - [photo-revival](https://github.com/dacnay816y62-hub/photo-revival) - 把日常照片变成诗意的白纸手绘。
@@ -307,6 +319,12 @@
   ```
 
 - [codechart](https://github.com/MiscomLab/codechart) - 把 agent 的计划或改动摘要画成地图和流程图，并回到代码里核对，终端、对话和 HTML 页面都能看。
+- [cutaway](https://github.com/Nyxera0x/cutaway) - 一张图片变成会自己拆开的 three.js 三维物体，像爆炸视图一样展开。
+
+  ```bash
+  npx skills add Nyxera0x/cutaway -g -a claude-code
+  ```
+
 - [diagram-design](https://github.com/cathrynlavery/diagram-design) - 杂志风编辑式图表，45 种类型。
 
   ```bash
@@ -398,6 +416,7 @@
   ```
 
 - [digital-human-koubo-comfyui](https://github.com/walkskysu/digital-human-koubo-comfyui) - 一张照片生成数字人口播视频，全流程跑在本地 ComfyUI 上：克隆声音、对口型，外加五种剪辑风格。
+- [explainer-video](https://github.com/kaomei/explainer-video) - 复刻 100 多个爆款 YouTube 科普频道的视觉风格，产出带旁白的 3D 与动态图形视频。
 - [fun-isometric](https://github.com/kelvinkn17/skills/tree/main/skills/fun-isometric) - 把文字描述做成等距动画贴纸，支持关键帧动画和循环视频导出。
 
   ```bash
@@ -502,6 +521,12 @@
 
 - [music-theory-skill](https://github.com/jamcgrath/music-theory-skill) - 带真实乐理依据的爵士风电子乐作曲。
 - [pdf2midi](https://github.com/Essoz/pdf2midi) - 给合唱排练用：把 PDF 乐谱识别成可编辑乐谱，逐小节对着原谱精校，再导出 MIDI、总谱和各声部练习音频。
+- [plinkfx](https://github.com/maximilianfeix/plinkfx) - 用代码做游戏音效：300 个 CC0 音效、2.9 kB 的 Web Audio 播放器，外加导出 WAV/OGG 的命令行工具。
+
+  ```bash
+  npx skills add maximilianfeix/plinkfx
+  ```
+
 - [ReelCue](https://github.com/bmz404/ReelCue) - 给它一个你喜欢配乐的视频，再给它你自己的片子，它会重新作曲、把音效卡在关键动作上，同时不动原来的对白。
 - [sfx-skill](https://github.com/owoevan-dev/sfx-skill) - 把原创音效做成可编辑的合成层加 CC0 实录素材，再批量出变体、统一电平，按游戏引擎的要求导出。
 
@@ -543,6 +568,12 @@
   ```
 
 - [cxp-character-forge](https://github.com/CXP-2024/cxp-character-forge) - 一张插画生成可用于 MMD 的 3D 角色。
+- [effekseer-vfx-skill](https://github.com/kanaworksai-hue/effekseer-vfx-skill) - 用程序化方式做 Effekseer 实时游戏特效，另附一个专门做特效评审的 skill。
+
+  ```bash
+  npx skills add kanaworksai-hue/effekseer-vfx-skill
+  ```
+
 - [live2d-halfbody-skill](https://github.com/bellisji233/live2d-halfbody-skill) - 一张插画生成 VTube Studio 可用的半身 Live2D 形象。
 - [maneki-vfx](https://github.com/francosae/maneki-vfx) - 给 Godot 4 做游戏特效：写成 JSON 再编译成 GLSL，你描述一个效果，agent 就把它搭出来，附 63 个示例、12 种风格。
 
@@ -550,6 +581,7 @@
   npx skills add francosae/maneki-vfx
   ```
 
+- [nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) - 用 Nano Banana 3 把角色改造到 CC0 八向白模上，再自动拼成可直接导入引擎的精灵图。
 - [origami-3dfolder-ai](https://github.com/lejrimostfa/Origami-3Dfolder-ai) - 用 AI 为纸模展开图上色，再在 Blender 中折成带折叠动画的低多边形 GLB 素材。
 - [paper-vinyl](https://github.com/Rain-dust/paper-vinyl) - 用纯 Three.js 把旋转唱片做成一个微缩世界：唱针落下，盘面上的地形、建筑和道具随第一圈转动依次展开。
 - [pixelfx](https://github.com/patch-gg/pixelfx) - 用代码创作和改编像素特效，再导出游戏引擎可用的精灵图集。
@@ -560,6 +592,13 @@
 
 - [pixelsmith](https://github.com/lightvu25/pixelsmith) - 把像素画锁在固定色板上，只改动起来的那几个像素，动画帧不会每次重画就走形。
 - [polywright](https://github.com/m4bwav/polywright) - 七个 3D skill 替你挑最省的建模路线：公开地图数据、摄影测量、图生 3D 到无界面 Blender，最后逐项核对数据。
+- [spine-hero-skill](https://github.com/enoch3712/spine-hero-skill) - 一张原画起步，在 Spine 风格骨骼上让 2D 游戏主角动起来，结果由脚本关卡逐项核验。
+
+  ```bash
+  claude plugin marketplace add enoch3712/spine-hero-skill
+  claude plugin install spine-hero@spine-hero-skill --scope user
+  ```
+
 - [sprite-gen](https://github.com/aldegad/sprite-gen) - 干净的 2D 游戏精灵图和动画图集。
 
   ```bash
@@ -610,6 +649,7 @@
   npx skills add zenstory-ai/novel-to-game -g -y -a claude-code -s '*'
   ```
 
+- [offline-game-revival](https://github.com/Cynthia-wlan9509/offline-game-revival) - 把已经停服的手游重建成完全离线的纪念版，另附一个夜班 skill，无人值守地接着干。
 - [papercraft](https://github.com/xikhar/papercraft) - 制作像立体纸艺书一样展开的游戏和交互场景。
 
   ```bash
@@ -628,6 +668,12 @@
   ```bash
   claude plugin marketplace add erkamyaman/rea-games
   claude plugin install rea-games@rea-games
+  ```
+
+- [roblox-ai-skills](https://github.com/SyphoDev-yt/roblox-ai-skills) - 十八个做 Roblox 游戏的 skill：从选题和可行性评估，到地图、特效、UI 和上线发布。
+
+  ```bash
+  npx skills add SyphoDev-yt/roblox-ai-skills -g --skill "*" --agent claude-code -y
   ```
 
 - [tabletop-dm](https://github.com/bradbushSFAI/tabletop-dm) - 主持可存档续玩的文字跑团，由 Python 脚本掷骰并记录生命值、法术位和物品。
@@ -729,6 +775,12 @@
   npx skills add https://github.com/heydamir/unslop --skill unslop
   ```
 
+- [unslop-anything](https://github.com/erkamyaman/unslop-anything) - 找出界面和文案里一眼 AI 的地方，逐处改掉，并给出每次运行的改动报告。
+
+  ```bash
+  npx skills add erkamyaman/unslop-anything
+  ```
+
 
 ## 故事与写作
 
@@ -773,6 +825,7 @@
   npx skills add https://github.com/anthropics/skills --skill skill-creator
   ```
 
+- [skill-distill](https://github.com/sybil-solutions/skill-distill) - 把一次顺利的 agent 会话提炼成 skill，让更小的开源模型也能照着把这件事重做一遍。
 - [skillland](https://github.com/skillland-io/skills) - 三个用来造、查、修其他 skill 的 skill，校验器的每条规则都引用它依据的官方说明。
 
   ```bash
