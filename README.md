@@ -7,7 +7,7 @@ English | [简体中文](README.zh-CN.md)
 Not here: yet another coding-style skill. Here: skills that change how your agent talks, refuse to flatter you, borrow someone's brain, draw, animate, make noise, play games, read your fortune, sit on your desktop, or improve themselves.
 
 <!-- stats -->
-**203 skills** in 15 categories · last counted 2026-12-15
+**207 skills** in 15 categories · last counted 2026-12-15
 <!-- /stats -->
 
 ## Contents
@@ -16,13 +16,13 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 - [Straight Talk](#straight-talk) (7)
 - [Grill Me](#grill-me) (10)
 - [Distill a Person](#distill-a-person) (11)
-- [Draw Something](#draw-something) (21)
+- [Draw Something](#draw-something) (22)
 - [Explain and Diagram](#explain-and-diagram) (24)
-- [Motion and Video](#motion-and-video) (26)
+- [Motion and Video](#motion-and-video) (28)
 - [Sound and Music](#sound-and-music) (18)
 - [Game Assets](#game-assets) (24)
 - [Playable Things](#playable-things) (18)
-- [Desktop and Terminal Toys](#desktop-and-terminal-toys) (3)
+- [Desktop and Terminal Toys](#desktop-and-terminal-toys) (4)
 - [Design Taste](#design-taste) (15)
 - [Stories and Writing](#stories-and-writing) (3)
 - [Divination and Ritual](#divination-and-ritual) (7)
@@ -225,6 +225,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   ```
 
 - [gc-minimal-zine-poster](https://github.com/LiamGvchi/gc-minimal-zine-poster) - Quiet, minimal zine-style editorial posters.
+- [guiji-wedding-photo](https://github.com/10291124jcjc-dotcom/guiji-wedding-photo) - Turns one photo of a couple or two individual portraits into a wedding album, with an offline lookbook of 60 compositions across ten styles.
 - [guizang-yingzao-skill](https://github.com/op7418/guizang-yingzao-skill) - Turns Chinese architecture and travel photos into art-directed editorial pieces.
 - [ian-xiaohei-illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations) - Quirky hand-drawn "Xiaohei" article illustrations with red, orange and blue notes.
 
@@ -418,6 +419,12 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   ```
 
 - [claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts) - Animated story shorts with 2D characters in a 3D world, built on three.js and Remotion.
+- [claymation](https://github.com/fournarin/claymation) - Sculpts Three.js characters with visible thumbprints and animates them at 12 poses per second for the look of tabletop clay animation.
+
+  ```bash
+  npx skills add fournarin/claymation
+  ```
+
 - [code-animation-prompts](https://github.com/XiaoyeCodes/code-animation-prompts) - 341 code animation styles with reference frames and an offline picker.
 
   ```bash
@@ -451,6 +458,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add JamesDimachkie/make-the-film
   ```
 
+- [mini-game-video](https://github.com/springwall/mini-game-video-skill) - Plays a browser game, records the run and cuts the highlights into a trailer with narration and music (Chinese).
 - [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) - Looksmaxxing for motion graphics: measures type, easing and timing against named values, then re-snaps the shot until it reads as made by a human.
 - [remotion-superpowers](https://github.com/DojoCodingLabs/remotion-superpowers) - Fifteen skills that turn Remotion into a full video studio: voiceovers, music, stock footage, captions, transitions and an AI review loop.
 
@@ -735,6 +743,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add ayangabryl/asciify-engine
   ```
 
+- [flow-live-wallpaper](https://github.com/10291124jcjc-dotcom/flow-live-wallpaper-skill) - Animates still wallpapers in Google Flow with a fixed camera, then uses FFmpeg to make silent, seamless 1080p or 4K loops (Chinese).
 - [givememod](https://github.com/timoncool/givememod) - Reads your conversation and builds the Claude Code mod that fits: a plan progress bar, a files pane, a context gauge or a risky-command guard.
 
   ```bash

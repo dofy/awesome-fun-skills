@@ -7,7 +7,7 @@
 不收：又一个代码规范 skill。收：改变 agent 说话方式、不再一味顺着你、借用别人的脑子、画画、做动画、发出声音、做游戏、给你算命、待在你桌面上、自我进化的 skill。
 
 <!-- stats -->
-**已收录 203 个 skill**，分布在 15 个分类 · 最后统计于 2026-12-15
+**已收录 207 个 skill**，分布在 15 个分类 · 最后统计于 2026-12-15
 <!-- /stats -->
 
 ## 目录
@@ -16,13 +16,13 @@
 - [直话直说](#直话直说) (7)
 - [拷问我](#拷问我) (10)
 - [蒸馏一个人](#蒸馏一个人) (11)
-- [画点什么](#画点什么) (21)
+- [画点什么](#画点什么) (22)
 - [解释与图解](#解释与图解) (24)
-- [动画与视频](#动画与视频) (26)
+- [动画与视频](#动画与视频) (28)
 - [声音与音乐](#声音与音乐) (18)
 - [游戏素材](#游戏素材) (24)
 - [能玩的东西](#能玩的东西) (18)
-- [桌面与终端小玩意](#桌面与终端小玩意) (3)
+- [桌面与终端小玩意](#桌面与终端小玩意) (4)
 - [设计品味](#设计品味) (15)
 - [故事与写作](#故事与写作) (3)
 - [占卜与仪式](#占卜与仪式) (7)
@@ -225,6 +225,7 @@
   ```
 
 - [gc-minimal-zine-poster](https://github.com/LiamGvchi/gc-minimal-zine-poster) - 安静极简的 zine 风海报。
+- [guiji-wedding-photo](https://github.com/10291124jcjc-dotcom/guiji-wedding-photo) - 用一张合照或两张单人照制作婚纱照，可从离线选片册里挑选 10 种风格、60 套构图。
 - [guizang-yingzao-skill](https://github.com/op7418/guizang-yingzao-skill) - 营造.skill：把中国建筑和旅行照片变成有美术指导的编辑作品。
 - [ian-xiaohei-illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations) - 小黑怪诞手绘配图，白底加红橙蓝批注。
 
@@ -418,6 +419,12 @@
   ```
 
 - [claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts) - 3D 世界里的 2D 角色动画短片，基于 three.js 和 Remotion。
+- [claymation](https://github.com/fournarin/claymation) - 用 Three.js 捏出留有指印的黏土角色，每秒切换 12 个姿势，做出桌面定格动画的质感。
+
+  ```bash
+  npx skills add fournarin/claymation
+  ```
+
 - [code-animation-prompts](https://github.com/XiaoyeCodes/code-animation-prompts) - 341 种代码动画风格，带参考静帧和离线挑选器。
 
   ```bash
@@ -451,6 +458,7 @@
   npx skills add JamesDimachkie/make-the-film
   ```
 
+- [mini-game-video](https://github.com/springwall/mini-game-video-skill) - 在浏览器里实际游玩并录屏，把玩法、精彩瞬间和结算画面剪成带解说和配乐的预告片。
 - [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) - 给动态图形做"颜值优化"：把字重、缓动和节奏逐项量成具体数值，再重新吸附，直到看起来像人做的。
 - [remotion-superpowers](https://github.com/DojoCodingLabs/remotion-superpowers) - 15 个 skill 把 Remotion 变成完整的视频工作室：配音、配乐、素材库、字幕、转场，还有一轮 AI 审片。
 
@@ -736,6 +744,7 @@
   npx skills add ayangabryl/asciify-engine
   ```
 
+- [flow-live-wallpaper](https://github.com/10291124jcjc-dotcom/flow-live-wallpaper-skill) - 用 Google Flow 在固定镜头下让静态壁纸中的细节动起来，再用 FFmpeg 制成 1080p 或 4K 的无声循环壁纸。
 - [givememod](https://github.com/timoncool/givememod) - 读完你的对话，现做一个合适的 Claude Code mod：计划进度条、文件面板、上下文仪表、危险命令拦截。
 
   ```bash
