@@ -7,7 +7,7 @@ English | [简体中文](README.zh-CN.md)
 Not here: yet another coding-style skill. Here: skills that change how your agent talks, refuse to flatter you, borrow someone's brain, draw, animate, make noise, play games, read your fortune, sit on your desktop, or improve themselves.
 
 <!-- stats -->
-**193 skills** in 15 categories · last counted 2026-12-14
+**203 skills** in 15 categories · last counted 2026-12-15
 <!-- /stats -->
 
 ## Contents
@@ -17,11 +17,11 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 - [Grill Me](#grill-me) (10)
 - [Distill a Person](#distill-a-person) (11)
 - [Draw Something](#draw-something) (21)
-- [Explain and Diagram](#explain-and-diagram) (22)
-- [Motion and Video](#motion-and-video) (23)
+- [Explain and Diagram](#explain-and-diagram) (24)
+- [Motion and Video](#motion-and-video) (26)
 - [Sound and Music](#sound-and-music) (18)
-- [Game Assets](#game-assets) (20)
-- [Playable Things](#playable-things) (17)
+- [Game Assets](#game-assets) (24)
+- [Playable Things](#playable-things) (18)
 - [Desktop and Terminal Toys](#desktop-and-terminal-toys) (3)
 - [Design Taste](#design-taste) (15)
 - [Stories and Writing](#stories-and-writing) (3)
@@ -293,6 +293,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 
 ## Explain and Diagram
 
+- [aesthetic-science](https://github.com/wapsyed/aesthetic-science) - Nature News & Views editorial design system as a skill: graphical abstracts, 600 DPI charts, carousels, decks and one-page visual briefings.
 - [anatomy](https://github.com/wheresryan22/anatomy) - Interactive isometric cutaways of real machines and complex systems.
 
   ```bash
@@ -385,6 +386,12 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   ```
 
 - [visualize](https://github.com/Aaryan1524/Visualize) - Turns a one-line question into an interactive 3D cutaway or a Braun-style tactile instrument, driven by a tested simulation model and checked in headless Chrome.
+- [xg-tech-diagrams](https://github.com/Snailclimb/xg-tech-diagrams) - Two skills for illustrating technical articles: AI diagram plates in 19 styles, and editable draw.io flowcharts (Chinese).
+
+  ```bash
+  npx skills add Snailclimb/xg-tech-diagrams --skill xg-tech-diagrams
+  npx skills add Snailclimb/xg-tech-diagrams --skill xg-drawio
+  ```
 
 
 ## Motion and Video
@@ -396,6 +403,8 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/vincentwei1021/anything2explainer --skill anything2explainer
   ```
 
+- [banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax) - Splits one flat image into RGBA layers with Nano Banana 3 and reassembles them into a 60fps 2.5D parallax reel (Chinese).
+- [banana3-3d-poster](https://github.com/maobao-ai/banana3-3d-poster) - Turns one product photo or portrait into a 60fps 3D spatial-typography motion poster (Chinese).
 - [brag](https://github.com/latent-spaces/brag) - Turns the project you just built into a short launch video with one command.
 
   ```bash
@@ -452,6 +461,12 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 - [remotion-video](https://github.com/TechNomadCode/AI-Product-Development-Toolkit/tree/main/agent-skills/remotion-video) - Turns product copy and brand assets into a storyboard, then renders the approved scenes and synthesized sound effects as an MP4.
 - [stickman-video-director](https://github.com/kaomei/stickman-video-director) - Turns a script into an animated stickman video with voiceover, captions and sound effects, in more than 20 styles.
 - [threejs-cinematic-scenes](https://github.com/michaelheina/threejs-cinematic-skill-for-agents) - A reference image becomes a real-time three.js scene shot like film: lens post chain, volumetric light and shots cut to music, with two finished trailers as source.
+- [true-story-video](https://github.com/EH-bitcoin/true-story-video) - Turns primary sources into a short documentary, with a worked example and the citations kept in place.
+
+  ```bash
+  npx skills add EH-bitcoin/true-story-video --skill true-story-video
+  ```
+
 - [vibe-creating-skill](https://github.com/Alisa0808/vibe-creating-skill) - Rewrites rough ideas into model-ready text-to-video prompts.
 - [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) - Cinematic, editable product promos with Remotion shot recipes.
 
@@ -553,6 +568,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add aigengame/aseprite-automation --skill spa
   ```
 
+- [blender-agent-skills](https://github.com/digitalkeed/blender-agent-skills) - Eight modular Blender skills for modeling, materials, lighting, composition and rendering, with a local installer script.
 - [blender-LPM-skill](https://github.com/ozanzeng/blender-LPM-skill) - Flat-shaded low-poly models in Blender.
 
   ```bash
@@ -573,6 +589,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add kanaworksai-hue/effekseer-vfx-skill
   ```
 
+- [live2d-from-image](https://github.com/shino369/live2d-from-image) - Builds a Live2D avatar from one illustration: layer registration with PSD2Live, rigging and physics.
 - [live2d-halfbody-skill](https://github.com/bellisji233/live2d-halfbody-skill) - Turns one illustration into a half-body Live2D avatar for VTube Studio.
 - [maneki-vfx](https://github.com/francosae/maneki-vfx) - Game VFX for Godot 4 written as JSON that compiles to GLSL: describe an effect and the agent builds it, with 63 examples in 12 styles.
 
@@ -580,6 +597,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add francosae/maneki-vfx
   ```
 
+- [mannequin-master](https://github.com/DASungta/mannequin-master) - Turns film and video clips into grey-mannequin green-screen action masters for animation reference (Chinese).
 - [nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) - Restyles a pixel character onto CC0 eight-direction mannequins with Nano Banana 3, then assembles a game-ready sprite sheet.
 - [origami-3dfolder-ai](https://github.com/lejrimostfa/Origami-3Dfolder-ai) - Paints papercraft dielines with AI, then folds them in Blender into textured low-poly GLB assets with fold animations.
 - [paper-vinyl](https://github.com/Rain-dust/paper-vinyl) - A spinning record as a miniature world in pure Three.js: the needle drops and the terrain, buildings and props unfold over the first revolution (Chinese).
@@ -591,6 +609,13 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 
 - [pixelsmith](https://github.com/lightvu25/pixelsmith) - Keeps pixel art on a locked palette and patches only the pixels that move, so animation frames stay consistent instead of being redrawn from scratch.
 - [polywright](https://github.com/m4bwav/polywright) - Seven 3D skills that pick the cheapest route to a mesh, from open map data and photogrammetry to image-to-3D and headless Blender, then check the numbers.
+- [ponlai](https://github.com/HuberyLL/ponlai) - A physically based render pipeline in the browser on three.js WebGPU, for cinematic game visuals.
+
+  ```bash
+  claude plugin marketplace add HuberyLL/ponlai --sparse .claude-plugin plugins skills
+  claude plugin install ponlai@ponlai
+  ```
+
 - [spine-hero-skill](https://github.com/enoch3712/spine-hero-skill) - Animates a 2D game hero from one painting on a Spine-style skeleton, checked by a scripted gate.
 
   ```bash
@@ -627,6 +652,12 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 
   ```bash
   npx skills add https://github.com/haichaolihc/create-photo-flipbook-ui --skill create-photo-flipbook-ui
+  ```
+
+- [experience-engine-skill](https://github.com/Justin-sky/experience-engine-skill) - Turns Tynan Sylvester's Designing Games into a game-design doctrine the agent applies while building (Chinese).
+
+  ```bash
+  npx skills add Justin-sky/experience-engine-skill -g --all
   ```
 
 - [geo-sleuth](https://github.com/Oldcircle/geo-sleuth) - Works out where a photo was taken from map geometry, elevation skylines, satellite imagery and street view, and shows every step of its reasoning.

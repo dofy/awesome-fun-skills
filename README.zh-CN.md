@@ -7,7 +7,7 @@
 不收：又一个代码规范 skill。收：改变 agent 说话方式、不再一味顺着你、借用别人的脑子、画画、做动画、发出声音、做游戏、给你算命、待在你桌面上、自我进化的 skill。
 
 <!-- stats -->
-**已收录 193 个 skill**，分布在 15 个分类 · 最后统计于 2026-12-14
+**已收录 203 个 skill**，分布在 15 个分类 · 最后统计于 2026-12-15
 <!-- /stats -->
 
 ## 目录
@@ -17,11 +17,11 @@
 - [拷问我](#拷问我) (10)
 - [蒸馏一个人](#蒸馏一个人) (11)
 - [画点什么](#画点什么) (21)
-- [解释与图解](#解释与图解) (22)
-- [动画与视频](#动画与视频) (23)
+- [解释与图解](#解释与图解) (24)
+- [动画与视频](#动画与视频) (26)
 - [声音与音乐](#声音与音乐) (18)
-- [游戏素材](#游戏素材) (20)
-- [能玩的东西](#能玩的东西) (17)
+- [游戏素材](#游戏素材) (24)
+- [能玩的东西](#能玩的东西) (18)
 - [桌面与终端小玩意](#桌面与终端小玩意) (3)
 - [设计品味](#设计品味) (15)
 - [故事与写作](#故事与写作) (3)
@@ -293,6 +293,7 @@
 
 ## 解释与图解
 
+- [aesthetic-science](https://github.com/wapsyed/aesthetic-science) - 把《Nature》News & Views 的编辑设计体系做成 skill：图形摘要、600 DPI 图表、科普轮播图、幻灯片和单页视觉简报。
 - [anatomy](https://github.com/wheresryan22/anatomy) - 真实机器和复杂系统的交互式等距剖面图。
 
   ```bash
@@ -385,6 +386,12 @@
   ```
 
 - [visualize](https://github.com/Aaryan1524/Visualize) - 一句话换一个可交互的 3D 剖面图，或一台布劳恩风格的实体仪器；背后是跑得通的仿真模型，并在无头浏览器里验收过。
+- [xg-tech-diagrams](https://github.com/Snailclimb/xg-tech-diagrams) - 两个给技术文章配图的 skill：19 种风格的 AI 技术插图，以及可编辑的 draw.io 流程图。
+
+  ```bash
+  npx skills add Snailclimb/xg-tech-diagrams --skill xg-tech-diagrams
+  npx skills add Snailclimb/xg-tech-diagrams --skill xg-drawio
+  ```
 
 
 ## 动画与视频
@@ -396,6 +403,8 @@
   npx skills add https://github.com/vincentwei1021/anything2explainer --skill anything2explainer
   ```
 
+- [banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax) - 用 Nano Banana 3 把一张平面图拆成 RGBA 分层，再合成 60fps 的 2.5D 视差短片。
+- [banana3-3d-poster](https://github.com/maobao-ai/banana3-3d-poster) - 一张产品图或人像变成 60fps 的 3D 空间文字动态海报。
 - [brag](https://github.com/latent-spaces/brag) - 项目做完了？一条命令生成炫耀用的发布短片。
 
   ```bash
@@ -452,6 +461,12 @@
 - [remotion-video](https://github.com/TechNomadCode/AI-Product-Development-Toolkit/tree/main/agent-skills/remotion-video) - 用产品文案和品牌素材设计分镜，确认后用代码生成动画与音效，导出 MP4 短片。
 - [stickman-video-director](https://github.com/kaomei/stickman-video-director) - 把一份脚本做成火柴人动画视频，带配音、字幕和音效，20 多种风格可选。
 - [threejs-cinematic-scenes](https://github.com/michaelheina/threejs-cinematic-skill-for-agents) - 给一张参考图，还你一个实时渲染的 three.js 场景，拍得像电影：镜头后处理链、体积光、跟着音乐剪的镜头，仓库里还放了两支成片的完整源码。
+- [true-story-video](https://github.com/EH-bitcoin/true-story-video) - 把一手史料做成纪录短片，附一个完整示例，引用来源全程保留。
+
+  ```bash
+  npx skills add EH-bitcoin/true-story-video --skill true-story-video
+  ```
+
 - [vibe-creating-skill](https://github.com/Alisa0808/vibe-creating-skill) - 把粗糙点子改写成可直接用的文生视频提示词。
 - [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) - 基于 Remotion 镜头配方的电影感可编辑产品宣传片。
 
@@ -553,6 +568,7 @@
   npx skills add aigengame/aseprite-automation --skill spa
   ```
 
+- [blender-agent-skills](https://github.com/digitalkeed/blender-agent-skills) - 八个模块化 Blender skill：建模、材质、灯光、构图和渲染，附本地安装脚本。
 - [blender-LPM-skill](https://github.com/ozanzeng/blender-LPM-skill) - 在 Blender 里做平涂低多边形模型。
 
   ```bash
@@ -574,6 +590,7 @@
   npx skills add kanaworksai-hue/effekseer-vfx-skill
   ```
 
+- [live2d-from-image](https://github.com/shino369/live2d-from-image) - 一张插画做成 Live2D 形象：用 PSD2Live 登记图层，再做绑定和物理。
 - [live2d-halfbody-skill](https://github.com/bellisji233/live2d-halfbody-skill) - 一张插画生成 VTube Studio 可用的半身 Live2D 形象。
 - [maneki-vfx](https://github.com/francosae/maneki-vfx) - 给 Godot 4 做游戏特效：写成 JSON 再编译成 GLSL，你描述一个效果，agent 就把它搭出来，附 63 个示例、12 种风格。
 
@@ -581,6 +598,7 @@
   npx skills add francosae/maneki-vfx
   ```
 
+- [mannequin-master](https://github.com/DASungta/mannequin-master) - 把电影和视频片段做成红白模绿幕动作母版，给动画当参考。
 - [nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) - 用 Nano Banana 3 把角色改造到 CC0 八向白模上，再自动拼成可直接导入引擎的精灵图。
 - [origami-3dfolder-ai](https://github.com/lejrimostfa/Origami-3Dfolder-ai) - 用 AI 为纸模展开图上色，再在 Blender 中折成带折叠动画的低多边形 GLB 素材。
 - [paper-vinyl](https://github.com/Rain-dust/paper-vinyl) - 用纯 Three.js 把旋转唱片做成一个微缩世界：唱针落下，盘面上的地形、建筑和道具随第一圈转动依次展开。
@@ -592,6 +610,13 @@
 
 - [pixelsmith](https://github.com/lightvu25/pixelsmith) - 把像素画锁在固定色板上，只改动起来的那几个像素，动画帧不会每次重画就走形。
 - [polywright](https://github.com/m4bwav/polywright) - 七个 3D skill 替你挑最省的建模路线：公开地图数据、摄影测量、图生 3D 到无界面 Blender，最后逐项核对数据。
+- [ponlai](https://github.com/HuberyLL/ponlai) - 浏览器里的基于物理渲染管线，跑在 three.js WebGPU 上，用来做电影感的游戏画面。
+
+  ```bash
+  claude plugin marketplace add HuberyLL/ponlai --sparse .claude-plugin plugins skills
+  claude plugin install ponlai@ponlai
+  ```
+
 - [spine-hero-skill](https://github.com/enoch3712/spine-hero-skill) - 一张原画起步，在 Spine 风格骨骼上让 2D 游戏主角动起来，结果由脚本关卡逐项核验。
 
   ```bash
@@ -628,6 +653,12 @@
 
   ```bash
   npx skills add https://github.com/haichaolihc/create-photo-flipbook-ui --skill create-photo-flipbook-ui
+  ```
+
+- [experience-engine-skill](https://github.com/Justin-sky/experience-engine-skill) - 把《体验引擎》提炼成游戏设计准则，让 agent 在做游戏时照着判断。
+
+  ```bash
+  npx skills add Justin-sky/experience-engine-skill -g --all
   ```
 
 - [geo-sleuth](https://github.com/Oldcircle/geo-sleuth) - 根据地图几何、海拔天际线、卫星图和街景推断照片拍摄地点，并把推理的每一步摊开给你看。
