@@ -7,7 +7,7 @@ English | [简体中文](README.zh-CN.md)
 Not here: yet another coding-style skill. Here: skills that change how your agent talks, refuse to flatter you, borrow someone's brain, draw, animate, make noise, play games, read your fortune, sit on your desktop, or improve themselves.
 
 <!-- stats -->
-**207 skills** in 15 categories · last counted 2026-12-15
+**211 skills** in 15 categories · last counted 2026-12-16
 <!-- /stats -->
 
 ## Contents
@@ -16,12 +16,12 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 - [Straight Talk](#straight-talk) (7)
 - [Grill Me](#grill-me) (10)
 - [Distill a Person](#distill-a-person) (11)
-- [Draw Something](#draw-something) (22)
+- [Draw Something](#draw-something) (23)
 - [Explain and Diagram](#explain-and-diagram) (24)
-- [Motion and Video](#motion-and-video) (28)
+- [Motion and Video](#motion-and-video) (29)
 - [Sound and Music](#sound-and-music) (18)
-- [Game Assets](#game-assets) (24)
-- [Playable Things](#playable-things) (18)
+- [Game Assets](#game-assets) (25)
+- [Playable Things](#playable-things) (19)
 - [Desktop and Terminal Toys](#desktop-and-terminal-toys) (4)
 - [Design Taste](#design-taste) (15)
 - [Stories and Writing](#stories-and-writing) (3)
@@ -218,6 +218,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/anthropics/skills --skill canvas-design
   ```
 
+- [code2image-master](https://github.com/Correr-Zhou/code2image-master) - Draws posters and illustrations in code, then opens a browser workbench where you can move layers, edit text and pin feedback to the artwork.
 - [diorama](https://github.com/educlopez/diorama) - Builds animated, interactive miniature worlds as self-contained HTML, with SVG, Three.js and pixel-art skills.
 
   ```bash
@@ -406,6 +407,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 
 - [banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax) - Splits one flat image into RGBA layers with Nano Banana 3 and reassembles them into a 60fps 2.5D parallax reel (Chinese).
 - [banana3-3d-poster](https://github.com/maobao-ai/banana3-3d-poster) - Turns one product photo or portrait into a 60fps 3D spatial-typography motion poster (Chinese).
+- [blender-cinematic-loops](https://github.com/amirmushichge/blender-cinematic-loops) - Directs a seamless Blender camera loop and renders a breakdown showing how geometry, tracking and lighting build up the final shot.
 - [brag](https://github.com/latent-spaces/brag) - Turns the project you just built into a short launch video with one command.
 
   ```bash
@@ -570,6 +572,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add PHUMWIWAT/3d-inflate
   ```
 
+- [Anyone3D](https://github.com/CharlieDreemur/Anyone3D) - Builds an editable Blender head from a portrait and three expression references, with shape keys for smiling and opening the mouth.
 - [aseprite-automation](https://github.com/aigengame/aseprite-automation) - Drives Aseprite from the agent to create, edit, verify and export pixel art and sprite animations.
 
   ```bash
@@ -654,6 +657,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 
 ## Playable Things
 
+- [anime-game-builder](https://github.com/amirmushichge/anime-game-builder) - Builds playable 3D anime neighborhoods around a short walk and a mystery, with lighting, camera framing and interactions tested along the route.
 - [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) - 77 game development skills for Godot, Unity, Unreal, Phaser, Bevy and more.
 - [chess-postmortem-skills](https://github.com/brumar/chess-postmortem-skills) - Pairs a chess player's recorded thoughts with the moves, checks variations with Stockfish, and turns the game into a narrated video.
 - [create-photo-flipbook-ui](https://github.com/HaichaoLihc/create-photo-flipbook-ui) - Responsive 3D photo flipbook websites from your images.

@@ -7,7 +7,7 @@
 不收：又一个代码规范 skill。收：改变 agent 说话方式、不再一味顺着你、借用别人的脑子、画画、做动画、发出声音、做游戏、给你算命、待在你桌面上、自我进化的 skill。
 
 <!-- stats -->
-**已收录 207 个 skill**，分布在 15 个分类 · 最后统计于 2026-12-15
+**已收录 211 个 skill**，分布在 15 个分类 · 最后统计于 2026-12-16
 <!-- /stats -->
 
 ## 目录
@@ -16,12 +16,12 @@
 - [直话直说](#直话直说) (7)
 - [拷问我](#拷问我) (10)
 - [蒸馏一个人](#蒸馏一个人) (11)
-- [画点什么](#画点什么) (22)
+- [画点什么](#画点什么) (23)
 - [解释与图解](#解释与图解) (24)
-- [动画与视频](#动画与视频) (28)
+- [动画与视频](#动画与视频) (29)
 - [声音与音乐](#声音与音乐) (18)
-- [游戏素材](#游戏素材) (24)
-- [能玩的东西](#能玩的东西) (18)
+- [游戏素材](#游戏素材) (25)
+- [能玩的东西](#能玩的东西) (19)
 - [桌面与终端小玩意](#桌面与终端小玩意) (4)
 - [设计品味](#设计品味) (15)
 - [故事与写作](#故事与写作) (3)
@@ -218,6 +218,7 @@
   npx skills add https://github.com/anthropics/skills --skill canvas-design
   ```
 
+- [code2image-master](https://github.com/Correr-Zhou/code2image-master) - 用代码绘制海报和插画，再到浏览器工作台里移动图层、改字，或把修改意见直接钉在画面上。
 - [diorama](https://github.com/educlopez/diorama) - 用 SVG、Three.js 和像素艺术技能制作动画微缩世界，输出可交互的独立 HTML。
 
   ```bash
@@ -406,6 +407,7 @@
 
 - [banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax) - 用 Nano Banana 3 把一张平面图拆成 RGBA 分层，再合成 60fps 的 2.5D 视差短片。
 - [banana3-3d-poster](https://github.com/maobao-ai/banana3-3d-poster) - 一张产品图或人像变成 60fps 的 3D 空间文字动态海报。
+- [blender-cinematic-loops](https://github.com/amirmushichge/blender-cinematic-loops) - 用 Blender 编排首尾相接的镜头，再把同一段画面拆成几何、追踪和灯光等阶段，展示成片的制作过程。
 - [brag](https://github.com/latent-spaces/brag) - 项目做完了？一条命令生成炫耀用的发布短片。
 
   ```bash
@@ -570,6 +572,7 @@
   npx skills add PHUMWIWAT/3d-inflate
   ```
 
+- [Anyone3D](https://github.com/CharlieDreemur/Anyone3D) - 从一张肖像和三张表情参考图制作可编辑的 Blender 头部模型，用形态键调出微笑和张嘴动作。
 - [aseprite-automation](https://github.com/aigengame/aseprite-automation) - 让 agent 操作 Aseprite 来创建、修改、校验和导出像素画与精灵动画。
 
   ```bash
@@ -655,6 +658,7 @@
 
 ## 能玩的东西
 
+- [anime-game-builder](https://github.com/amirmushichge/anime-game-builder) - 围绕一段散步路线和一个谜团搭建可游玩的 3D 动漫街区，沿途试玩并调整光照、镜头与互动。
 - [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) - 77 个游戏开发 skill，覆盖 Godot、Unity、Unreal、Phaser、Bevy 等。
 - [chess-postmortem-skills](https://github.com/brumar/chess-postmortem-skills) - 将棋手的口述思路与棋谱逐步对齐，用 Stockfish 验证变化，再把整盘棋做成带旁白的复盘视频。
 - [create-photo-flipbook-ui](https://github.com/HaichaoLihc/create-photo-flipbook-ui) - 用你的照片生成响应式 3D 翻页相册网站。
