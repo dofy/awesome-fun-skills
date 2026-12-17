@@ -7,7 +7,7 @@
 不收：又一个代码规范 skill。收：改变 agent 说话方式、不再一味顺着你、借用别人的脑子、画画、做动画、发出声音、做游戏、给你算命、待在你桌面上、自我进化的 skill。
 
 <!-- stats -->
-**已收录 211 个 skill**，分布在 15 个分类 · 最后统计于 2026-12-16
+**已收录 217 个 skill**，分布在 15 个分类 · 最后统计于 2026-12-17
 <!-- /stats -->
 
 ## 目录
@@ -15,12 +15,12 @@
 - [人格与说话方式](#人格与说话方式) (9)
 - [直话直说](#直话直说) (7)
 - [拷问我](#拷问我) (10)
-- [蒸馏一个人](#蒸馏一个人) (11)
+- [蒸馏一个人](#蒸馏一个人) (12)
 - [画点什么](#画点什么) (23)
-- [解释与图解](#解释与图解) (24)
-- [动画与视频](#动画与视频) (29)
+- [解释与图解](#解释与图解) (25)
+- [动画与视频](#动画与视频) (30)
 - [声音与音乐](#声音与音乐) (18)
-- [游戏素材](#游戏素材) (25)
+- [游戏素材](#游戏素材) (28)
 - [能玩的东西](#能玩的东西) (19)
 - [桌面与终端小玩意](#桌面与终端小玩意) (4)
 - [设计品味](#设计品味) (15)
@@ -188,6 +188,7 @@
 
 - [minimalist-entrepreneur](https://github.com/slavingia/skills) - 把 Sahil Lavingia 的《The Minimalist Entrepreneur》做成 skill。
 - [nuwa-skill](https://github.com/alchaincyf/nuwa-skill) - 女娲.skill：蒸馏任何人的心智模型、决策启发式和表达 DNA。
+- [persona-distill](https://github.com/LeonYIN-git/PersonaDistill.skill) - 把经授权的聊天记录做成人物 Skill，可以追踪观点随时间的变化，还能查到当时的原话。
 - [persona-loop](https://github.com/Eas00000n/persona-loop) - 用真正上线的模型跑几百条回复，让看不到人设的 reviewer agent 一条条盲审，再指出是人设里的哪句话露了馅。
 - [writing-dna-skill](https://github.com/larashero3-dotcom/writing-dna-skill) - 写作蒸馏器，复刻任意文风。
 
@@ -375,6 +376,12 @@
   npx skills add caru-ini/stack-diagram
   ```
 
+- [svgdiagram](https://github.com/tonyzedginidze/svgdiagram) - 把 JSON 数据填进 SVG 模板，在本地画出可编辑的时间线、思维导图和流程图。
+
+  ```bash
+  npx skills add tonyzedginidze/svgdiagram
+  ```
+
 - [system-atlas](https://github.com/inkboard/system-atlas) - 把架构讨论变成可探索的等距地图集。
 
   ```bash
@@ -414,6 +421,7 @@
   npx skills add https://github.com/latent-spaces/brag --skill brag
   ```
 
+- [cinematic-blender-shots](https://github.com/Prithvi-Web/cinematic-city-blender) - 用代码在 Blender 里搭建城市和港口，按参考航拍画面还原运镜和日照。
 - [cinematic-film](https://github.com/Moh4696/cinematic-skill) - 全靠代码做出的带旁白电影感短片，不用素材也不调视频模型。
 
   ```bash
@@ -580,6 +588,7 @@
   ```
 
 - [blender-agent-skills](https://github.com/digitalkeed/blender-agent-skills) - 八个模块化 Blender skill：建模、材质、灯光、构图和渲染，附本地安装脚本。
+- [blender-anything](https://github.com/TiElixir/blender-anything) - 用手机视频在 Blender 里重建场景，给出一块地砖的边长就能定比例，还会标明哪些尺寸是猜的。
 - [blender-LPM-skill](https://github.com/ozanzeng/blender-LPM-skill) - 在 Blender 里做平涂低多边形模型。
 
   ```bash
@@ -611,6 +620,12 @@
 
 - [mannequin-master](https://github.com/DASungta/mannequin-master) - 把电影和视频片段做成红白模绿幕动作母版，给动画当参考。
 - [nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) - 用 Nano Banana 3 把角色改造到 CC0 八向白模上，再自动拼成可直接导入引擎的精灵图。
+- [OpenVibeModel](https://github.com/Somiona/OpenVibeModel) - 七个 Blender 技能，用四边面给角色建模、分层制作服装，再检查关节弯曲时有没有穿模。
+
+  ```bash
+  npx skills add Somiona/OpenVibeModel
+  ```
+
 - [origami-3dfolder-ai](https://github.com/lejrimostfa/Origami-3Dfolder-ai) - 用 AI 为纸模展开图上色，再在 Blender 中折成带折叠动画的低多边形 GLB 素材。
 - [paper-vinyl](https://github.com/Rain-dust/paper-vinyl) - 用纯 Three.js 把旋转唱片做成一个微缩世界：唱针落下，盘面上的地形、建筑和道具随第一圈转动依次展开。
 - [pixelfx](https://github.com/patch-gg/pixelfx) - 用代码创作和改编像素特效，再导出游戏引擎可用的精灵图集。
@@ -653,6 +668,7 @@
   npx skills add https://github.com/sunghwan0112/spritecast --skill spritecast
   ```
 
+- [unreal-vfx](https://github.com/DaxingVFX/UE-VFX-Skill) - 把手稿或参考视频做成虚幻引擎里可编辑的 Niagara 特效，配好材质和 Sequencer 镜头。
 - [unrender](https://github.com/chingswy/unrender) - 把一张照片变成 Blender Python 代码再用 Cycles 渲染：网格、材质、灯光全是代码写出来的，不做三维重建也不导模型。
 
 

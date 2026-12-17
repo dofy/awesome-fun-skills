@@ -7,7 +7,7 @@ English | [简体中文](README.zh-CN.md)
 Not here: yet another coding-style skill. Here: skills that change how your agent talks, refuse to flatter you, borrow someone's brain, draw, animate, make noise, play games, read your fortune, sit on your desktop, or improve themselves.
 
 <!-- stats -->
-**211 skills** in 15 categories · last counted 2026-12-16
+**217 skills** in 15 categories · last counted 2026-12-17
 <!-- /stats -->
 
 ## Contents
@@ -15,12 +15,12 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 - [Personality and Voice](#personality-and-voice) (9)
 - [Straight Talk](#straight-talk) (7)
 - [Grill Me](#grill-me) (10)
-- [Distill a Person](#distill-a-person) (11)
+- [Distill a Person](#distill-a-person) (12)
 - [Draw Something](#draw-something) (23)
-- [Explain and Diagram](#explain-and-diagram) (24)
-- [Motion and Video](#motion-and-video) (29)
+- [Explain and Diagram](#explain-and-diagram) (25)
+- [Motion and Video](#motion-and-video) (30)
 - [Sound and Music](#sound-and-music) (18)
-- [Game Assets](#game-assets) (25)
+- [Game Assets](#game-assets) (28)
 - [Playable Things](#playable-things) (19)
 - [Desktop and Terminal Toys](#desktop-and-terminal-toys) (4)
 - [Design Taste](#design-taste) (15)
@@ -188,6 +188,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 
 - [minimalist-entrepreneur](https://github.com/slavingia/skills) - Sahil Lavingia's The Minimalist Entrepreneur as skills.
 - [nuwa-skill](https://github.com/alchaincyf/nuwa-skill) - Distills anyone's mental models, decision heuristics and voice into a skill.
+- [persona-distill](https://github.com/LeonYIN-git/PersonaDistill.skill) - Turns chat logs you have permission to use into a searchable persona skill that traces changes in opinion back to the original messages (Chinese).
 - [persona-loop](https://github.com/Eas00000n/persona-loop) - Runs hundreds of replies through the live model, has a reviewer agent that cannot see the persona judge them one by one, and points at the line that gave the character away (Chinese).
 - [writing-dna-skill](https://github.com/larashero3-dotcom/writing-dna-skill) - Distills and recreates any writing style.
 
@@ -375,6 +376,12 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add caru-ini/stack-diagram
   ```
 
+- [svgdiagram](https://github.com/tonyzedginidze/svgdiagram) - Fills SVG templates with JSON data to draw editable timelines, mind maps and flowcharts locally.
+
+  ```bash
+  npx skills add tonyzedginidze/svgdiagram
+  ```
+
 - [system-atlas](https://github.com/inkboard/system-atlas) - Turns an architecture discussion into an explorable isometric atlas.
 
   ```bash
@@ -414,6 +421,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/latent-spaces/brag --skill brag
   ```
 
+- [cinematic-blender-shots](https://github.com/Prithvi-Web/cinematic-city-blender) - Builds cities and harbours in Blender with code and matches the camera movement and sunlight in a reference drone shot.
 - [cinematic-film](https://github.com/Moh4696/cinematic-skill) - Narrated cinematic films built entirely from code, no footage and no video model.
 
   ```bash
@@ -580,6 +588,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   ```
 
 - [blender-agent-skills](https://github.com/digitalkeed/blender-agent-skills) - Eight modular Blender skills for modeling, materials, lighting, composition and rendering, with a local installer script.
+- [blender-anything](https://github.com/TiElixir/blender-anything) - Rebuilds a scene in Blender from phone footage, uses a known measurement to set the scale and marks which dimensions it had to guess.
 - [blender-LPM-skill](https://github.com/ozanzeng/blender-LPM-skill) - Flat-shaded low-poly models in Blender.
 
   ```bash
@@ -610,6 +619,12 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 
 - [mannequin-master](https://github.com/DASungta/mannequin-master) - Turns film and video clips into grey-mannequin green-screen action masters for animation reference (Chinese).
 - [nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) - Restyles a pixel character onto CC0 eight-direction mannequins with Nano Banana 3, then assembles a game-ready sprite sheet.
+- [OpenVibeModel](https://github.com/Somiona/OpenVibeModel) - Seven Blender skills for modelling characters with quad meshes, layering clothes and checking for clipping as joints bend (Chinese).
+
+  ```bash
+  npx skills add Somiona/OpenVibeModel
+  ```
+
 - [origami-3dfolder-ai](https://github.com/lejrimostfa/Origami-3Dfolder-ai) - Paints papercraft dielines with AI, then folds them in Blender into textured low-poly GLB assets with fold animations.
 - [paper-vinyl](https://github.com/Rain-dust/paper-vinyl) - A spinning record as a miniature world in pure Three.js: the needle drops and the terrain, buildings and props unfold over the first revolution (Chinese).
 - [pixelfx](https://github.com/patch-gg/pixelfx) - Creates and remixes pixel-art effects in code, then exports sprite sheets for game engines.
@@ -652,6 +667,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/sunghwan0112/spritecast --skill spritecast
   ```
 
+- [unreal-vfx](https://github.com/DaxingVFX/UE-VFX-Skill) - Turns a sketch or reference video into editable Niagara effects in Unreal Engine, complete with materials and Sequencer shots (Chinese).
 - [unrender](https://github.com/chingswy/unrender) - Turns a photo into Blender Python code and renders it in Cycles, with every mesh, material and light written as code instead of reconstructed or imported.
 
 
