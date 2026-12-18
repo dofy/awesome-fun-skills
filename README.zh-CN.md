@@ -7,7 +7,7 @@
 不收：又一个代码规范 skill。收：改变 agent 说话方式、不再一味顺着你、借用别人的脑子、画画、做动画、发出声音、做游戏、给你算命、待在你桌面上、自我进化的 skill。
 
 <!-- stats -->
-**已收录 217 个 skill**，分布在 15 个分类 · 最后统计于 2026-12-17
+**已收录 223 个 skill**，分布在 15 个分类 · 最后统计于 2026-12-18
 <!-- /stats -->
 
 ## 目录
@@ -16,11 +16,11 @@
 - [直话直说](#直话直说) (7)
 - [拷问我](#拷问我) (10)
 - [蒸馏一个人](#蒸馏一个人) (12)
-- [画点什么](#画点什么) (23)
-- [解释与图解](#解释与图解) (25)
-- [动画与视频](#动画与视频) (30)
+- [画点什么](#画点什么) (24)
+- [解释与图解](#解释与图解) (26)
+- [动画与视频](#动画与视频) (31)
 - [声音与音乐](#声音与音乐) (18)
-- [游戏素材](#游戏素材) (28)
+- [游戏素材](#游戏素材) (31)
 - [能玩的东西](#能玩的东西) (19)
 - [桌面与终端小玩意](#桌面与终端小玩意) (4)
 - [设计品味](#设计品味) (15)
@@ -267,6 +267,7 @@
   npx skills add xikhar/pixelcore
   ```
 
+- [ptu](https://github.com/Nan20000515/Photoshop-Retouch-Skill) - 用 Mac 上的 Photoshop 精修人像，保留分层 PSD，并在前后对比图上用中文标出改动。
 - [site-to-map](https://github.com/dofy/site-to-map) - 把个人主页或导航站变成折纸风 3D 地图，分类是城，链接是建筑。
 - [sketchy](https://github.com/ddkbs/sketchy) - 在 Claude 对话中绘制交互式手绘图，读者可悬停查看细节，逐步跟随讲解。
 - [slack-gif-creator](https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator) - 适配 Slack 尺寸的动图，Anthropic 官方。
@@ -315,6 +316,7 @@
   npx skills add https://github.com/tt-a1i/archify --skill archify
   ```
 
+- [awesome-ai-viz](https://github.com/gongnyang/awesome-ai-infographics) - 根据要回答的问题和数据结构挑选图表，再把它们排成 HTML 幻灯片或仪表盘。
 - [cinematic-deck](https://github.com/romanticamaj/cinematic-deck) - 把一场演讲、一堂课或一份大纲变成有叙事的 3D 电影式讲稿，输出单个离线 HTML，可以一拍一拍地讲，也能当短片播。
 - [codebase-to-course](https://github.com/zarazhangrui/codebase-to-course) - 把任意代码库变成交互式单页 HTML 课程。
 
@@ -470,6 +472,13 @@
 
 - [mini-game-video](https://github.com/springwall/mini-game-video-skill) - 在浏览器里实际游玩并录屏，把玩法、精彩瞬间和结算画面剪成带解说和配乐的预告片。
 - [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) - 给动态图形做"颜值优化"：把字重、缓动和节奏逐项量成具体数值，再重新吸附，直到看起来像人做的。
+- [paper-explainer](https://github.com/kamal20122012/paper-explainer) - 把 arXiv 论文或 PDF 做成带旁白的讲解动画，修改某个镜头时只需重渲染受影响的片段。
+
+  ```bash
+  claude plugin marketplace add kamal20122012/paper-explainer
+  claude plugin install paper-explainer@paper-explainer
+  ```
+
 - [remotion-superpowers](https://github.com/DojoCodingLabs/remotion-superpowers) - 15 个 skill 把 Remotion 变成完整的视频工作室：配音、配乐、素材库、字幕、转场，还有一轮 AI 审片。
 
   ```bash
@@ -580,6 +589,7 @@
   npx skills add PHUMWIWAT/3d-inflate
   ```
 
+- [anime-character-studio](https://github.com/ycwdjb599-hub/anime-character-studio) - 根据原画或转面视频制作带骨骼绑定的 Blender 角色，从多个角度对照原稿检查脸型。
 - [Anyone3D](https://github.com/CharlieDreemur/Anyone3D) - 从一张肖像和三张表情参考图制作可编辑的 Blender 头部模型，用形态键调出微笑和张嘴动作。
 - [aseprite-automation](https://github.com/aigengame/aseprite-automation) - 让 agent 操作 Aseprite 来创建、修改、校验和导出像素画与精灵动画。
 
@@ -620,6 +630,12 @@
 
 - [mannequin-master](https://github.com/DASungta/mannequin-master) - 把电影和视频片段做成红白模绿幕动作母版，给动画当参考。
 - [nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) - 用 Nano Banana 3 把角色改造到 CC0 八向白模上，再自动拼成可直接导入引擎的精灵图。
+- [nb3-pixel-scene-craft](https://github.com/cayden970207/nb3-pixel-scene-craft) - 用 Nano Banana 3 把二维布局图或三维灰模做成等距像素地图，再检查街区拼接处的接缝。
+
+  ```bash
+  npx skills add cayden970207/nb3-pixel-scene-craft
+  ```
+
 - [OpenVibeModel](https://github.com/Somiona/OpenVibeModel) - 七个 Blender 技能，用四边面给角色建模、分层制作服装，再检查关节弯曲时有没有穿模。
 
   ```bash
@@ -670,6 +686,11 @@
 
 - [unreal-vfx](https://github.com/DaxingVFX/UE-VFX-Skill) - 把手稿或参考视频做成虚幻引擎里可编辑的 Niagara 特效，配好材质和 Sequencer 镜头。
 - [unrender](https://github.com/chingswy/unrender) - 把一张照片变成 Blender Python 代码再用 Cycles 渲染：网格、材质、灯光全是代码写出来的，不做三维重建也不导模型。
+- [world360](https://github.com/rsael/world360) - 从一句描述或一张全景照片生成 VR 场景，配上六面天空盒、深度图和不同时段的光照。
+
+  ```bash
+  npx skills add rsael/world360
+  ```
 
 
 ## 能玩的东西

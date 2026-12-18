@@ -7,7 +7,7 @@ English | [简体中文](README.zh-CN.md)
 Not here: yet another coding-style skill. Here: skills that change how your agent talks, refuse to flatter you, borrow someone's brain, draw, animate, make noise, play games, read your fortune, sit on your desktop, or improve themselves.
 
 <!-- stats -->
-**217 skills** in 15 categories · last counted 2026-12-17
+**223 skills** in 15 categories · last counted 2026-12-18
 <!-- /stats -->
 
 ## Contents
@@ -16,11 +16,11 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 - [Straight Talk](#straight-talk) (7)
 - [Grill Me](#grill-me) (10)
 - [Distill a Person](#distill-a-person) (12)
-- [Draw Something](#draw-something) (23)
-- [Explain and Diagram](#explain-and-diagram) (25)
-- [Motion and Video](#motion-and-video) (30)
+- [Draw Something](#draw-something) (24)
+- [Explain and Diagram](#explain-and-diagram) (26)
+- [Motion and Video](#motion-and-video) (31)
 - [Sound and Music](#sound-and-music) (18)
-- [Game Assets](#game-assets) (28)
+- [Game Assets](#game-assets) (31)
 - [Playable Things](#playable-things) (19)
 - [Desktop and Terminal Toys](#desktop-and-terminal-toys) (4)
 - [Design Taste](#design-taste) (15)
@@ -267,6 +267,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add xikhar/pixelcore
   ```
 
+- [ptu](https://github.com/Nan20000515/Photoshop-Retouch-Skill) - Retouches portraits in Photoshop on macOS, saving a layered PSD and a side-by-side comparison with the edits marked in Chinese.
 - [site-to-map](https://github.com/dofy/site-to-map) - Turns a personal homepage or navigation site into a folded-paper 3D map where categories are towns and links are buildings.
 - [sketchy](https://github.com/ddkbs/sketchy) - Draws interactive, hand-sketched diagrams in Claude chat with hover details and step-by-step walkthroughs.
 - [slack-gif-creator](https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator) - Animated GIFs sized for Slack, from Anthropic.
@@ -315,6 +316,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/tt-a1i/archify --skill archify
   ```
 
+- [awesome-ai-viz](https://github.com/gongnyang/awesome-ai-infographics) - Picks charts to fit a question and the shape of the data, then arranges them into HTML slides or dashboards.
 - [cinematic-deck](https://github.com/romanticamaj/cinematic-deck) - Turns a talk, lesson or slide outline into a story-driven 3D film deck in one offline HTML file, presented beat by beat or played as a short film.
 - [codebase-to-course](https://github.com/zarazhangrui/codebase-to-course) - Turns any codebase into an interactive single-page HTML course.
 
@@ -470,6 +472,13 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 
 - [mini-game-video](https://github.com/springwall/mini-game-video-skill) - Plays a browser game, records the run and cuts the highlights into a trailer with narration and music (Chinese).
 - [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) - Looksmaxxing for motion graphics: measures type, easing and timing against named values, then re-snaps the shot until it reads as made by a human.
+- [paper-explainer](https://github.com/kamal20122012/paper-explainer) - Turns a paper from arXiv or a PDF into a narrated animation and lets you revise one scene without rendering the whole video again.
+
+  ```bash
+  claude plugin marketplace add kamal20122012/paper-explainer
+  claude plugin install paper-explainer@paper-explainer
+  ```
+
 - [remotion-superpowers](https://github.com/DojoCodingLabs/remotion-superpowers) - Fifteen skills that turn Remotion into a full video studio: voiceovers, music, stock footage, captions, transitions and an AI review loop.
 
   ```bash
@@ -580,6 +589,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add PHUMWIWAT/3d-inflate
   ```
 
+- [anime-character-studio](https://github.com/ycwdjb599-hub/anime-character-studio) - Builds a rigged Blender character from artwork or a turnaround video and checks how closely the face matches from multiple angles.
 - [Anyone3D](https://github.com/CharlieDreemur/Anyone3D) - Builds an editable Blender head from a portrait and three expression references, with shape keys for smiling and opening the mouth.
 - [aseprite-automation](https://github.com/aigengame/aseprite-automation) - Drives Aseprite from the agent to create, edit, verify and export pixel art and sprite animations.
 
@@ -619,6 +629,12 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 
 - [mannequin-master](https://github.com/DASungta/mannequin-master) - Turns film and video clips into grey-mannequin green-screen action masters for animation reference (Chinese).
 - [nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) - Restyles a pixel character onto CC0 eight-direction mannequins with Nano Banana 3, then assembles a game-ready sprite sheet.
+- [nb3-pixel-scene-craft](https://github.com/cayden970207/nb3-pixel-scene-craft) - Uses Nano Banana 3 to turn a 2D layout or a rough 3D model into an isometric pixel map, then checks the seams between city blocks.
+
+  ```bash
+  npx skills add cayden970207/nb3-pixel-scene-craft
+  ```
+
 - [OpenVibeModel](https://github.com/Somiona/OpenVibeModel) - Seven Blender skills for modelling characters with quad meshes, layering clothes and checking for clipping as joints bend (Chinese).
 
   ```bash
@@ -669,6 +685,11 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 
 - [unreal-vfx](https://github.com/DaxingVFX/UE-VFX-Skill) - Turns a sketch or reference video into editable Niagara effects in Unreal Engine, complete with materials and Sequencer shots (Chinese).
 - [unrender](https://github.com/chingswy/unrender) - Turns a photo into Blender Python code and renders it in Cycles, with every mesh, material and light written as code instead of reconstructed or imported.
+- [world360](https://github.com/rsael/world360) - Turns a prompt or a panoramic photo into a VR environment with a six-sided skybox, depth maps and lighting for different times of day.
+
+  ```bash
+  npx skills add rsael/world360
+  ```
 
 
 ## Playable Things
