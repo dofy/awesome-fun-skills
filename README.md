@@ -7,7 +7,7 @@ English | [简体中文](README.zh-CN.md)
 Not here: yet another coding-style skill. Here: skills that change how your agent talks, refuse to flatter you, borrow someone's brain, draw, animate, make noise, play games, read your fortune, sit on your desktop, or improve themselves.
 
 <!-- stats -->
-**223 skills** in 15 categories · last counted 2026-12-18
+**231 skills** in 15 categories · last counted 2026-12-19
 <!-- /stats -->
 
 ## Contents
@@ -15,16 +15,16 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 - [Personality and Voice](#personality-and-voice) (9)
 - [Straight Talk](#straight-talk) (7)
 - [Grill Me](#grill-me) (10)
-- [Distill a Person](#distill-a-person) (12)
+- [Distill a Person](#distill-a-person) (14)
 - [Draw Something](#draw-something) (24)
 - [Explain and Diagram](#explain-and-diagram) (26)
-- [Motion and Video](#motion-and-video) (31)
+- [Motion and Video](#motion-and-video) (34)
 - [Sound and Music](#sound-and-music) (18)
 - [Game Assets](#game-assets) (31)
-- [Playable Things](#playable-things) (19)
+- [Playable Things](#playable-things) (20)
 - [Desktop and Terminal Toys](#desktop-and-terminal-toys) (4)
-- [Design Taste](#design-taste) (15)
-- [Stories and Writing](#stories-and-writing) (3)
+- [Design Taste](#design-taste) (16)
+- [Stories and Writing](#stories-and-writing) (4)
 - [Divination and Ritual](#divination-and-ritual) (7)
 - [Skills That Play With Skills](#skills-that-play-with-skills) (7)
 
@@ -179,6 +179,12 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/kangarooking/cangjie-skill --skill cangjie-skill
   ```
 
+- [creator-distill](https://github.com/n4wmachine/creator-distill) - Extracts a YouTube creator’s rules of thumb from transcripts and on-screen demos, then tracks how their advice changes with each new upload.
+
+  ```bash
+  npx skills add n4wmachine/creator-distill
+  ```
+
 - [cyber-figures](https://github.com/cyber-immortal/cyber-figures) - Distills the most recognizable Chinese internet personalities into skills (Chinese).
 - [distilly](https://github.com/titanwings/distilly) - Formerly "Colleague.skill". Puts a coworker's way of thinking into a bot.
 
@@ -194,6 +200,12 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 
   ```bash
   npx skills add https://github.com/larashero3-dotcom/writing-dna-skill --skill writing-dna-skill
+  ```
+
+- [xqcstack](https://github.com/lucifertrj/xqcstack) - Seven skills drawn from xQc’s coding streams, including one that turns spoken playtest notes into a numbered list of fixes for coding agents.
+
+  ```bash
+  npx skills add https://github.com/lucifertrj/xqcstack
   ```
 
 - [zhangxuefeng-skill](https://github.com/alchaincyf/zhangxuefeng-skill) - A Nuwa-generated advisor for college admissions and careers, modeled on Zhang Xuefeng (Chinese).
@@ -451,6 +463,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/kelvinkn17/skills --skill fun-isometric
   ```
 
+- [gif-factory](https://github.com/WoYun520/gif-factory) - Turns a photo or a description into animated sticker packs, from a pet waving a paw to a clay mascot taking a bow (Chinese).
 - [guizang-audio-drama-skill](https://github.com/op7418/guizang-audio-drama-skill) - Turns an AI audio drama into an illustrated 1080p video that shows the prompt behind every line, with still images and code-driven motion instead of a video model (Chinese).
 
   ```bash
@@ -463,6 +476,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/alchaincyf/huashu-art-motion --skill huashu-art-motion
   ```
 
+- [ink-in-motion](https://github.com/andyhuo520/ink-in-motion) - Storyboards macro shorts in which animals move between Chinese art forms, from an ink painting to a porcelain pattern or silk embroidery.
 - [line-art-animation](https://github.com/JDhruv14/line-art-animation) - Ink-on-paper figures that walk, ride and react, drawn live in SVG in scenes that run from day to night.
 - [make-the-film](https://github.com/JamesDimachkie/make-the-film) - A 57-line skill for short films written from scratch, with custom renderers and synthesized audio on the same clock, no video frameworks and no templates.
 
@@ -477,6 +491,12 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   ```bash
   claude plugin marketplace add kamal20122012/paper-explainer
   claude plugin install paper-explainer@paper-explainer
+  ```
+
+- [physika](https://github.com/voyager-so/physika) - Breaks Blender meshes at the point of impact, bakes the motion of the fragments and adds debris and smoke.
+
+  ```bash
+  npx skills add voyager-so/physika
   ```
 
 - [remotion-superpowers](https://github.com/DojoCodingLabs/remotion-superpowers) - Fifteen skills that turn Remotion into a full video studio: voiceovers, music, stock footage, captions, transitions and an AI review loop.
@@ -709,6 +729,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add Justin-sky/experience-engine-skill -g --all
   ```
 
+- [gamedev-craft](https://github.com/ndragun92/gamedev-craft) - Twenty skills for building and playtesting games, from keeping a camera steady on a moving platform to making enemy attacks easier to read.
 - [geo-sleuth](https://github.com/Oldcircle/geo-sleuth) - Works out where a photo was taken from map geometry, elevation skylines, satellite imagery and street view, and shows every step of its reasoning.
 
   ```bash
@@ -833,6 +854,12 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/alchaincyf/huashu-design --skill huashu-design
   ```
 
+- [immersive-section](https://github.com/DanteboIz420/immersive-section-skill) - Turns a reference image and a rough idea into a 3D section of a web page where scrolling moves the camera or sets objects in motion.
+
+  ```bash
+  npx skills add DanteboIz420/immersive-section-skill
+  ```
+
 - [impeccable](https://github.com/pbakaus/impeccable) - A design vocabulary for the agent: polish, bolder, critique, audit.
 
   ```bash
@@ -866,6 +893,12 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 
 - [khazix-skills](https://github.com/KKKKhazix/khazix-skills) - Skills with character, including leader, neat-freak and a house writing style (Chinese).
 - [oh-story-claudecode](https://github.com/zenstory-ai/oh-story-claudecode) - Web-novel pipeline: trend scanning, hit teardowns, outlines, foreshadowing tracking and covers (Chinese).
+- [oil-write](https://github.com/oil-oil/oil-write) - Interviews you one or two questions at a time, then shapes your own words and examples into an essay or tutorial (Chinese).
+
+  ```bash
+  npx skills add oil-oil/oil-write
+  ```
+
 - [shuohao-skills](https://github.com/eternityspring/shuohao-skills) - A short-drama production line: character bibles, adaptation outlines, art and prop specs, screenplays and storyboards (Chinese).
 
 ## Divination and Ritual

@@ -7,7 +7,7 @@
 不收：又一个代码规范 skill。收：改变 agent 说话方式、不再一味顺着你、借用别人的脑子、画画、做动画、发出声音、做游戏、给你算命、待在你桌面上、自我进化的 skill。
 
 <!-- stats -->
-**已收录 223 个 skill**，分布在 15 个分类 · 最后统计于 2026-12-18
+**已收录 231 个 skill**，分布在 15 个分类 · 最后统计于 2026-12-19
 <!-- /stats -->
 
 ## 目录
@@ -15,16 +15,16 @@
 - [人格与说话方式](#人格与说话方式) (9)
 - [直话直说](#直话直说) (7)
 - [拷问我](#拷问我) (10)
-- [蒸馏一个人](#蒸馏一个人) (12)
+- [蒸馏一个人](#蒸馏一个人) (14)
 - [画点什么](#画点什么) (24)
 - [解释与图解](#解释与图解) (26)
-- [动画与视频](#动画与视频) (31)
+- [动画与视频](#动画与视频) (34)
 - [声音与音乐](#声音与音乐) (18)
 - [游戏素材](#游戏素材) (31)
-- [能玩的东西](#能玩的东西) (19)
+- [能玩的东西](#能玩的东西) (20)
 - [桌面与终端小玩意](#桌面与终端小玩意) (4)
-- [设计品味](#设计品味) (15)
-- [故事与写作](#故事与写作) (3)
+- [设计品味](#设计品味) (16)
+- [故事与写作](#故事与写作) (4)
 - [占卜与仪式](#占卜与仪式) (7)
 - [Skill 玩 Skill](#skill-玩-skill) (7)
 
@@ -179,6 +179,12 @@
   npx skills add https://github.com/kangarooking/cangjie-skill --skill cangjie-skill
   ```
 
+- [creator-distill](https://github.com/n4wmachine/creator-distill) - 从 YouTube 视频字幕和演示画面中提炼创作者的经验法则，随新视频更新并记录观点变化。
+
+  ```bash
+  npx skills add n4wmachine/creator-distill
+  ```
+
 - [cyber-figures](https://github.com/cyber-immortal/cyber-figures) - 赛博人物库，把中文互联网最有辨识度的人物蒸馏成 skill。
 - [distilly](https://github.com/titanwings/distilly) - 原"同事.skill"，把同事的思维方式装进 bot。
 
@@ -194,6 +200,12 @@
 
   ```bash
   npx skills add https://github.com/larashero3-dotcom/writing-dna-skill --skill writing-dna-skill
+  ```
+
+- [xqcstack](https://github.com/lucifertrj/xqcstack) - 从 xQc 的编程直播里提炼出七个技能，其中一个能把边玩边说的试玩反馈整理成编号清单，分给多个 Agent 修复。
+
+  ```bash
+  npx skills add https://github.com/lucifertrj/xqcstack
   ```
 
 - [zhangxuefeng-skill](https://github.com/alchaincyf/zhangxuefeng-skill) - 张雪峰.skill，女娲生成的高考志愿、考研、职业规划顾问。
@@ -451,6 +463,7 @@
   npx skills add https://github.com/kelvinkn17/skills --skill fun-isometric
   ```
 
+- [gif-factory](https://github.com/WoYun520/gif-factory) - 用照片或文字做动态表情包，让宠物挥爪、黏土吉祥物鞠躬，也能做像素风动画。
 - [guizang-audio-drama-skill](https://github.com/op7418/guizang-audio-drama-skill) - 把 AI 生成的多人广播剧做成带插画的 1080p 视频，画面里还把每句话的提示词演给你看；只出静态图，运动和特效都由代码完成，不调视频模型。
 
   ```bash
@@ -463,6 +476,7 @@
   npx skills add https://github.com/alchaincyf/huashu-art-motion --skill huashu-art-motion
   ```
 
+- [ink-in-motion](https://github.com/andyhuo520/ink-in-motion) - 为中国传统工艺微距短片设计分镜，让水墨小动物跃上青花瓷盘，再化成一针一线的丝绣。
 - [line-art-animation](https://github.com/JDhruv14/line-art-animation) - 纸上钢笔线稿里的小人会走路、骑车、有反应，全程 SVG 实时绘制，场景还能从白天过到夜晚。
 - [make-the-film](https://github.com/JamesDimachkie/make-the-film) - 57 行的短片 skill：渲染器自己写，音频和画面跑同一个时钟，不用视频框架也不套模板。
 
@@ -477,6 +491,12 @@
   ```bash
   claude plugin marketplace add kamal20122012/paper-explainer
   claude plugin install paper-explainer@paper-explainer
+  ```
+
+- [physika](https://github.com/voyager-so/physika) - 在 Blender 里让模型从撞击点碎裂，烘焙碎块的运动轨迹，再配上碎屑和烟尘。
+
+  ```bash
+  npx skills add voyager-so/physika
   ```
 
 - [remotion-superpowers](https://github.com/DojoCodingLabs/remotion-superpowers) - 15 个 skill 把 Remotion 变成完整的视频工作室：配音、配乐、素材库、字幕、转场，还有一轮 AI 审片。
@@ -710,6 +730,7 @@
   npx skills add Justin-sky/experience-engine-skill -g --all
   ```
 
+- [gamedev-craft](https://github.com/ndragun92/gamedev-craft) - 二十个游戏制作与试玩技能，能处理移动平台上的镜头抖动，也能调整敌人出招前的提示。
 - [geo-sleuth](https://github.com/Oldcircle/geo-sleuth) - 根据地图几何、海拔天际线、卫星图和街景推断照片拍摄地点，并把推理的每一步摊开给你看。
 
   ```bash
@@ -834,6 +855,12 @@
   npx skills add https://github.com/alchaincyf/huashu-design --skill huashu-design
   ```
 
+- [immersive-section](https://github.com/DanteboIz420/immersive-section-skill) - 根据参考图和初步构想搭建 3D 网页区块，滚动页面就能移动镜头或让物体动起来。
+
+  ```bash
+  npx skills add DanteboIz420/immersive-section-skill
+  ```
+
 - [impeccable](https://github.com/pbakaus/impeccable) - 给 agent 的设计词汇表：polish、bolder、critique、audit。
 
   ```bash
@@ -867,6 +894,12 @@
 
 - [khazix-skills](https://github.com/KKKKhazix/khazix-skills) - 数字生命卡兹克的 skill 合集，含 leader、洁癖、卡兹克文风等。
 - [oh-story-claudecode](https://github.com/zenstory-ai/oh-story-claudecode) - AI 写网文全流程：扫榜选材、拆解爆款、大纲细纲、伏笔追踪、封面。
+- [oil-write](https://github.com/oil-oil/oil-write) - 每次只问一两个问题，像采访一样追问细节，再把你的原话和实例组织成文章或教程。
+
+  ```bash
+  npx skills add oil-oil/oil-write
+  ```
+
 - [shuohao-skills](https://github.com/eternityspring/shuohao-skills) - 一条短剧制作流水线：拆角色、排大纲、出场景与道具设定、写剧本、切分镜。
 
 ## 占卜与仪式
