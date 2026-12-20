@@ -7,7 +7,7 @@
 不收：又一个代码规范 skill。收：改变 agent 说话方式、不再一味顺着你、借用别人的脑子、画画、做动画、发出声音、做游戏、给你算命、待在你桌面上、自我进化的 skill。
 
 <!-- stats -->
-**已收录 231 个 skill**，分布在 15 个分类 · 最后统计于 2026-12-19
+**已收录 238 个 skill**，分布在 15 个分类 · 最后统计于 2026-12-20
 <!-- /stats -->
 
 ## 目录
@@ -16,14 +16,14 @@
 - [直话直说](#直话直说) (7)
 - [拷问我](#拷问我) (10)
 - [蒸馏一个人](#蒸馏一个人) (14)
-- [画点什么](#画点什么) (24)
-- [解释与图解](#解释与图解) (26)
-- [动画与视频](#动画与视频) (34)
+- [画点什么](#画点什么) (25)
+- [解释与图解](#解释与图解) (28)
+- [动画与视频](#动画与视频) (36)
 - [声音与音乐](#声音与音乐) (18)
-- [游戏素材](#游戏素材) (31)
+- [游戏素材](#游戏素材) (32)
 - [能玩的东西](#能玩的东西) (20)
 - [桌面与终端小玩意](#桌面与终端小玩意) (4)
-- [设计品味](#设计品味) (16)
+- [设计品味](#设计品味) (17)
 - [故事与写作](#故事与写作) (4)
 - [占卜与仪式](#占卜与仪式) (7)
 - [Skill 玩 Skill](#skill-玩-skill) (7)
@@ -280,6 +280,12 @@
   ```
 
 - [ptu](https://github.com/Nan20000515/Photoshop-Retouch-Skill) - 用 Mac 上的 Photoshop 精修人像，保留分层 PSD，并在前后对比图上用中文标出改动。
+- [rune](https://github.com/kevintngo/inkloop) - 用深色墨线、宝石色和金色点缀，画出中世纪彩绘手抄本里的奇兽、花体首字母和装饰边框。
+
+  ```bash
+  npx skills add kevintngo/inkloop --skill rune
+  ```
+
 - [site-to-map](https://github.com/dofy/site-to-map) - 把个人主页或导航站变成折纸风 3D 地图，分类是城，链接是建筑。
 - [sketchy](https://github.com/ddkbs/sketchy) - 在 Claude 对话中绘制交互式手绘图，读者可悬停查看细节，逐步跟随讲解。
 - [slack-gif-creator](https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator) - 适配 Slack 尺寸的动图，Anthropic 官方。
@@ -328,6 +334,12 @@
   npx skills add https://github.com/tt-a1i/archify --skill archify
   ```
 
+- [archlayers](https://github.com/wei-yuming/archlayers-skill) - 从技术文档里梳理服务之间的调用关系，生成可编辑的 draw.io 架构图和可缩放的 HTML 视图。
+
+  ```bash
+  npx skills add wei-yuming/archlayers-skill --skill archlayers -a codex
+  ```
+
 - [awesome-ai-viz](https://github.com/gongnyang/awesome-ai-infographics) - 根据要回答的问题和数据结构挑选图表，再把它们排成 HTML 幻灯片或仪表盘。
 - [cinematic-deck](https://github.com/romanticamaj/cinematic-deck) - 把一场演讲、一堂课或一份大纲变成有叙事的 3D 电影式讲稿，输出单个离线 HTML，可以一拍一拍地讲，也能当短片播。
 - [codebase-to-course](https://github.com/zarazhangrui/codebase-to-course) - 把任意代码库变成交互式单页 HTML 课程。
@@ -371,6 +383,12 @@
   ```
 
 - [iso-figure](https://github.com/MrBongoC/ai-iso-skill) - 说一个物件名，回你一个 HTML 文件：编号图板上的细线等轴测图，零件按下去真的会动。
+- [knowledge-map-visualizer](https://github.com/lorrainelam/knowledge-map-visualizer) - 把零散笔记整理成交互式知识地图，再挑一个具体结构做成能旋转、能剖开的三维模型。
+
+  ```bash
+  npx -y skills add lorrainelam/knowledge-map-visualizer -g -a codex -s knowledge-map-visualizer -s knowledge-visualizer-3d -y
+  ```
+
 - [lanshu-animated-architecture-diagram](https://github.com/cclank/lanshu-animated-architecture-diagram) - 手绘风动态架构图。
 
   ```bash
@@ -420,6 +438,7 @@
 ## 动画与视频
 
 - [animate](https://github.com/cth9191/animate) - 把分镜做成剪纸、孔版印刷或像素画等风格的动画，用代码绘制画面、合成配乐并导出 MP4。
+- [animation-engine](https://github.com/nocodehack/animation-engine) - 把故事拍成竖屏动画短片，用三维镜头跟拍豆子形的小人，字幕逐词对齐旁白。
 - [anything2explainer](https://github.com/Vincentwei1021/anything2explainer) - 输入话题，输出带旁白的讲解视频。
 
   ```bash
@@ -435,6 +454,7 @@
   npx skills add https://github.com/latent-spaces/brag --skill brag
   ```
 
+- [cash-article-to-video](https://github.com/bmz404/Cash-Article-2-Video) - 把文章或 X 长帖做成带旁白的教程，先看 15 秒或 20 秒样片，再决定是否制作完整视频。
 - [cinematic-blender-shots](https://github.com/Prithvi-Web/cinematic-city-blender) - 用代码在 Blender 里搭建城市和港口，按参考航拍画面还原运镜和日照。
 - [cinematic-film](https://github.com/Moh4696/cinematic-skill) - 全靠代码做出的带旁白电影感短片，不用素材也不调视频模型。
 
@@ -633,6 +653,7 @@
   npx skills add Nyxera0x/blueprint -g -a claude-code
   ```
 
+- [bob](https://github.com/Bndrwe/bob) - 用短脚本搭建三维道具，核对尺寸后导出可在 Blender 或 Three.js 中使用的 GLB 模型。
 - [cxp-character-forge](https://github.com/CXP-2024/cxp-character-forge) - 一张插画生成可用于 MMD 的 3D 角色。
 - [effekseer-vfx-skill](https://github.com/kanaworksai-hue/effekseer-vfx-skill) - 用程序化方式做 Effekseer 实时游戏特效，另附一个专门做特效评审的 skill。
 
@@ -868,6 +889,7 @@
   ```
 
 - [motionsites](https://github.com/Motionsites-AI/claude-skill) - 电影感、获奖级的落地页。
+- [qyin-liquid-glass](https://github.com/Qyin24/qyin-liquid-glass) - 给网页和安卓控件加上液态玻璃效果，拖动时高光跟着手指走，松手时控件弹回原位。
 - [taste-skill](https://github.com/Leonxlnx/taste-skill) - 美术指导、参考图加浏览器自检，告别千篇一律的 AI 风。
 - [theme-factory](https://github.com/anthropics/skills/tree/main/skills/theme-factory) - 给幻灯片、文档、网页套现成主题，Anthropic 官方。
 

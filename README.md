@@ -7,7 +7,7 @@ English | [简体中文](README.zh-CN.md)
 Not here: yet another coding-style skill. Here: skills that change how your agent talks, refuse to flatter you, borrow someone's brain, draw, animate, make noise, play games, read your fortune, sit on your desktop, or improve themselves.
 
 <!-- stats -->
-**231 skills** in 15 categories · last counted 2026-12-19
+**238 skills** in 15 categories · last counted 2026-12-20
 <!-- /stats -->
 
 ## Contents
@@ -16,14 +16,14 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 - [Straight Talk](#straight-talk) (7)
 - [Grill Me](#grill-me) (10)
 - [Distill a Person](#distill-a-person) (14)
-- [Draw Something](#draw-something) (24)
-- [Explain and Diagram](#explain-and-diagram) (26)
-- [Motion and Video](#motion-and-video) (34)
+- [Draw Something](#draw-something) (25)
+- [Explain and Diagram](#explain-and-diagram) (28)
+- [Motion and Video](#motion-and-video) (36)
 - [Sound and Music](#sound-and-music) (18)
-- [Game Assets](#game-assets) (31)
+- [Game Assets](#game-assets) (32)
 - [Playable Things](#playable-things) (20)
 - [Desktop and Terminal Toys](#desktop-and-terminal-toys) (4)
-- [Design Taste](#design-taste) (16)
+- [Design Taste](#design-taste) (17)
 - [Stories and Writing](#stories-and-writing) (4)
 - [Divination and Ritual](#divination-and-ritual) (7)
 - [Skills That Play With Skills](#skills-that-play-with-skills) (7)
@@ -280,6 +280,12 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   ```
 
 - [ptu](https://github.com/Nan20000515/Photoshop-Retouch-Skill) - Retouches portraits in Photoshop on macOS, saving a layered PSD and a side-by-side comparison with the edits marked in Chinese.
+- [rune](https://github.com/kevintngo/inkloop) - Draws storybook creatures, ornate initials and borders with the dark ink, jewel tones and gold accents of a medieval manuscript.
+
+  ```bash
+  npx skills add kevintngo/inkloop --skill rune
+  ```
+
 - [site-to-map](https://github.com/dofy/site-to-map) - Turns a personal homepage or navigation site into a folded-paper 3D map where categories are towns and links are buildings.
 - [sketchy](https://github.com/ddkbs/sketchy) - Draws interactive, hand-sketched diagrams in Claude chat with hover details and step-by-step walkthroughs.
 - [slack-gif-creator](https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator) - Animated GIFs sized for Slack, from Anthropic.
@@ -328,6 +334,12 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/tt-a1i/archify --skill archify
   ```
 
+- [archlayers](https://github.com/wei-yuming/archlayers-skill) - Maps services and their connections from technical documents, then exports an editable draw.io diagram and a zoomable HTML view.
+
+  ```bash
+  npx skills add wei-yuming/archlayers-skill --skill archlayers -a codex
+  ```
+
 - [awesome-ai-viz](https://github.com/gongnyang/awesome-ai-infographics) - Picks charts to fit a question and the shape of the data, then arranges them into HTML slides or dashboards.
 - [cinematic-deck](https://github.com/romanticamaj/cinematic-deck) - Turns a talk, lesson or slide outline into a story-driven 3D film deck in one offline HTML file, presented beat by beat or played as a short film.
 - [codebase-to-course](https://github.com/zarazhangrui/codebase-to-course) - Turns any codebase into an interactive single-page HTML course.
@@ -371,6 +383,12 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   ```
 
 - [iso-figure](https://github.com/MrBongoC/ai-iso-skill) - Name an object and get one HTML file back: a hairline isometric drawing on a numbered plate, with parts that work when you press them.
+- [knowledge-map-visualizer](https://github.com/lorrainelam/knowledge-map-visualizer) - Maps scattered notes into an interactive diagram, then lets you explore a selected structure as a 3D model you can rotate and cut open (Chinese).
+
+  ```bash
+  npx -y skills add lorrainelam/knowledge-map-visualizer -g -a codex -s knowledge-map-visualizer -s knowledge-visualizer-3d -y
+  ```
+
 - [lanshu-animated-architecture-diagram](https://github.com/cclank/lanshu-animated-architecture-diagram) - Hand-drawn, animated architecture diagrams.
 
   ```bash
@@ -420,6 +438,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 ## Motion and Video
 
 - [animate](https://github.com/cth9191/animate) - Turns a storyboard into a scored animation in cut-paper, risograph, pixel art, or other styles and renders it to MP4.
+- [animation-engine](https://github.com/nocodehack/animation-engine) - Turns a story into a vertical cartoon with bean-shaped characters, a moving 3D camera and captions timed to each spoken word.
 - [anything2explainer](https://github.com/Vincentwei1021/anything2explainer) - Topic in, narrated explainer video out.
 
   ```bash
@@ -435,6 +454,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/latent-spaces/brag --skill brag
   ```
 
+- [cash-article-to-video](https://github.com/bmz404/Cash-Article-2-Video) - Turns an article or an X thread into a narrated tutorial with a 15- or 20-second preview to review before rendering the full video.
 - [cinematic-blender-shots](https://github.com/Prithvi-Web/cinematic-city-blender) - Builds cities and harbours in Blender with code and matches the camera movement and sunlight in a reference drone shot.
 - [cinematic-film](https://github.com/Moh4696/cinematic-skill) - Narrated cinematic films built entirely from code, no footage and no video model.
 
@@ -632,6 +652,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add Nyxera0x/blueprint -g -a claude-code
   ```
 
+- [bob](https://github.com/Bndrwe/bob) - Builds 3D props from short scripts, checks their dimensions and exports GLB models for Blender or Three.js.
 - [cxp-character-forge](https://github.com/CXP-2024/cxp-character-forge) - Builds an MMD-ready 3D character from one illustration.
 - [effekseer-vfx-skill](https://github.com/kanaworksai-hue/effekseer-vfx-skill) - Builds real-time game VFX as procedural Effekseer effects, with a second skill that reviews them.
 
@@ -867,6 +888,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   ```
 
 - [motionsites](https://github.com/Motionsites-AI/claude-skill) - Cinematic, award-style landing pages.
+- [qyin-liquid-glass](https://github.com/Qyin24/qyin-liquid-glass) - Gives web and Android controls a glass finish with highlights that follow your finger and a springy bounce on release (Chinese).
 - [taste-skill](https://github.com/Leonxlnx/taste-skill) - Art direction, reference images and a browser check instead of generic AI patterns.
 - [theme-factory](https://github.com/anthropics/skills/tree/main/skills/theme-factory) - Applies ready-made themes to slides, docs and pages, from Anthropic.
 
