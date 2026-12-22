@@ -7,7 +7,7 @@ English | [简体中文](README.zh-CN.md)
 Not here: yet another coding-style skill. Here: skills that change how your agent talks, refuse to flatter you, borrow someone's brain, draw, animate, make noise, play games, read your fortune, sit on your desktop, or improve themselves.
 
 <!-- stats -->
-**238 skills** in 15 categories · last counted 2026-12-20
+**239 skills** in 15 categories · last counted 2026-12-20
 <!-- /stats -->
 
 ## Contents
@@ -18,7 +18,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 - [Distill a Person](#distill-a-person) (14)
 - [Draw Something](#draw-something) (25)
 - [Explain and Diagram](#explain-and-diagram) (28)
-- [Motion and Video](#motion-and-video) (36)
+- [Motion and Video](#motion-and-video) (37)
 - [Sound and Music](#sound-and-music) (18)
 - [Game Assets](#game-assets) (32)
 - [Playable Things](#playable-things) (20)
@@ -506,6 +506,12 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 
 - [mini-game-video](https://github.com/springwall/mini-game-video-skill) - Plays a browser game, records the run and cuts the highlights into a trailer with narration and music (Chinese).
 - [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) - Looksmaxxing for motion graphics: measures type, easing and timing against named values, then re-snaps the shot until it reads as made by a human.
+- [open-mograph](https://github.com/Chrixtia/open-mograph) - Six agent skills that turn a brief into editable motion graphics with Remotion, Three.js and HTML Canvas.
+
+  ```bash
+  npx skills add Chrixtia/open-mograph
+  ```
+
 - [paper-explainer](https://github.com/kamal20122012/paper-explainer) - Turns a paper from arXiv or a PDF into a narrated animation and lets you revise one scene without rendering the whole video again.
 
   ```bash
