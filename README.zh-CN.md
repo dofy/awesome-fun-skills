@@ -7,7 +7,7 @@
 不收：又一个代码规范 skill。收：改变 agent 说话方式、不再一味顺着你、借用别人的脑子、画画、做动画、发出声音、做游戏、给你算命、待在你桌面上、自我进化的 skill。
 
 <!-- stats -->
-**已收录 238 个 skill**，分布在 15 个分类 · 最后统计于 2026-12-20
+**已收录 239 个 skill**，分布在 15 个分类 · 最后统计于 2026-12-20
 <!-- /stats -->
 
 ## 目录
@@ -18,7 +18,7 @@
 - [蒸馏一个人](#蒸馏一个人) (14)
 - [画点什么](#画点什么) (25)
 - [解释与图解](#解释与图解) (28)
-- [动画与视频](#动画与视频) (36)
+- [动画与视频](#动画与视频) (37)
 - [声音与音乐](#声音与音乐) (18)
 - [游戏素材](#游戏素材) (32)
 - [能玩的东西](#能玩的东西) (20)
@@ -506,6 +506,7 @@
 
 - [mini-game-video](https://github.com/springwall/mini-game-video-skill) - 在浏览器里实际游玩并录屏，把玩法、精彩瞬间和结算画面剪成带解说和配乐的预告片。
 - [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) - 给动态图形做"颜值优化"：把字重、缓动和节奏逐项量成具体数值，再重新吸附，直到看起来像人做的。
+- [open-mograph](https://github.com/Chrixtia/open-mograph) - 六个 agent skill，把一份需求简报变成使用 Remotion、Three.js 和 HTML Canvas 制作的可编辑动态图形。
 - [paper-explainer](https://github.com/kamal20122012/paper-explainer) - 把 arXiv 论文或 PDF 做成带旁白的讲解动画，修改某个镜头时只需重渲染受影响的片段。
 
   ```bash
