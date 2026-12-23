@@ -7,23 +7,23 @@ English | [简体中文](README.zh-CN.md)
 Not here: yet another coding-style skill. Here: skills that change how your agent talks, refuse to flatter you, borrow someone's brain, draw, animate, make noise, play games, read your fortune, sit on your desktop, or improve themselves.
 
 <!-- stats -->
-**239 skills** in 15 categories · last counted 2026-12-20
+**249 skills** in 15 categories · last counted 2026-12-23
 <!-- /stats -->
 
 ## Contents
 
-- [Personality and Voice](#personality-and-voice) (9)
+- [Personality and Voice](#personality-and-voice) (10)
 - [Straight Talk](#straight-talk) (7)
 - [Grill Me](#grill-me) (10)
 - [Distill a Person](#distill-a-person) (14)
-- [Draw Something](#draw-something) (25)
+- [Draw Something](#draw-something) (26)
 - [Explain and Diagram](#explain-and-diagram) (28)
-- [Motion and Video](#motion-and-video) (37)
-- [Sound and Music](#sound-and-music) (18)
-- [Game Assets](#game-assets) (32)
-- [Playable Things](#playable-things) (20)
+- [Motion and Video](#motion-and-video) (40)
+- [Sound and Music](#sound-and-music) (19)
+- [Game Assets](#game-assets) (33)
+- [Playable Things](#playable-things) (22)
 - [Desktop and Terminal Toys](#desktop-and-terminal-toys) (4)
-- [Design Taste](#design-taste) (17)
+- [Design Taste](#design-taste) (18)
 - [Stories and Writing](#stories-and-writing) (4)
 - [Divination and Ritual](#divination-and-ritual) (7)
 - [Skills That Play With Skills](#skills-that-play-with-skills) (7)
@@ -67,6 +67,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/op7418/humanizer-zh --skill humanizer-zh
   ```
 
+- [muse-talk](https://github.com/nyosegawa/muse-talk) - Builds a Muse chat room where a character speaks in a voice you choose and switches among ten expressions as it replies (Japanese).
 - [no_ai_slop_writing_rules](https://github.com/realrossmanngroup/no_ai_slop_writing_rules) - Writes in Louis Rossmann's voice instead of AI slop.
 - [ponytail](https://github.com/DietrichGebert/ponytail) - Makes the agent think like the laziest senior dev in the room: the best code is code never written.
 
@@ -225,6 +226,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/JimLiu/baoyu-skills --skill baoyu-comic
   ```
 
+- [blender-puffy-icons](https://github.com/bagaspng/blender-puffy-icons-skill) - Sculpts plump clay icons in Blender and renders them as seamless animation loops with transparent backgrounds.
 - [canvas-design](https://github.com/anthropics/skills/tree/main/skills/canvas-design) - Posters and visual art as PNG and PDF, from Anthropic.
 
   ```bash
@@ -447,6 +449,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 
 - [banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax) - Splits one flat image into RGBA layers with Nano Banana 3 and reassembles them into a 60fps 2.5D parallax reel (Chinese).
 - [banana3-3d-poster](https://github.com/maobao-ai/banana3-3d-poster) - Turns one product photo or portrait into a 60fps 3D spatial-typography motion poster (Chinese).
+- [beat-story](https://github.com/QuadeFlux/beat-story) - Turns a story and a local music track into an editable 2D animation with character moves and camera cuts timed to the beat (Chinese).
 - [blender-cinematic-loops](https://github.com/amirmushichge/blender-cinematic-loops) - Directs a seamless Blender camera loop and renders a breakdown showing how geometry, tracking and lighting build up the final shot.
 - [brag](https://github.com/latent-spaces/brag) - Turns the project you just built into a short launch video with one command.
 
@@ -525,6 +528,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add voyager-so/physika
   ```
 
+- [qm-video-baomo](https://github.com/hiwise/qm-video-baimo) - Tracks a dancer’s movements in a video and recreates them in Blender with a white clay figure.
 - [remotion-superpowers](https://github.com/DojoCodingLabs/remotion-superpowers) - Fifteen skills that turn Remotion into a full video studio: voiceovers, music, stock footage, captions, transitions and an AI review loop.
 
   ```bash
@@ -532,6 +536,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   ```
 
 - [remotion-video](https://github.com/TechNomadCode/AI-Product-Development-Toolkit/tree/main/agent-skills/remotion-video) - Turns product copy and brand assets into a storyboard, then renders the approved scenes and synthesized sound effects as an MP4.
+- [shouzhuo-cursor](https://github.com/Shouzhuo03/Shouzhuo-Cursor-Skill) - Animates a cursor in a demo so it arcs toward buttons, bounces on clicks and carries momentum through a drag (Chinese).
 - [stickman-video-director](https://github.com/kaomei/stickman-video-director) - Turns a script into an animated stickman video with voiceover, captions and sound effects, in more than 20 styles.
 - [threejs-cinematic-scenes](https://github.com/michaelheina/threejs-cinematic-skill-for-agents) - A reference image becomes a real-time three.js scene shot like film: lens post chain, volumetric light and shots cut to music, with two finished trailers as source.
 - [true-story-video](https://github.com/EH-bitcoin/true-story-video) - Turns primary sources into a short documentary, with a worked example and the citations kept in place.
@@ -616,6 +621,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   ```
 
 - [ReelCue](https://github.com/bmz404/ReelCue) - Give it a video whose music you like and one of your own, and it composes a new score, times the effects to key actions and leaves the dialogue intact.
+- [resolui-motion-sound](https://github.com/Aymendjmax/Resol-ui-motion-sound-skill) - Spots motion in a silent UI demo and synthesizes clicks and swooshes to match the action frame by frame.
 - [sfx-skill](https://github.com/owoevan-dev/sfx-skill) - Designs original sound effects as editable layers of synthesis and CC0 field recordings, then renders variants, levels the set and exports for game engines.
 
   ```bash
@@ -659,6 +665,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   ```
 
 - [bob](https://github.com/Bndrwe/bob) - Builds 3D props from short scripts, checks their dimensions and exports GLB models for Blender or Three.js.
+- [character-rig-craft](https://github.com/YILING0013/character-rig-craft) - Rigs 3D characters and puts them through test poses in Blender to catch pinched elbows and collapsing knees (Chinese).
 - [cxp-character-forge](https://github.com/CXP-2024/cxp-character-forge) - Builds an MMD-ready 3D character from one illustration.
 - [effekseer-vfx-skill](https://github.com/kanaworksai-hue/effekseer-vfx-skill) - Builds real-time game VFX as procedural Effekseer effects, with a second skill that reviews them.
 
@@ -770,6 +777,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   ```
 
 - [guizang-game-skill](https://github.com/op7418/guizang-game-skill) - Builds a playable browser 3D action game from nothing, generating its own art and voice assets and checking its own screenshots, with a wuxia demo you can play in the page (Chinese).
+- [hd2d-world-builder](https://github.com/Return7-T/hd2d-world-builder) - Sketches several layouts for an HD-2D town or dungeon, then lets you walk through a 3D blockout before adding textures.
 - [novel-to-game](https://github.com/zenstory-ai/novel-to-game) - Reads a novel and turns it into a playable game: mechanics and art planning, the code, then blind playtesting (Chinese).
 
   ```bash
@@ -789,6 +797,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/jonwheatley/pixel-path --skill pixel-path
   ```
 
+- [pixel-worlds](https://github.com/aimrdy/pixel-worlds) - Builds a floating cube you can spin in the browser to find rooms and caves hidden beneath a tiny animated world.
 - [playable-notes](https://github.com/MCTsai412/playable-notes) - Reads your slides, notes and past exams, then invents a review game for that one course where every question cites the page it came from.
 - [rea-games](https://github.com/erkamyaman/rea-games) - Reverse-engineers a game, rebuilds it in another engine and proves the rebuild plays the same frame by frame, with the behaviour written down in the open GAME.md format.
 
@@ -916,6 +925,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add erkamyaman/unslop-anything
   ```
 
+- [walk-in](https://github.com/Motionsites-AI/walk-in-skill) - Builds a storefront website where visitors scroll from the street through the front door and up to the counter.
 
 ## Stories and Writing
 

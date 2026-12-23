@@ -7,23 +7,23 @@
 不收：又一个代码规范 skill。收：改变 agent 说话方式、不再一味顺着你、借用别人的脑子、画画、做动画、发出声音、做游戏、给你算命、待在你桌面上、自我进化的 skill。
 
 <!-- stats -->
-**已收录 239 个 skill**，分布在 15 个分类 · 最后统计于 2026-12-20
+**已收录 249 个 skill**，分布在 15 个分类 · 最后统计于 2026-12-23
 <!-- /stats -->
 
 ## 目录
 
-- [人格与说话方式](#人格与说话方式) (9)
+- [人格与说话方式](#人格与说话方式) (10)
 - [直话直说](#直话直说) (7)
 - [拷问我](#拷问我) (10)
 - [蒸馏一个人](#蒸馏一个人) (14)
-- [画点什么](#画点什么) (25)
+- [画点什么](#画点什么) (26)
 - [解释与图解](#解释与图解) (28)
-- [动画与视频](#动画与视频) (37)
-- [声音与音乐](#声音与音乐) (18)
-- [游戏素材](#游戏素材) (32)
-- [能玩的东西](#能玩的东西) (20)
+- [动画与视频](#动画与视频) (40)
+- [声音与音乐](#声音与音乐) (19)
+- [游戏素材](#游戏素材) (33)
+- [能玩的东西](#能玩的东西) (22)
 - [桌面与终端小玩意](#桌面与终端小玩意) (4)
-- [设计品味](#设计品味) (17)
+- [设计品味](#设计品味) (18)
 - [故事与写作](#故事与写作) (4)
 - [占卜与仪式](#占卜与仪式) (7)
 - [Skill 玩 Skill](#skill-玩-skill) (7)
@@ -67,6 +67,7 @@
   npx skills add https://github.com/op7418/humanizer-zh --skill humanizer-zh
   ```
 
+- [muse-talk](https://github.com/nyosegawa/muse-talk) - 在 Muse 里搭一间聊天室，让角色用你选的声音回答，随每句话的情绪切换十种表情（日文）。
 - [no_ai_slop_writing_rules](https://github.com/realrossmanngroup/no_ai_slop_writing_rules) - 用 Louis Rossmann 的口吻写作，拒绝 AI 腔。
 - [ponytail](https://github.com/DietrichGebert/ponytail) - 让 agent 像全组最懒的资深开发一样思考：最好的代码是没写的代码。
 
@@ -225,6 +226,7 @@
   npx skills add https://github.com/JimLiu/baoyu-skills --skill baoyu-comic
   ```
 
+- [blender-puffy-icons](https://github.com/bagaspng/blender-puffy-icons-skill) - 用 Blender 捏出圆鼓鼓的黏土图标，渲染成带透明背景的无缝循环动画。
 - [canvas-design](https://github.com/anthropics/skills/tree/main/skills/canvas-design) - 输出 PNG 和 PDF 的海报与视觉作品，Anthropic 官方。
 
   ```bash
@@ -447,6 +449,7 @@
 
 - [banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax) - 用 Nano Banana 3 把一张平面图拆成 RGBA 分层，再合成 60fps 的 2.5D 视差短片。
 - [banana3-3d-poster](https://github.com/maobao-ai/banana3-3d-poster) - 一张产品图或人像变成 60fps 的 3D 空间文字动态海报。
+- [beat-story](https://github.com/QuadeFlux/beat-story) - 把故事和本地音乐做成可编辑的二维动画，让角色动作和镜头切换踩准鼓点。
 - [blender-cinematic-loops](https://github.com/amirmushichge/blender-cinematic-loops) - 用 Blender 编排首尾相接的镜头，再把同一段画面拆成几何、追踪和灯光等阶段，展示成片的制作过程。
 - [brag](https://github.com/latent-spaces/brag) - 项目做完了？一条命令生成炫耀用的发布短片。
 
@@ -507,6 +510,11 @@
 - [mini-game-video](https://github.com/springwall/mini-game-video-skill) - 在浏览器里实际游玩并录屏，把玩法、精彩瞬间和结算画面剪成带解说和配乐的预告片。
 - [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) - 给动态图形做"颜值优化"：把字重、缓动和节奏逐项量成具体数值，再重新吸附，直到看起来像人做的。
 - [open-mograph](https://github.com/Chrixtia/open-mograph) - 六个 agent skill，把一份需求简报变成使用 Remotion、Three.js 和 HTML Canvas 制作的可编辑动态图形。
+
+  ```bash
+  npx skills add Chrixtia/open-mograph
+  ```
+
 - [paper-explainer](https://github.com/kamal20122012/paper-explainer) - 把 arXiv 论文或 PDF 做成带旁白的讲解动画，修改某个镜头时只需重渲染受影响的片段。
 
   ```bash
@@ -520,6 +528,7 @@
   npx skills add voyager-so/physika
   ```
 
+- [qm-video-baomo](https://github.com/hiwise/qm-video-baimo) - 从视频里捕捉舞者的动作，在 Blender 里让白色黏土小人跟着跳。
 - [remotion-superpowers](https://github.com/DojoCodingLabs/remotion-superpowers) - 15 个 skill 把 Remotion 变成完整的视频工作室：配音、配乐、素材库、字幕、转场，还有一轮 AI 审片。
 
   ```bash
@@ -527,6 +536,7 @@
   ```
 
 - [remotion-video](https://github.com/TechNomadCode/AI-Product-Development-Toolkit/tree/main/agent-skills/remotion-video) - 用产品文案和品牌素材设计分镜，确认后用代码生成动画与音效，导出 MP4 短片。
+- [shouzhuo-cursor](https://github.com/Shouzhuo03/Shouzhuo-Cursor-Skill) - 给演示动画里的鼠标指针加上弧线移动、点击回弹和拖拽惯性。
 - [stickman-video-director](https://github.com/kaomei/stickman-video-director) - 把一份脚本做成火柴人动画视频，带配音、字幕和音效，20 多种风格可选。
 - [threejs-cinematic-scenes](https://github.com/michaelheina/threejs-cinematic-skill-for-agents) - 给一张参考图，还你一个实时渲染的 three.js 场景，拍得像电影：镜头后处理链、体积光、跟着音乐剪的镜头，仓库里还放了两支成片的完整源码。
 - [true-story-video](https://github.com/EH-bitcoin/true-story-video) - 把一手史料做成纪录短片，附一个完整示例，引用来源全程保留。
@@ -611,6 +621,7 @@
   ```
 
 - [ReelCue](https://github.com/bmz404/ReelCue) - 给它一个你喜欢配乐的视频，再给它你自己的片子，它会重新作曲、把音效卡在关键动作上，同时不动原来的对白。
+- [resolui-motion-sound](https://github.com/Aymendjmax/Resol-ui-motion-sound-skill) - 分析静音界面演示里的动作，合成点击声和滑动声，逐帧对齐画面。
 - [sfx-skill](https://github.com/owoevan-dev/sfx-skill) - 把原创音效做成可编辑的合成层加 CC0 实录素材，再批量出变体、统一电平，按游戏引擎的要求导出。
 
   ```bash
@@ -655,6 +666,7 @@
   ```
 
 - [bob](https://github.com/Bndrwe/bob) - 用短脚本搭建三维道具，核对尺寸后导出可在 Blender 或 Three.js 中使用的 GLB 模型。
+- [character-rig-craft](https://github.com/YILING0013/character-rig-craft) - 给三维角色绑定骨骼，再用 Blender 摆出测试姿势，找出手肘夹皱、膝盖塌陷等问题。
 - [cxp-character-forge](https://github.com/CXP-2024/cxp-character-forge) - 一张插画生成可用于 MMD 的 3D 角色。
 - [effekseer-vfx-skill](https://github.com/kanaworksai-hue/effekseer-vfx-skill) - 用程序化方式做 Effekseer 实时游戏特效，另附一个专门做特效评审的 skill。
 
@@ -766,6 +778,7 @@
   ```
 
 - [guizang-game-skill](https://github.com/op7418/guizang-game-skill) - 从零做出一个能在浏览器里玩的 3D 动作游戏：自己接素材生成工具、自己截图核对，还附一个能直接开打的仙侠演示《雾锁山门》。
+- [hd2d-world-builder](https://github.com/Return7-T/hd2d-world-builder) - 为 HD-2D 小镇或地牢画出几种布局，选定后搭成能走的 3D 白模，先试走再贴图。
 - [novel-to-game](https://github.com/zenstory-ai/novel-to-game) - 通读一本小说，把它改成能玩的游戏：玩法与美术策划、代码构建，再做盲玩验收。
 
   ```bash
@@ -785,6 +798,7 @@
   npx skills add https://github.com/jonwheatley/pixel-path --skill pixel-path
   ```
 
+- [pixel-worlds](https://github.com/aimrdy/pixel-worlds) - 在浏览器里搭出一座漂浮的方块小世界，顶上是会动的风景，转一转还能发现侧面藏着的房间和洞穴。
 - [playable-notes](https://github.com/MCTsai412/playable-notes) - 读完你的课件、笔记和往年卷，给这一门课单独发明一个复习游戏，每道题都标明出自哪一页。
 - [rea-games](https://github.com/erkamyaman/rea-games) - 逆向一个游戏，用另一个引擎重做，再逐帧证明重做的版本玩起来一模一样，行为规格写成公开的 GAME.md 格式。
 
@@ -912,6 +926,7 @@
   npx skills add erkamyaman/unslop-anything
   ```
 
+- [walk-in](https://github.com/Motionsites-AI/walk-in-skill) - 把店铺首页做成一段进店体验，滚动页面就能从街边穿过店门，一直走到柜台。
 
 ## 故事与写作
 
