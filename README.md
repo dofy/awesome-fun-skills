@@ -7,7 +7,7 @@ English | [简体中文](README.zh-CN.md)
 Not here: yet another coding-style skill. Here: skills that change how your agent talks, refuse to flatter you, borrow someone's brain, draw, animate, make noise, play games, read your fortune, sit on your desktop, or improve themselves.
 
 <!-- stats -->
-**249 skills** in 15 categories · last counted 2026-12-23
+**248 skills** in 15 categories · last counted 2026-12-23
 <!-- /stats -->
 
 ## Contents
@@ -18,7 +18,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 - [Distill a Person](#distill-a-person) (14)
 - [Draw Something](#draw-something) (26)
 - [Explain and Diagram](#explain-and-diagram) (28)
-- [Motion and Video](#motion-and-video) (40)
+- [Motion and Video](#motion-and-video) (39)
 - [Sound and Music](#sound-and-music) (19)
 - [Game Assets](#game-assets) (33)
 - [Playable Things](#playable-things) (22)
