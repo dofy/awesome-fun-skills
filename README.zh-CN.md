@@ -7,23 +7,23 @@
 不收：又一个代码规范 skill。收：改变 agent 说话方式、不再一味顺着你、借用别人的脑子、画画、做动画、发出声音、做游戏、给你算命、待在你桌面上、自我进化的 skill。
 
 <!-- stats -->
-**已收录 248 个 skill**，分布在 15 个分类 · 最后统计于 2026-12-23
+**已收录 258 个 skill**，分布在 15 个分类 · 最后统计于 2026-12-26
 <!-- /stats -->
 
 ## 目录
 
-- [人格与说话方式](#人格与说话方式) (10)
+- [人格与说话方式](#人格与说话方式) (11)
 - [直话直说](#直话直说) (7)
 - [拷问我](#拷问我) (10)
 - [蒸馏一个人](#蒸馏一个人) (14)
-- [画点什么](#画点什么) (26)
-- [解释与图解](#解释与图解) (28)
-- [动画与视频](#动画与视频) (39)
+- [画点什么](#画点什么) (27)
+- [解释与图解](#解释与图解) (29)
+- [动画与视频](#动画与视频) (42)
 - [声音与音乐](#声音与音乐) (19)
-- [游戏素材](#游戏素材) (33)
-- [能玩的东西](#能玩的东西) (22)
+- [游戏素材](#游戏素材) (34)
+- [能玩的东西](#能玩的东西) (24)
 - [桌面与终端小玩意](#桌面与终端小玩意) (4)
-- [设计品味](#设计品味) (18)
+- [设计品味](#设计品味) (19)
 - [故事与写作](#故事与写作) (4)
 - [占卜与仪式](#占卜与仪式) (7)
 - [Skill 玩 Skill](#skill-玩-skill) (7)
@@ -75,6 +75,7 @@
   npx skills add https://github.com/dietrichgebert/ponytail --skill ponytail
   ```
 
+- [warganetizer](https://github.com/dipqi/warganetizer) - 把正式文案改写成印尼网友的口吻，还能针对 TikTok 评论、Threads 回复等场景调整语气。
 
 ## 直话直说
 
@@ -234,6 +235,7 @@
   ```
 
 - [code2image-master](https://github.com/Correr-Zhou/code2image-master) - 用代码绘制海报和插画，再到浏览器工作台里移动图层、改字，或把修改意见直接钉在画面上。
+- [digitize-home](https://github.com/Muurrphy/digitize-home) - 用扫描资料和实测尺寸在 Blender 里还原房间，试摆家具，看看柜子摆好后房门还能不能打开。
 - [diorama](https://github.com/educlopez/diorama) - 用 SVG、Three.js 和像素艺术技能制作动画微缩世界，输出可交互的独立 HTML。
 
   ```bash
@@ -378,6 +380,12 @@
 - [graphify](https://github.com/Graphify-Labs/graphify) - 把代码库连同文档、SQL schema、配置和 PDF 一起变成可查询的知识图谱，本地 AST 解析，每条边都能解释来源。
 - [guage-svg-gen](https://github.com/guage1029/guage-svg-gen) - 纯代码生成 SVG 技术图：先写明布局契约，再用结构、语言、色彩 token 和几何四道确定性闸门卡住结果。
 - [hdldiagZero](https://github.com/lcapossio/hdldiagZero) - 把 HDL、RTL 或 SoC 架构描述画成干净的 SVG 框图，按时钟域配色，并校验几何确保连线不穿过模块。
+- [illustrate](https://github.com/boraiks/illustrate) - 生成可离线查看的交互式 3D 剖面图，转动模型看内部结构，还能调节发动机油门或改变心跳节奏。
+
+  ```bash
+  npx skills add boraiks/illustrate
+  ```
+
 - [inkworks](https://github.com/Moh4696/inkworks-skill) - 做成工程制图样子的交互式 3D「原理拆解」页面。
 
   ```bash
@@ -439,6 +447,7 @@
 
 ## 动画与视频
 
+- [ajian-motion](https://github.com/Ajian-Motion/ajian-motion) - 用几个关键姿势编排奔跑、挥手等动作，调整节奏并在 3D 视图里预览，导出 JSON 或 BVH。
 - [animate](https://github.com/cth9191/animate) - 把分镜做成剪纸、孔版印刷或像素画等风格的动画，用代码绘制画面、合成配乐并导出 MP4。
 - [animation-engine](https://github.com/nocodehack/animation-engine) - 把故事拍成竖屏动画短片，用三维镜头跟拍豆子形的小人，字幕逐词对齐旁白。
 - [anything2explainer](https://github.com/Vincentwei1021/anything2explainer) - 输入话题，输出带旁白的讲解视频。
@@ -558,6 +567,19 @@
   npx skills add https://github.com/feicaiclub/video-spec-builder --skill video-spec-builder
   ```
 
+- [viral-hook-launch](https://github.com/atharvamhaske/viral-hook-launch) - 输入网址就能生成 7 秒发布短片，标志固定在画面中央，四周快速切换 30 个场景。
+
+  ```bash
+  npx skills add atharvamhaske/viral-hook-launch
+  ```
+
+- [whatif-flat](https://github.com/APROChanel/whatif-flat) - 把一个「如果……会怎样」的问题拍成可编辑的竖屏动画，用关节木偶演出，支持泰语和英语字幕。
+
+  ```bash
+  claude plugin marketplace add APROChanel/whatif-flat
+  claude plugin install whatif@aprochanel
+  ```
+
 - [wish-motion](https://github.com/wish-motion/skills) - 三个 skill 把代码动画、Blender 3D 和 CC0 真乐器录音串成一条成片流水线。
 
   ```bash
@@ -666,6 +688,12 @@
   ```
 
 - [bob](https://github.com/Bndrwe/bob) - 用短脚本搭建三维道具，核对尺寸后导出可在 Blender 或 Three.js 中使用的 GLB 模型。
+- [character-3d](https://github.com/CheshireMew/character-3d) - 把角色立绘做成可编辑的 Blender 模型，还能按部件整理拆解图和装配说明，生成带索引的 PDF 手册。
+
+  ```bash
+  npx skills add CheshireMew/character-3d
+  ```
+
 - [character-rig-craft](https://github.com/YILING0013/character-rig-craft) - 给三维角色绑定骨骼，再用 Blender 摆出测试姿势，找出手肘夹皱、膝盖塌陷等问题。
 - [cxp-character-forge](https://github.com/CXP-2024/cxp-character-forge) - 一张插画生成可用于 MMD 的 3D 角色。
 - [effekseer-vfx-skill](https://github.com/kanaworksai-hue/effekseer-vfx-skill) - 用程序化方式做 Effekseer 实时游戏特效，另附一个专门做特效评审的 skill。
@@ -758,12 +786,14 @@
   npx skills add https://github.com/haichaolihc/create-photo-flipbook-ui --skill create-photo-flipbook-ui
   ```
 
+- [dotta-experiments](https://github.com/aimrdy/dotta-experiments) - 制作能在浏览器里旋转、缩放的 3D 像素模型，连刀身转动时飘落的花瓣都能看清。
 - [experience-engine-skill](https://github.com/Justin-sky/experience-engine-skill) - 把《体验引擎》提炼成游戏设计准则，让 agent 在做游戏时照着判断。
 
   ```bash
   npx skills add Justin-sky/experience-engine-skill -g --all
   ```
 
+- [gamedev](https://github.com/Serion89/gamedev) - 打磨游戏的光照、动画和音效，用同一机位的前后截图对比画面，再测每帧多花了多少时间。
 - [gamedev-craft](https://github.com/ndragun92/gamedev-craft) - 二十个游戏制作与试玩技能，能处理移动平台上的镜头抖动，也能调整敌人出招前的提示。
 - [geo-sleuth](https://github.com/Oldcircle/geo-sleuth) - 根据地图几何、海拔天际线、卫星图和街景推断照片拍摄地点，并把推理的每一步摊开给你看。
 
@@ -904,6 +934,12 @@
   ```
 
 - [motionsites](https://github.com/Motionsites-AI/claude-skill) - 电影感、获奖级的落地页。
+- [moveset-ui](https://github.com/finktheartist/moveset-ui) - 给常用控件加上像素游戏里的招式，删除按钮会发射光束轰掉整行，密码框会随密码强度从纸张变成钢板。
+
+  ```bash
+  npx skills add finktheartist/moveset-ui
+  ```
+
 - [qyin-liquid-glass](https://github.com/Qyin24/qyin-liquid-glass) - 给网页和安卓控件加上液态玻璃效果，拖动时高光跟着手指走，松手时控件弹回原位。
 - [taste-skill](https://github.com/Leonxlnx/taste-skill) - 美术指导、参考图加浏览器自检，告别千篇一律的 AI 风。
 - [theme-factory](https://github.com/anthropics/skills/tree/main/skills/theme-factory) - 给幻灯片、文档、网页套现成主题，Anthropic 官方。
