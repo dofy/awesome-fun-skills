@@ -518,6 +518,12 @@
 
 - [mini-game-video](https://github.com/springwall/mini-game-video-skill) - 在浏览器里实际游玩并录屏，把玩法、精彩瞬间和结算画面剪成带解说和配乐的预告片。
 - [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) - 给动态图形做"颜值优化"：把字重、缓动和节奏逐项量成具体数值，再重新吸附，直到看起来像人做的。
+- [open-mograph](https://github.com/Chrixtia/open-mograph) - 六个 agent skill，把一份需求简报变成使用 Remotion、Three.js 和 HTML Canvas 制作的可编辑动态图形。
+
+  ```bash
+  npx skills add Chrixtia/open-mograph
+  ```
+
 - [paper-explainer](https://github.com/kamal20122012/paper-explainer) - 把 arXiv 论文或 PDF 做成带旁白的讲解动画，修改某个镜头时只需重渲染受影响的片段。
 
   ```bash
