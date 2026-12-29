@@ -7,7 +7,7 @@
 不收：又一个代码规范 skill。收：改变 agent 说话方式、不再一味顺着你、借用别人的脑子、画画、做动画、发出声音、做游戏、给你算命、待在你桌面上、自我进化的 skill。
 
 <!-- stats -->
-**已收录 258 个 skill**，分布在 15 个分类 · 最后统计于 2026-12-26
+**已收录 268 个 skill**，分布在 15 个分类 · 最后统计于 2026-12-29
 <!-- /stats -->
 
 ## 目录
@@ -16,15 +16,15 @@
 - [直话直说](#直话直说) (7)
 - [拷问我](#拷问我) (10)
 - [蒸馏一个人](#蒸馏一个人) (14)
-- [画点什么](#画点什么) (27)
+- [画点什么](#画点什么) (28)
 - [解释与图解](#解释与图解) (29)
-- [动画与视频](#动画与视频) (42)
+- [动画与视频](#动画与视频) (44)
 - [声音与音乐](#声音与音乐) (19)
-- [游戏素材](#游戏素材) (34)
-- [能玩的东西](#能玩的东西) (24)
-- [桌面与终端小玩意](#桌面与终端小玩意) (4)
+- [游戏素材](#游戏素材) (37)
+- [能玩的东西](#能玩的东西) (25)
+- [桌面与终端小玩意](#桌面与终端小玩意) (5)
 - [设计品味](#设计品味) (19)
-- [故事与写作](#故事与写作) (4)
+- [故事与写作](#故事与写作) (6)
 - [占卜与仪式](#占卜与仪式) (7)
 - [Skill 玩 Skill](#skill-玩-skill) (7)
 
@@ -310,6 +310,7 @@
   npx skills add https://github.com/evianis/travel-photo-abstraction --skill travel-photo-abstraction
   ```
 
+- [wechat-hongbao](https://github.com/Return7-T/wechat-hongbao) - 把一张照片或一句玩笑做成微信异形红包封面，配上同款气泡挂件，还能预览拆红包的效果。
 - [xianxia-visual-director](https://github.com/liyue-aigc/xianxia-visual-director) - 电影感东方仙侠画面、天界和空中巨构。
 
   ```bash
@@ -474,6 +475,7 @@
   npx skills add Moh4696/cinematic-skill
   ```
 
+- [city-shichen](https://github.com/yokel1121/city-shichen) - 用十二个镜头拍出一座城的昼夜，让当地景物轮流当表针。在成都，熊猫的竹子、火锅里的漏勺都能报时。
 - [claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts) - 3D 世界里的 2D 角色动画短片，基于 three.js 和 Remotion。
 - [claymation](https://github.com/fournarin/claymation) - 用 Three.js 捏出留有指印的黏土角色，每秒切换 12 个姿势，做出桌面定格动画的质感。
 
@@ -509,6 +511,12 @@
   ```
 
 - [ink-in-motion](https://github.com/andyhuo520/ink-in-motion) - 为中国传统工艺微距短片设计分镜，让水墨小动物跃上青花瓷盘，再化成一针一线的丝绣。
+- [ink-story-shorts](https://github.com/Sac-Y/ink-story-shorts) - 为粗墨线、平涂色块的冷面卡通写提示词，从角色定妆图一路做到每个镜头的首尾帧。
+
+  ```bash
+  npx skills add Sac-Y/ink-story-shorts
+  ```
+
 - [line-art-animation](https://github.com/JDhruv14/line-art-animation) - 纸上钢笔线稿里的小人会走路、骑车、有反应，全程 SVG 实时绘制，场景还能从白天过到夜晚。
 - [make-the-film](https://github.com/JamesDimachkie/make-the-film) - 57 行的短片 skill：渲染器自己写，音频和画面跑同一个时钟，不用视频框架也不套模板。
 
@@ -657,6 +665,7 @@
   npx skills add PHUMWIWAT/3d-inflate
   ```
 
+- [anime-character-in-code](https://github.com/andrewtdiz/anime-pilot) - 按原画比例用代码搭建 3D 动漫角色，细到发束的走向和走路时衣摆的晃动。
 - [anime-character-studio](https://github.com/ycwdjb599-hub/anime-character-studio) - 根据原画或转面视频制作带骨骼绑定的 Blender 角色，从多个角度对照原稿检查脸型。
 - [Anyone3D](https://github.com/CharlieDreemur/Anyone3D) - 从一张肖像和三张表情参考图制作可编辑的 Blender 头部模型，用形态键调出微笑和张嘴动作。
 - [aseprite-automation](https://github.com/aigengame/aseprite-automation) - 让 agent 操作 Aseprite 来创建、修改、校验和导出像素画与精灵动画。
@@ -696,6 +705,7 @@
   npx skills add kanaworksai-hue/effekseer-vfx-skill
   ```
 
+- [face-3d](https://github.com/f/face-3d-skill) - 用几段手机视频还原 3D 头部模型，在浏览器里转动查看，用滑块微调五官和表情。
 - [live2d-from-image](https://github.com/shino369/live2d-from-image) - 一张插画做成 Live2D 形象：用 PSD2Live 登记图层，再做绑定和物理。
 - [live2d-halfbody-skill](https://github.com/bellisji233/live2d-halfbody-skill) - 一张插画生成 VTube Studio 可用的半身 Live2D 形象。
 - [maneki-vfx](https://github.com/francosae/maneki-vfx) - 给 Godot 4 做游戏特效：写成 JSON 再编译成 GLSL，你描述一个效果，agent 就把它搭出来，附 63 个示例、12 种风格。
@@ -712,6 +722,7 @@
   npx skills add cayden970207/nb3-pixel-scene-craft
   ```
 
+- [nvidia-simready-3d](https://github.com/typeu910722-gife/nvidia-simready-3d) - 用中文在 NVIDIA SimReady 素材库里找道具，自动减面、合并贴图，导出游戏可用的 glTF 模型。
 - [OpenVibeModel](https://github.com/Somiona/OpenVibeModel) - 七个 Blender 技能，用四边面给角色建模、分层制作服装，再检查关节弯曲时有没有穿模。
 
   ```bash
@@ -770,6 +781,12 @@
 
 
 ## 能玩的东西
+
+- [3d-city](https://github.com/prabhat-gp/urbn3d) - 用开放地图数据搭出可在浏览器里探索的 3D 城市，看车流穿街、地铁进站和昼夜交替。
+
+  ```bash
+  npx skills add prabhat-gp/urbn3d
+  ```
 
 - [anime-game-builder](https://github.com/amirmushichge/anime-game-builder) - 围绕一段散步路线和一个谜团搭建可游玩的 3D 动漫街区，沿途试玩并调整光照、镜头与互动。
 - [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) - 77 个游戏开发 skill，覆盖 Godot、Unity、Unreal、Phaser、Bevy 等。
@@ -866,6 +883,12 @@
   npx skills add ayangabryl/asciify-engine
   ```
 
+- [busy-clawd](https://github.com/samyin999/busy-clawd) - 给 Claude Code 输入框上的小吉祥物做服装和动画，让它演出 Claude 正在做的事。
+
+  ```bash
+  claude plugin install busy-clawd --marketplace samyin999/busy-clawd
+  ```
+
 - [flow-live-wallpaper](https://github.com/10291124jcjc-dotcom/flow-live-wallpaper-skill) - 用 Google Flow 在固定镜头下让静态壁纸中的细节动起来，再用 FFmpeg 制成 1080p 或 4K 的无声循环壁纸。
 - [givememod](https://github.com/timoncool/givememod) - 读完你的对话，现做一个合适的 Claude Code mod：计划进度条、文件面板、上下文仪表、危险命令拦截。
 
@@ -959,6 +982,13 @@
 - [walk-in](https://github.com/Motionsites-AI/walk-in-skill) - 把店铺首页做成一段进店体验，滚动页面就能从街边穿过店门，一直走到柜台。
 
 ## 故事与写作
+
+- [ai-science-studio](https://github.com/ESRHENG/ai-science-studio) - 把一个科学问题写成科普短剧，给关键台词标上出处，配好分镜时间轴，还能离线试读。
+- [and-then-but](https://github.com/noahmorriz/and-then-but) - 找出只靠「然后」串起来的情节，改写大纲，让一次意外或一个决定的后果推动下一幕。
+
+  ```bash
+  npx skills add noahmorriz/and-then-but
+  ```
 
 - [khazix-skills](https://github.com/KKKKhazix/khazix-skills) - 数字生命卡兹克的 skill 合集，含 leader、洁癖、卡兹克文风等。
 - [oh-story-claudecode](https://github.com/zenstory-ai/oh-story-claudecode) - AI 写网文全流程：扫榜选材、拆解爆款、大纲细纲、伏笔追踪、封面。

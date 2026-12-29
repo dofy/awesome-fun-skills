@@ -7,7 +7,7 @@ English | [简体中文](README.zh-CN.md)
 Not here: yet another coding-style skill. Here: skills that change how your agent talks, refuse to flatter you, borrow someone's brain, draw, animate, make noise, play games, read your fortune, sit on your desktop, or improve themselves.
 
 <!-- stats -->
-**258 skills** in 15 categories · last counted 2026-12-26
+**268 skills** in 15 categories · last counted 2026-12-29
 <!-- /stats -->
 
 ## Contents
@@ -16,15 +16,15 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 - [Straight Talk](#straight-talk) (7)
 - [Grill Me](#grill-me) (10)
 - [Distill a Person](#distill-a-person) (14)
-- [Draw Something](#draw-something) (27)
+- [Draw Something](#draw-something) (28)
 - [Explain and Diagram](#explain-and-diagram) (29)
-- [Motion and Video](#motion-and-video) (42)
+- [Motion and Video](#motion-and-video) (44)
 - [Sound and Music](#sound-and-music) (19)
-- [Game Assets](#game-assets) (34)
-- [Playable Things](#playable-things) (24)
-- [Desktop and Terminal Toys](#desktop-and-terminal-toys) (4)
+- [Game Assets](#game-assets) (37)
+- [Playable Things](#playable-things) (25)
+- [Desktop and Terminal Toys](#desktop-and-terminal-toys) (5)
 - [Design Taste](#design-taste) (19)
-- [Stories and Writing](#stories-and-writing) (4)
+- [Stories and Writing](#stories-and-writing) (6)
 - [Divination and Ritual](#divination-and-ritual) (7)
 - [Skills That Play With Skills](#skills-that-play-with-skills) (7)
 
@@ -310,6 +310,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add https://github.com/evianis/travel-photo-abstraction --skill travel-photo-abstraction
   ```
 
+- [wechat-hongbao](https://github.com/Return7-T/wechat-hongbao) - Turns a photo or a joke into a custom WeChat red envelope with matching chat bubble decorations and a preview of the opening sequence (Chinese).
 - [xianxia-visual-director](https://github.com/liyue-aigc/xianxia-visual-director) - Cinematic Eastern xianxia stills, celestial realms and sky megastructures.
 
   ```bash
@@ -474,6 +475,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add Moh4696/cinematic-skill
   ```
 
+- [city-shichen](https://github.com/yokel1121/city-shichen) - Films a city’s day in twelve shots, turning local objects like a bamboo stalk or a hotpot ladle into the hands of a clock (Chinese).
 - [claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts) - Animated story shorts with 2D characters in a 3D world, built on three.js and Remotion.
 - [claymation](https://github.com/fournarin/claymation) - Sculpts Three.js characters with visible thumbprints and animates them at 12 poses per second for the look of tabletop clay animation.
 
@@ -509,6 +511,12 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   ```
 
 - [ink-in-motion](https://github.com/andyhuo520/ink-in-motion) - Storyboards macro shorts in which animals move between Chinese art forms, from an ink painting to a porcelain pattern or silk embroidery.
+- [ink-story-shorts](https://github.com/Sac-Y/ink-story-shorts) - Writes prompts for deadpan cartoons with thick ink outlines and flat colors, guiding you from character sketches to the first and last frames of each shot (Chinese).
+
+  ```bash
+  npx skills add Sac-Y/ink-story-shorts
+  ```
+
 - [line-art-animation](https://github.com/JDhruv14/line-art-animation) - Ink-on-paper figures that walk, ride and react, drawn live in SVG in scenes that run from day to night.
 - [make-the-film](https://github.com/JamesDimachkie/make-the-film) - A 57-line skill for short films written from scratch, with custom renderers and synthesized audio on the same clock, no video frameworks and no templates.
 
@@ -657,6 +665,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add PHUMWIWAT/3d-inflate
   ```
 
+- [anime-character-in-code](https://github.com/andrewtdiz/anime-pilot) - Measures character drawings and builds a cel-shaded 3D model in code, down to the hair strands and the swing of the clothes as the character walks.
 - [anime-character-studio](https://github.com/ycwdjb599-hub/anime-character-studio) - Builds a rigged Blender character from artwork or a turnaround video and checks how closely the face matches from multiple angles.
 - [Anyone3D](https://github.com/CharlieDreemur/Anyone3D) - Builds an editable Blender head from a portrait and three expression references, with shape keys for smiling and opening the mouth.
 - [aseprite-automation](https://github.com/aigengame/aseprite-automation) - Drives Aseprite from the agent to create, edit, verify and export pixel art and sprite animations.
@@ -695,6 +704,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add kanaworksai-hue/effekseer-vfx-skill
   ```
 
+- [face-3d](https://github.com/f/face-3d-skill) - Reconstructs a 3D head from a few phone videos and gives you sliders to adjust the face and expressions in a browser.
 - [live2d-from-image](https://github.com/shino369/live2d-from-image) - Builds a Live2D avatar from one illustration: layer registration with PSD2Live, rigging and physics.
 - [live2d-halfbody-skill](https://github.com/bellisji233/live2d-halfbody-skill) - Turns one illustration into a half-body Live2D avatar for VTube Studio.
 - [maneki-vfx](https://github.com/francosae/maneki-vfx) - Game VFX for Godot 4 written as JSON that compiles to GLSL: describe an effect and the agent builds it, with 63 examples in 12 styles.
@@ -711,6 +721,7 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add cayden970207/nb3-pixel-scene-craft
   ```
 
+- [nvidia-simready-3d](https://github.com/typeu910722-gife/nvidia-simready-3d) - Finds props in NVIDIA’s SimReady library by their Chinese names, simplifies the meshes and packs the textures into game-ready glTF assets.
 - [OpenVibeModel](https://github.com/Somiona/OpenVibeModel) - Seven Blender skills for modelling characters with quad meshes, layering clothes and checking for clipping as joints bend (Chinese).
 
   ```bash
@@ -769,6 +780,12 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 
 
 ## Playable Things
+
+- [3d-city](https://github.com/prabhat-gp/urbn3d) - Uses open map data to build a 3D city you can explore in the browser, with moving traffic, metro trains and a day–night cycle.
+
+  ```bash
+  npx skills add prabhat-gp/urbn3d
+  ```
 
 - [anime-game-builder](https://github.com/amirmushichge/anime-game-builder) - Builds playable 3D anime neighborhoods around a short walk and a mystery, with lighting, camera framing and interactions tested along the route.
 - [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) - 77 game development skills for Godot, Unity, Unreal, Phaser, Bevy and more.
@@ -865,6 +882,12 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
   npx skills add ayangabryl/asciify-engine
   ```
 
+- [busy-clawd](https://github.com/samyin999/busy-clawd) - Makes costumes and animations for the little mascot that acts out what Claude Code is doing above the message box.
+
+  ```bash
+  claude plugin install busy-clawd --marketplace samyin999/busy-clawd
+  ```
+
 - [flow-live-wallpaper](https://github.com/10291124jcjc-dotcom/flow-live-wallpaper-skill) - Animates still wallpapers in Google Flow with a fixed camera, then uses FFmpeg to make silent, seamless 1080p or 4K loops (Chinese).
 - [givememod](https://github.com/timoncool/givememod) - Reads your conversation and builds the Claude Code mod that fits: a plan progress bar, a files pane, a context gauge or a risky-command guard.
 
@@ -958,6 +981,13 @@ Not here: yet another coding-style skill. Here: skills that change how your agen
 - [walk-in](https://github.com/Motionsites-AI/walk-in-skill) - Builds a storefront website where visitors scroll from the street through the front door and up to the counter.
 
 ## Stories and Writing
+
+- [ai-science-studio](https://github.com/ESRHENG/ai-science-studio) - Turns a science question into a short script with sources for key lines, timed storyboards and an offline text preview (Chinese).
+- [and-then-but](https://github.com/noahmorriz/and-then-but) - Finds scenes linked only by “and then” and rewrites the outline so a setback or a consequence drives the next scene.
+
+  ```bash
+  npx skills add noahmorriz/and-then-but
+  ```
 
 - [khazix-skills](https://github.com/KKKKhazix/khazix-skills) - Skills with character, including leader, neat-freak and a house writing style (Chinese).
 - [oh-story-claudecode](https://github.com/zenstory-ai/oh-story-claudecode) - Web-novel pipeline: trend scanning, hit teardowns, outlines, foreshadowing tracking and covers (Chinese).
